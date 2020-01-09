@@ -7,3 +7,5 @@
 ### Development
 
 [Tutorials](https://wiki.eclipse.org/Capella/Tutorials)
+
+[Developpers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
