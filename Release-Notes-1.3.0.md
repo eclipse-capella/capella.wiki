@@ -273,7 +273,7 @@ A new Quick Fix for the validation Rule DWF_D_48 is available and can be used to
 A new diagram preference is available to display the status of a Function chain, Physical Path or Operational Process. By default, showing an Incomplete Chain/Path/Process is deactivated. 
 ![image](https://user-images.githubusercontent.com/34767327/72627975-b333c180-394d-11ea-9d2e-fe8b93b3210e.png)
 
-Other
+# Other
 
 Have a look to "User-Visible Changes" delivered on Sirius for Capella 1.3.x at https://www.eclipse.org/sirius/doc/Release_Notes.html
 Release Notes (API changes & Metamodel changes) are embedded in Eclipse Help of Capella and Team for Capella
