@@ -2,10 +2,10 @@
 
 [Roadmap](https://wiki.eclipse.org/Capella/Roadmap)
 
-[Release Notes](https://wiki.eclipse.org/Capella/Release_Notes)
+[Release Notes 1.4.0](https://github.com/eclipse/capella/wiki/Release-Notes-1.4.0)
 
 ### Development
 
 [Tutorials](https://wiki.eclipse.org/Capella/Tutorials)
 
-[Developpers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
+[Developers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
