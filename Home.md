@@ -1,8 +1,12 @@
 ### Information
 
+[Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/01.%20Overview/1.1.%20Introduction%20to%20Capella.mediawiki)
+
+[Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
+
 [Roadmap](https://wiki.eclipse.org/Capella/Roadmap)
 
-[Release Notes 1.4.0](https://github.com/eclipse/capella/wiki/Release-Notes-1.4.0)
+[Releases](https://github.com/eclipse/capella/releases)
 
 ### Development
 
