@@ -89,21 +89,21 @@ dialog
 
 
 
-[[images/ReleaseNotes/800px-Image2016-12-14_22-51-13.png" srcset="/images/2/2e/Image2016-12-14_22-51-13.png 1.5x, /images/2/2e/Image2016-12-14_22-51-13.png 2x]]
+[[images/ReleaseNotes/800px-Image2016-12-14_22-51-13.png]]
 
 ### Update Connections from RECs to RPLs
 
 Update Connections from RECs to RPLs
 
-[[images/ReleaseNotes/500px-Image2016-12-14_23-6-49.png" srcset="/images/7/7d/Image2016-12-14_23-6-49.png 1.5x, /images/7/7d/Image2016-12-14_23-6-49.png 2x]]
+[[images/ReleaseNotes/500px-Image2016-12-14_23-6-49.png]]
 
 
 
-[[images/ReleaseNotes/600px-OCD_MA008.png" srcset="/images/a/ab/OCD_MA008.png 1.5x, /images/a/ab/OCD_MA008.png 2x]]
+[[images/ReleaseNotes/600px-OCD_MA008.png]]
 
 
 
-[[images/ReleaseNotes/600px-OCD_MA008_2.png" srcset="/images/a/a6/OCD_MA008_2.png 1.5x, /images/a/a6/OCD_MA008_2.png 2x]]
+[[images/ReleaseNotes/600px-OCD_MA008_2.png]]
 
 ### Support of concurrent Regions in Modes and States diagrams
 [[images/ReleaseNotes/WN_Region.JPG]]
@@ -179,19 +179,19 @@ Initial integration with Git and SVN exist: they are only available as
 technical Eclipse features for the moment, to be made available as 
 Capella add-ons later.
 
-[[images/ReleaseNotes/900px-Image2016-11-30_13-54-30.png" srcset="/images/0/0d/Image2016-11-30_13-54-30.png 1.5x, /images/0/0d/Image2016-11-30_13-54-30.png 2x]]
+[[images/ReleaseNotes/900px-Image2016-11-30_13-54-30.png]]
 
 
 
 
 
-[[images/ReleaseNotes/400px-LH_IFE.png" srcset="/images/0/0a/LH_IFE.png 1.5x, /images/0/0a/LH_IFE.png 2x]]
+[[images/ReleaseNotes/400px-LH_IFE.png]]
 
 ### Capella 1.1.0 support multiple screens
 
 With Capella 1.1 based on Eclipse Mars, you can detach an editor outside Eclipse and work with it in other screen.
 
-[[images/ReleaseNotes/600px-Image2016-10-11_19-34-32.png" srcset="/images/thumb/2/28/Image2016-10-11_19-34-32.png/900px-Image2016-10-11_19-34-32.png 1.5x, /images/thumb/2/28/Image2016-10-11_19-34-32.png/1200px-Image2016-10-11_19-34-32.png 2x]]
+[[images/ReleaseNotes/600px-Image2016-10-11_19-34-32.png]]
 
 ### Behavior inconsistency for Diagram toolbar actions "Make height and width same size" &amp; "Apply the appearance"
 * The "Apply the appearance" action will consider the last 
@@ -283,7 +283,7 @@ connected to "ports", the "port" is moved too.
 * Layout/Straighten/To bottom
 * Layout/Straighten/To left
 * Layout/Straighten/To right
-[[images/ReleaseNotes/600px-Image2016-10-3_15-32-26.png" srcset="/images/b/b8/Image2016-10-3_15-32-26.png 1.5x, /images/b/b8/Image2016-10-3_15-32-26.png 2x]]
+[[images/ReleaseNotes/600px-Image2016-10-3_15-32-26.png]]
 
 ### Extend the copy/paste layout in copy format, paste format/layout/style
 

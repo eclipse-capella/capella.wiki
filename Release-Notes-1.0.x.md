@@ -49,7 +49,7 @@ Includes all changes done on Capella 0.8.6. With in addition:
 * 773 - Remove suffix when creating diagram/scenario and remove duplicate prefix when creating scenario
 * 776 - Fix insert/remove tools of Actor/Mission/Capabilities for all Capability/Mission diagrams
 * 787 - Display Parent function on Parent Component with child allocating child Functions
-[[images/ReleaseNotes/1000px-Image2016-3-23_15-46-40.png" srcset="/images/b/b3/Image2016-3-23_15-46-40.png 1.5x, /images/b/b3/Image2016-3-23_15-46-40.png 2x]]
+[[images/ReleaseNotes/1000px-Image2016-3-23_15-46-40.png]]
 
 * 852 - [Test] Add Association creation tool for Class Diagrams
 * 853 - Constraint renaming of nameless constraint with owned specification set this as name
@@ -100,7 +100,7 @@ Capella 1.0.0 documentation is available inside the workbench (Help menu).
 
 
 
-[[images/ReleaseNotes/600px-01-Documentation.png" srcset="/images/thumb/6/62/01-Documentation.png/900px-01-Documentation.png 1.5x, /images/6/62/01-Documentation.png 2x]]
+[[images/ReleaseNotes/600px-01-Documentation.png]]
 
 ## Suffix management and renaming propagation
 * Suffix on RPL is now kept on each RPL (M2)
@@ -110,7 +110,7 @@ Capella 1.0.0 documentation is available inside the workbench (Help menu).
 
 
 
-[[images/ReleaseNotes/800px-02-Suffix_Management.png" srcset="/images/thumb/4/4f/02-Suffix_Management.png/1200px-02-Suffix_Management.png 1.5x, /images/4/4f/02-Suffix_Management.png 2x]]
+[[images/ReleaseNotes/800px-02-Suffix_Management.png]]
 
 ## Compliancy validation rule for RPL compared to its REC &amp; vice versa
 
@@ -122,7 +122,7 @@ Validation rule to determine if an RPL needs to be updated
 
 
 
-[[images/ReleaseNotes/600px-03-Compliancy.png" srcset="/images/8/81/03-Compliancy.png 1.5x, /images/8/81/03-Compliancy.png 2x]]
+[[images/ReleaseNotes/600px-03-Compliancy.png]]
 
 ## Prevent mixing Mode/State
 
@@ -134,7 +134,7 @@ Mix Mode/State in hierarchies is not recommended
 
 
 
-[[images/ReleaseNotes/800px-04-Prevent_Mixing.png" srcset="/images/thumb/7/79/04-Prevent_Mixing.png/1200px-04-Prevent_Mixing.png 1.5x, /images/7/79/04-Prevent_Mixing.png 2x]]
+[[images/ReleaseNotes/800px-04-Prevent_Mixing.png]]
 
 ## Activity Explorer (Overview)
 
@@ -146,7 +146,7 @@ Overview becomes "Activity Explorer" Open Source component (Amalgam)
 
 
 
-[[images/ReleaseNotes/600px-05-Activity_Explorer.png" srcset="/images/thumb/b/ba/05-Activity_Explorer.png/900px-05-Activity_Explorer.png 1.5x, /images/b/ba/05-Activity_Explorer.png 2x]]
+[[images/ReleaseNotes/600px-05-Activity_Explorer.png]]
 
 ## Libraries cycle check
 
@@ -159,7 +159,7 @@ libraries (Deactivated by default) &amp; live management with acceptable
 
 
 
-[[images/ReleaseNotes/800px-06-Libraries_Cycle.png" srcset="/images/thumb/d/db/06-Libraries_Cycle.png/1200px-06-Libraries_Cycle.png 1.5x, /images/d/db/06-Libraries_Cycle.png 2x]]
+[[images/ReleaseNotes/800px-06-Libraries_Cycle.png]]
 
 ## Ability to rename elements in Node list diagram elements
 
@@ -168,7 +168,7 @@ Properties, Exchange Items and other elements can be renamed easily through diag
 
 
 
-[[images/ReleaseNotes/600px-07-Rename_Elements.png" srcset="/images/thumb/f/fb/07-Rename_Elements.png/900px-07-Rename_Elements.png 1.5x, /images/f/fb/07-Rename_Elements.png 2x]]
+[[images/ReleaseNotes/600px-07-Rename_Elements.png]]
 
 ## Color parent actor function
 
@@ -177,7 +177,7 @@ Parent functions where all leafs are allocated to actors are now displayed with 
 
 
 
-[[images/ReleaseNotes/600px-08-Code_Parent.png" srcset="/images/thumb/c/c5/08-Code_Parent.png/900px-08-Code_Parent.png 1.5x, /images/thumb/c/c5/08-Code_Parent.png/1200px-08-Code_Parent.png 2x]]
+[[images/ReleaseNotes/600px-08-Code_Parent.png]]
 
 ## Progress Statuses of diagrams
 
@@ -186,7 +186,7 @@ Progress statuses of diagrams are now displayed in the Monitoring Overview
 
 
 
-[[images/ReleaseNotes/800px-09-Progress_Statuses.png" srcset="/images/thumb/5/59/09-Progress_Statuses.png/1200px-09-Progress_Statuses.png 1.5x, /images/5/59/09-Progress_Statuses.png 2x]]
+[[images/ReleaseNotes/800px-09-Progress_Statuses.png]]
 
 ## Accelerator button for String Association and Type
 
@@ -195,12 +195,12 @@ Properties accelerator button for String Association/Type
 
 
 
-[[images/ReleaseNotes/800px-09-Accelerator_1.png" srcset="/images/f/fb/09-Accelerator_1.png 1.5x, /images/f/fb/09-Accelerator_1.png 2x]]
+[[images/ReleaseNotes/800px-09-Accelerator_1.png]]
 
 
 
 
-[[images/ReleaseNotes/600px-10-Accelerator_2.png" srcset="/images/5/55/10-Accelerator_2.png 1.5x, /images/5/55/10-Accelerator_2.png 2x]]
+[[images/ReleaseNotes/600px-10-Accelerator_2.png]]
 
 ## Display value of property value
 
@@ -209,7 +209,7 @@ Value of "Property Value" is now displayed in Project Explorer
 
 
 
-[[images/ReleaseNotes/500px-11-Display_Value.png" srcset="/images/thumb/6/6d/11-Display_Value.png/750px-11-Display_Value.png 1.5x, /images/thumb/6/6d/11-Display_Value.png/1000px-11-Display_Value.png 2x]]
+[[images/ReleaseNotes/500px-11-Display_Value.png]]
 
 ## Display units on a property typed &amp; Property information in Explorer
 
@@ -218,7 +218,7 @@ More detailed displaying (Unit...) of properties in project explorer and diagram
 
 
 
-[[images/ReleaseNotes/600px-12-Display_Units.png" srcset="/images/thumb/c/ca/12-Display_Units.png/900px-12-Display_Units.png 1.5x, /images/thumb/c/ca/12-Display_Units.png/1200px-12-Display_Units.png 2x]]
+[[images/ReleaseNotes/600px-12-Display_Units.png]]
 
 ## Context of IS Scenario refinement and EI Communication Links
 * At the SA level: communication between Actor and System via Exchange Item
@@ -228,7 +228,7 @@ Exchange Item and Communication link delegated to sub-components
 
 
 
-[[images/ReleaseNotes/800px-13-Context_IS.png" srcset="/images/thumb/a/aa/13-Context_IS.png/1200px-13-Context_IS.png 1.5x, /images/a/aa/13-Context_IS.png 2x]]
+[[images/ReleaseNotes/800px-13-Context_IS.png]]
 
 ## Refinement of Interface Scenario does not work with Communication Links
 
@@ -239,7 +239,7 @@ use/implement/provided/required Interface
 
 
 
-[[images/ReleaseNotes/400px-14-Refinement_IS.png" srcset="/images/1/1a/14-Refinement_IS.png 1.5x, /images/1/1a/14-Refinement_IS.png 2x]]
+[[images/ReleaseNotes/400px-14-Refinement_IS.png]]
 
 ## Cannot distinguish seq message with Refinement ambiguity
 
@@ -249,7 +249,7 @@ to the ambiguous scenario/sequence message/component and analyze impacts
 
 
 
-[[images/ReleaseNotes/800px-15-Cannot-Distinguish.png" srcset="/images/d/d7/15-Cannot-Distinguish.png 1.5x, /images/d/d7/15-Cannot-Distinguish.png 2x]]
+[[images/ReleaseNotes/800px-15-Cannot-Distinguish.png]]
 
 ## Logical Component Decomposition Wizard improvements
 * Improvement on displaying Communication Links (symbol and name)
@@ -258,7 +258,7 @@ to the ambiguous scenario/sequence message/component and analyze impacts
 
 
 
-[[images/ReleaseNotes/800px-16-Logical_Component.png" srcset="/images/thumb/6/63/16-Logical_Component.png/1200px-16-Logical_Component.png 1.5x, /images/6/63/16-Logical_Component.png 2x]]
+[[images/ReleaseNotes/800px-16-Logical_Component.png]]
 
 ## Consolidate model validation on Component and Data
 
@@ -304,7 +304,7 @@ Resizing graphical node no longer move edges if not necessary
 
 
 
-[[images/ReleaseNotes/800px-17-Resizing.png" srcset="/images/thumb/9/94/17-Resizing.png/1200px-17-Resizing.png 1.5x, /images/9/94/17-Resizing.png 2x]]
+[[images/ReleaseNotes/800px-17-Resizing.png]]
 
 ## Arrange Linked Bordered nodes (edge/ports)
 
@@ -313,7 +313,7 @@ Have "arrange linked bordered nodes" action layout correctly edge/ports with rec
 
 
 
-[[images/ReleaseNotes/800px-18-Arrange_Linked.png" srcset="/images/thumb/d/d9/18-Arrange_Linked.png/1200px-18-Arrange_Linked.png 1.5x, /images/d/d9/18-Arrange_Linked.png 2x]]
+[[images/ReleaseNotes/800px-18-Arrange_Linked.png]]
 
 ## On tool creation specify the element selected (edition/D&amp;D)
 
@@ -323,7 +323,7 @@ directly renamed (F2) after creation &amp; port D&amp;D better handled
 
 
 
-[[images/ReleaseNotes/800px-19-Tool_Creation.png" srcset="/images/thumb/e/e7/19-Tool_Creation.png/1200px-19-Tool_Creation.png 1.5x, /images/e/e7/19-Tool_Creation.png 2x]]
+[[images/ReleaseNotes/800px-19-Tool_Creation.png]]
 
 
 
@@ -332,7 +332,7 @@ On tool creating breakdown, created element can be renamed (F2)
 
 
 
-[[images/ReleaseNotes/800px-19-Tool_Creation_2.png" srcset="/images/thumb/c/ce/19-Tool_Creation_2.png/1200px-19-Tool_Creation_2.png 1.5x, /images/c/ce/19-Tool_Creation_2.png 2x]]
+[[images/ReleaseNotes/800px-19-Tool_Creation_2.png]]
 
 ## Label position on edge movement
 
@@ -341,7 +341,7 @@ After edge layout modification, label position is kept nearer to it
 
 
 
-[[images/ReleaseNotes/800px-20-Label_Position.png" srcset="/images/thumb/5/50/20-Label_Position.png/1200px-20-Label_Position.png 1.5x, /images/5/50/20-Label_Position.png 2x]]
+[[images/ReleaseNotes/800px-20-Label_Position.png]]
 
 ## New edge+ports moving feature (Shortcut "F3")
 
@@ -352,7 +352,7 @@ around containers
 
 
 
-[[images/ReleaseNotes/400px-21-Edge_Moving.png" srcset="/images/a/af/21-Edge_Moving.png 1.5x, /images/a/af/21-Edge_Moving.png 2x]]
+[[images/ReleaseNotes/400px-21-Edge_Moving.png]]
 
 ## Fix vertical edge creation
 
@@ -361,7 +361,7 @@ When feedback on edge creation is vertical, created edge could be oblique in 0.8
 
 
 
-[[images/ReleaseNotes/800px-22-Fix_Vertical.png" srcset="/images/thumb/2/28/22-Fix_Vertical.png/1200px-22-Fix_Vertical.png 1.5x, /images/2/28/22-Fix_Vertical.png 2x]]
+[[images/ReleaseNotes/800px-22-Fix_Vertical.png]]
 
 ## Alignment to inner elements (Shortcut "F4")
 
@@ -370,7 +370,7 @@ With shortcut "F4" when moving an element, it is now possible to align with inne
 
 
 
-[[images/ReleaseNotes/400px-23-Alignment.png" srcset="/images/thumb/3/3b/23-Alignment.png/600px-23-Alignment.png 1.5x, /images/thumb/3/3b/23-Alignment.png/800px-23-Alignment.png 2x]]
+[[images/ReleaseNotes/400px-23-Alignment.png]]
 
 ## Hidden border
 
@@ -379,7 +379,7 @@ Ability to hide border on a container element, especially useful when an image i
 
 
 
-[[images/ReleaseNotes/800px-24-Hidden_Border.png" srcset="/images/thumb/7/77/24-Hidden_Border.png/1200px-24-Hidden_Border.png 1.5x, /images/7/77/24-Hidden_Border.png 2x]]
+[[images/ReleaseNotes/800px-24-Hidden_Border.png]]
 
 ## New border line style for nodes and new font style for labels
 
@@ -388,7 +388,7 @@ Ability to update border line style (dot, dash, dash_dot) and new font style (un
 
 
 
-[[images/ReleaseNotes/800px-25-New_Border.png" srcset="/images/thumb/6/69/25-New_Border.png/1200px-25-New_Border.png 1.5x, /images/6/69/25-New_Border.png 2x]]
+[[images/ReleaseNotes/800px-25-New_Border.png]]
 
 ## Anchor on inner element border
 
@@ -397,7 +397,7 @@ Now the edges are linked closely to the images. You only need to use images with
 
 
 
-[[images/ReleaseNotes/600px-26-Anchor.png" srcset="/images/thumb/7/72/26-Anchor.png/900px-26-Anchor.png 1.5x, /images/7/72/26-Anchor.png 2x]]
+[[images/ReleaseNotes/600px-26-Anchor.png]]
 
 ## XHTML Model Output
 
@@ -406,7 +406,7 @@ Data Values, Complex Values &amp; Contraints/ Opaque Expression are exported
 
 
 
-[[images/ReleaseNotes/800px-27-XHTML.png" srcset="/images/thumb/b/b9/27-XHTML.png/1200px-27-XHTML.png 1.5x, /images/b/b9/27-XHTML.png 2x]]
+[[images/ReleaseNotes/800px-27-XHTML.png]]
 
 Plus: 
 
@@ -424,7 +424,7 @@ Exchange is created between reentrant functions to describe the external
 
 
 
-[[images/ReleaseNotes/800px-28-TSSS_FC.png" srcset="/images/thumb/7/72/28-TSSS_FC.png/1200px-28-TSSS_FC.png 1.5x, /images/7/72/28-TSSS_FC.png 2x]]
+[[images/ReleaseNotes/800px-28-TSSS_FC.png]]
 
 * Transition of unnecessary elements:
 
@@ -435,7 +435,7 @@ the target model
 
 
 
-[[images/ReleaseNotes/800px-29-TSSS_Unnecessary_Elts.png" srcset="/images/thumb/c/cc/29-TSSS_Unnecessary_Elts.png/1200px-29-TSSS_Unnecessary_Elts.png 1.5x, /images/c/cc/29-TSSS_Unnecessary_Elts.png 2x]]
+[[images/ReleaseNotes/800px-29-TSSS_Unnecessary_Elts.png]]
 
 ## Improvements in Capella global performances
 * Marker view performance in information view: transition has degraded performances
