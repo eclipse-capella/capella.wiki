@@ -17,6 +17,7 @@
 
 ### Extends Capella
 * [Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
+* [Viewpoint Development](https://github.com/eclipse/capella/wiki/Viewpoint-Development)
 
 ### Community
 * [Website](https://www.eclipse.org/capella/)
