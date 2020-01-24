@@ -6,6 +6,7 @@
 * [Releases](https://github.com/eclipse/capella/releases)
 
 ### Development
+* [Contributing](https://github.com/eclipse/capella/blob/master/CONTRIBUTING.md)
 * [Jenkins](https://ci.eclipse.org/capella/)
 * [Download space](https://download.eclipse.org/capella/)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
