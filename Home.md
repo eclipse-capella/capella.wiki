@@ -7,6 +7,7 @@
 
 ### Development
 * [Contributing](https://github.com/eclipse/capella/blob/master/CONTRIBUTING.md)
+* [Technical Information](https://wiki.polarsys.org/Capella/Technical_Information)
 * [Jenkins](https://ci.eclipse.org/capella/)
 * [Download space](https://download.eclipse.org/capella/)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
