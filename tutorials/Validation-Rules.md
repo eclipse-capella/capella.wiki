@@ -45,7 +45,7 @@ The contribution to the extension point is done in the plugin.xml file of the pl
 
 ### Detail of the different fields
 
-* `namespaceUri`: Namespace URI of one of the Capella metamodel subset. [see Metamodel](https://wiki.eclipse.org/Capella/Tutorials/Extensibility/Metamodel)
+* `namespaceUri`: Namespace URI of one of the Capella metamodel subset. [see Metamodel](https://github.com/eclipse/capella/wiki/Metamodel)
 
 * `categories`: [See definition of all categories](https://github.com/eclipse/capella/blob/master/core/plugins/org.polarsys.capella.core.validation/plugin.xml)
 
