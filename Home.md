@@ -8,11 +8,13 @@
 ### Development
 * [Jenkins](https://ci.eclipse.org/capella/)
 * [Download space](https://download.eclipse.org/capella/)
-* [Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
-* [Developers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
+* [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
 * [Sonar](https://sonar.eclipse.org/)
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
+
+### Extends Capella
+* [Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
 
 ### Community
 * [Website](https://www.eclipse.org/capella/)
