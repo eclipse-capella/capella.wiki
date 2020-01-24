@@ -1,15 +1,21 @@
 ### Information
 
-[Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/01.%20Overview/1.1.%20Introduction%20to%20Capella.mediawiki)
-
-[Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
-
-[Roadmap](https://wiki.eclipse.org/Capella/Roadmap)
-
-[Releases](https://github.com/eclipse/capella/releases)
+* [Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/01.%20Overview/1.1.%20Introduction%20to%20Capella.mediawiki)
+* [Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
+* [Roadmap](https://wiki.eclipse.org/Capella/Roadmap)
+* [Releases](https://github.com/eclipse/capella/releases)
 
 ### Development
+* [Jenkins](https://ci.eclipse.org/capella/)
+* [Download space](https://download.eclipse.org/capella/)
+* [Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
+* [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
+* [Developers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
+* [Sonar](https://sonar.eclipse.org/)
+* [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
 
-[Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
-
-[Developers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
+### Community
+* [Website](https://www.eclipse.org/capella/)
+* [Forum](https://www.eclipse.org/forums/index.php/i/11/)
+* [Twitter](https://twitter.com/capella_arcadia)
+* [LinkedIn](https://www.linkedin.com/company/capella-modelling-workbench)
