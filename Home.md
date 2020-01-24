@@ -10,6 +10,6 @@
 
 ### Development
 
-[Tutorials](https://wiki.eclipse.org/Capella/Tutorials)
+[Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
 
 [Developers Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
