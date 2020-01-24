@@ -9,7 +9,7 @@ It provides one contextual action to force the refresh of sub Sirius
 representations, even on Team for Capella (Sirius refreshes disabled by 
 default).
 
-[[images/ReleaseNotes/1_005.png]]
+[[images/1_005.png]]
 
 ## Semantic Browser upgrades
 
@@ -19,7 +19,7 @@ Contextual Elements and Elements of interest selecting a Diagram in Project Expl
 
 
 
-[[images/ReleaseNotes/1_002.png]]
+[[images/1_002.png]]
 
 
 
@@ -32,28 +32,28 @@ oriented by default. The orientation is left-to-right: merges can only
 be applied to the model on the right while the model on the left is 
 guaranteed to remain unchanged.
 
-[[images/ReleaseNotes/1.png]]
+[[images/1.png]]
 
 To slightly improve the readability of the user interface, the 
 number of differences is represented in a distinct color (light blue). 
 Model elements that are containers with no difference are represented in
  a specific style: gray and italics.
 
-[[images/ReleaseNotes/1_003.png]]
+[[images/1_003.png]]
 
 A new tool named "Open in dedicated editor" is applicable to textual properties.
 
-[[images/ReleaseNotes/1_004.png]]
+[[images/1_004.png]]
 
 It makes it possible to perform a fine-grained comparison and 
 merge at the level of lines and words in the text. Copy/paste and manual
  modifications are supported.
 
-[[images/ReleaseNotes/1_029.png]]
+[[images/1_029.png]]
 
 In a three-way comparison, the textual value of the property in the ancestor is also visible.
 
-[[images/ReleaseNotes/1_028.png]]
+[[images/1_028.png]]
 
 ## Cloning diagram copy &amp; paste all properties related to diagram
 
@@ -69,7 +69,7 @@ Cloning a diagram paste all features associated to original diagram&nbsp;:
 
 
 
-[[images/ReleaseNotes/1_010.png]]
+[[images/1_010.png]]
 
 
 
@@ -79,7 +79,7 @@ Cloning a diagram paste all features associated to original diagram&nbsp;:
 
 Parts are hidden by default in Capella Project Explorer (i.e. the filter Hide all Capella parts is activated by default
 
-[[images/ReleaseNotes/1_009.png]]
+[[images/1_009.png]]
 
 Capella Explorer might hide some model elements due to some 
 active filters (e.g. Parts, Ports, Component Exchanges, Properties 
@@ -97,7 +97,7 @@ unhide Property Package hidden by default).
 
 
 
-[[images/ReleaseNotes/1_024.png]]
+[[images/1_024.png]]
 
 ## Physical paths may display some invalid links due to cycles
 
@@ -111,12 +111,12 @@ same connectors.
 
 
 
-[[images/ReleaseNotes/1_006.png]]
+[[images/1_006.png]]
 
 ## Mass Editing &amp; Visualization in Capella  =
-[[images/ReleaseNotes/1_035.png]]
+[[images/1_035.png]]
 
-[[images/ReleaseNotes/1_032.png]]
+[[images/1_032.png]]
 
 Two new features for Capella 1.3.0 based on Eclipse NatTable:
 
@@ -126,7 +126,7 @@ Two new features for Capella 1.3.0 based on Eclipse NatTable:
        As a User customize your experience (column hide, show, reorder …)
        As a Developer add your own columns and control your user’s interaction
 </pre>
-[[images/ReleaseNotes/1_038.png]]
+[[images/1_038.png]]
 
 Visualization view&nbsp;: ability to custom and to visualize the 
 common attributes for different model components, or even explore and 
@@ -136,7 +136,7 @@ directly modify the state of query results
    Group model elements according to their attributes, properties and relationships with other elements
    Identify model incoherencies (functions that are not allocated…)
 </pre>
-[[images/ReleaseNotes/1_013.png]]
+[[images/1_013.png]]
 
 
 
@@ -162,7 +162,7 @@ The purpose of this work is to provide a new relation called
 "Elements of Interest" between diagrams and model elements for 
 navigation and documentation purpose
 
-[[images/ReleaseNotes/1.PNG]]
+[[images/1.PNG]]
 
 This work will provide:
 
@@ -177,7 +177,7 @@ The purpose of this work is to allow organization of diagrams per
 package when several diagrams are defined under the same model element 
 (e.g. all SAB diagrams are defined under the system)
 
-[[images/ReleaseNotes/1_002.PNG]]
+[[images/1_002.PNG]]
 
 
 
@@ -192,18 +192,18 @@ Organization of the diagrams per packages in the Project Explorer
 </pre>
 <pre>Furthermore, you can also embed another sample projects by adding them into the Samples folder of the installation location, they will be listed in the import wizard.
 </pre>
-[[images/ReleaseNotes/1_040.png]]
-[[images/ReleaseNotes/1_034.png]]
+[[images/1_040.png]]
+[[images/1_034.png]]
 
 ## Multi selections for  'Show In Capella Explorer' menu
 
 On diagrams, you can now select many elements and highlight them in Capella Project Explorer.
 
-[[images/ReleaseNotes/1_031.png]]
+[[images/1_031.png]]
 
 On Mass Visualization, It will also work when many elements are displayed in a cell
 
-[[images/ReleaseNotes/1_025.png]]
+[[images/1_025.png]]
 
 
 
@@ -223,7 +223,7 @@ In Capella 1.3.0 / Capella 1.3.0, F7 shortcut still selects all
 related elements, but a menu allowing a fine selection like Go to did is
  also available.
 
-[[images/ReleaseNotes/1_014.png]]
+[[images/1_014.png]]
 
 
 
@@ -244,7 +244,7 @@ selects the elements contained in the selection area AND also those
 which cross it ) and Left to Right (i.e. it selects the elements 
 contained in the selection area) will be applied with the Alt button.
 
-[[images/ReleaseNotes/1_011.png]]
+[[images/1_011.png]]
 
 
 
@@ -268,7 +268,7 @@ For instance, select a function and right click on the contextual
 menu "Select/Elements of Same Type" to select all functions of a SAB 
 diagram:
 
-[[images/ReleaseNotes/1_030.png]]
+[[images/1_030.png]]
 
 ## Export Representations as Images with auto-scaling with better resolution - 1.2.1
 
@@ -281,14 +281,14 @@ optimized and you can select the image size for all your export in the
 preference page Sirius &gt; Sirius Diagram, or custom it for each export
  Export Representations as Images.
 
-[[images/ReleaseNotes/1_017.png]]
+[[images/1_017.png]]
 
 ## Mode State Machine and Sirius ("Make height and width same size", "Auto size") - 1.2.1
 
 Both command from diagram tool bar "Make height and width same size" 
 and "Auto size" are applicable on States and Regions in MSM diagrams
 
-[[images/ReleaseNotes/1_021.png]]
+[[images/1_021.png]]
 
 ## Add the ability to add blank space vertically on Sequence diagrams
 
@@ -306,7 +306,7 @@ combination on Sequence diagrams (even if grid is not displayed).
 
 Note: for the moment, this capability is not available on other kinds of diagram, more complex story to prioritize.
 
-[[images/ReleaseNotes/1_039.png]]
+[[images/1_039.png]]
 
 
 
@@ -318,7 +318,7 @@ The purpose of this work is to provide a way to create graphical
 links toward existing diagrams with text, through a new palette tool 
 "Representation Link" next to Note/Text features.
 
-[[images/ReleaseNotes/1_026.png]]
+[[images/1_026.png]]
 
 This work provide:
 
@@ -337,7 +337,7 @@ This new tool (next to Notes) allows to restrict the list of possible
  edge creation tools (possibly only one edge or no one) according to the
  selected source and target.
 
-[[images/ReleaseNotes/1_016.png]]
+[[images/1_016.png]]
 
 ## Provide facilities to arrange diagrams: new Sirius layers to manage hidden elements
 
@@ -346,7 +346,7 @@ New Sirius toolbar group of buttons to ease diagram analysis and arrangement:
 <pre>   Visibility Mode (delivered with Capella 1.3.0)
    
 </pre>
-[[images/ReleaseNotes/1_037.png]]
+[[images/1_037.png]]
 
 
 
@@ -374,20 +374,20 @@ This sort of "layer" is non persisted: when a diagram is closed, the "Visibility
 
 
 
-[[images/ReleaseNotes/1_023.png]]
+[[images/1_023.png]]
 
 Previously, this analysis was possible only through diagram 
 toolbar wizards (Show ), non ergonomic way to manage visibility or 
 pinning.
 
-[[images/ReleaseNotes/1_015.png]]
+[[images/1_015.png]]
 
 For better performance, if a diagram has a lot of hidden 
 elements, it is recommended to clean it (using this "layer" or wizard or
  better "Remove Hidden Elements" command) and use "Unsynchronized" mode 
 clicking on diagram background. 
 
-[[images/ReleaseNotes/1_041.png]]
+[[images/1_041.png]]
 
 ## Quick Fix to clean invalid link of Constraints
 
@@ -401,9 +401,9 @@ A new diagram preference is available to display the status of a
 Function chain, Physical Path or Operational Process. By default, 
 showing an Incomplete Chain/Path/Process is deactivated.
 
-[[images/ReleaseNotes/1_008.png]]
+[[images/1_008.png]]
 
-[[images/ReleaseNotes/1_022.png]]
+[[images/1_022.png]]
 
 ## Other
 
@@ -411,7 +411,7 @@ Have a look to "User-Visible Changes" delivered on Sirius for Capella 1.3.x at <
 
 
 ## Release Notes (API changes &amp; Metamodel changes) are embedded in Eclipse Help of Capella and Team for Capella
-[[images/ReleaseNotes/1_019.png]]
+[[images/1_019.png]]
 
 ## Capella Tips &amp; Tricks are up-to-date with all facilities to improve user daily work
-[[images/ReleaseNotes/1_036.png]]
+[[images/1_036.png]]

@@ -89,24 +89,24 @@ dialog
 
 
 
-[[images/ReleaseNotes/800px-Image2016-12-14_22-51-13.png]]
+[[images/800px-Image2016-12-14_22-51-13.png]]
 
 ### Update Connections from RECs to RPLs
 
 Update Connections from RECs to RPLs
 
-[[images/ReleaseNotes/500px-Image2016-12-14_23-6-49.png]]
+[[images/500px-Image2016-12-14_23-6-49.png]]
 
 
 
-[[images/ReleaseNotes/600px-OCD_MA008.png]]
+[[images/600px-OCD_MA008.png]]
 
 
 
-[[images/ReleaseNotes/600px-OCD_MA008_2.png]]
+[[images/600px-OCD_MA008_2.png]]
 
 ### Support of concurrent Regions in Modes and States diagrams
-[[images/ReleaseNotes/WN_Region.JPG]]
+[[images/WN_Region.JPG]]
 
 ### Multiple Entry, DoActivity, Exit, Effects on State/Mode / Transitions
 
@@ -114,7 +114,7 @@ It is now possible to describe many Entry / do Activity / Exit on a State/Mode a
 
 
 
-[[images/ReleaseNotes/Entrycard.png]]
+[[images/Entrycard.png]]
 
 ### Enhance the reading of Capella diagram with gradient colors
 
@@ -179,19 +179,19 @@ Initial integration with Git and SVN exist: they are only available as
 technical Eclipse features for the moment, to be made available as 
 Capella add-ons later.
 
-[[images/ReleaseNotes/900px-Image2016-11-30_13-54-30.png]]
+[[images/900px-Image2016-11-30_13-54-30.png]]
 
 
 
 
 
-[[images/ReleaseNotes/400px-LH_IFE.png]]
+[[images/400px-LH_IFE.png]]
 
 ### Capella 1.1.0 support multiple screens
 
 With Capella 1.1 based on Eclipse Mars, you can detach an editor outside Eclipse and work with it in other screen.
 
-[[images/ReleaseNotes/600px-Image2016-10-11_19-34-32.png]]
+[[images/600px-Image2016-10-11_19-34-32.png]]
 
 ### Behavior inconsistency for Diagram toolbar actions "Make height and width same size" &amp; "Apply the appearance"
 * The "Apply the appearance" action will consider the last 
@@ -236,7 +236,7 @@ component, when containers are positioned very close to each other.
 
 
 
-[[images/ReleaseNotes/Image2016-6-28_15-3-16.png]]
+[[images/Image2016-6-28_15-3-16.png]]
 
 ### Labels of exchanges cannot be moved when clicking on the border (when the mouse icon changes to a cross)
 
@@ -249,7 +249,7 @@ By selecting multiple edges with ports and pressing F3 key, you can move them si
 
 
 
-[[images/ReleaseNotes/Move_multiple_edges_with_ports.png]]
+[[images/Move_multiple_edges_with_ports.png]]
 
 ### Snap back labels on edge selection
 
@@ -283,7 +283,7 @@ connected to "ports", the "port" is moved too.
 * Layout/Straighten/To bottom
 * Layout/Straighten/To left
 * Layout/Straighten/To right
-[[images/ReleaseNotes/600px-Image2016-10-3_15-32-26.png]]
+[[images/600px-Image2016-10-3_15-32-26.png]]
 
 ### Extend the copy/paste layout in copy format, paste format/layout/style
 
@@ -298,7 +298,7 @@ By default, default diagram Copy (Ctrl+C) and Paste (Ctrl+V) paste model
  and diagram element format. But now, other sub menus are available to 
 paste only layout or style.
 
-[[images/ReleaseNotes/Copypaste.png]]
+[[images/Copypaste.png]]
 
 ### Diagram export and gradients
 

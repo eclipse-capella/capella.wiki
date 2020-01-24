@@ -2,22 +2,22 @@
 
 ## Enhancements
 * 2024 - Display Property values on diagrams
-[[images/ReleaseNotes/1_018.png]]
+[[images/1_018.png]]
 
 * 2085 - Richtext editors for descriptions
-[[images/ReleaseNotes/1_042.png]]
+[[images/1_042.png]]
 
 * 1780 - Create REC of entire project
-[[images/ReleaseNotes/1_027.png]]
+[[images/1_027.png]]
 
 * 1673 - Ability to move elements into a library
-[[images/ReleaseNotes/1_033.png]]
+[[images/1_033.png]]
 
 * 1801 - Ability to store RPL elements in specific packages 
-[[images/ReleaseNotes/1_020.png]]
+[[images/1_020.png]]
 
 * 2041 - Ability to add multiple InstanceRoles for a single represented instance 
-[[images/ReleaseNotes/1_007.png]]
+[[images/1_007.png]]
 
 
 

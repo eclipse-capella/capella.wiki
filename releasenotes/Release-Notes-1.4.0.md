@@ -8,7 +8,7 @@ of Actor. Actor can be now distinguished from normal Components by the
 Component.actor attribute.
 * A new attribute Component.human has been added to represent the concept of Human.
 * Human Component is always a leaf (not decomposable)
-[[images/ReleaseNotes/Capella1_002.png]]
+[[images/Capella1_002.png]]
 
 ### Components are no longer separated from Actors, defining the Structure
 * There are no more System meta-classes. The System of an 
@@ -17,7 +17,7 @@ architecture is understood as the first Component found in the Structure
 * Actor can contain Components and Actors. Component can contain 
 Components and Actors. It allows to define Actors deploying part of the 
 system and vice versa.
-[[images/ReleaseNotes/Capella1_008.png]]
+[[images/Capella1_008.png]]
 
 ### Better display and usability for Component elements and Parts
 
@@ -27,13 +27,13 @@ For the one displaying Parts of Components, they are simplified
 by decorating the Component icon which is reused. In the Capella Project
  Explorer view, labels of Part elements are displayed italic.
 
-[[images/ReleaseNotes/Capella1_011.png]]
+[[images/Capella1_011.png]]
 
 If the option "Reuse of components through parts" is activated, 
 on diagrams, icon of components are decorated to represent Part 
 elements.
 
-[[images/ReleaseNotes/Capella1_012.png]]
+[[images/Capella1_012.png]]
 
 ## Capella capabilities in order to filter and save/export/share a custom EPF profile
 
@@ -46,7 +46,7 @@ predefined in the Capabilities preference page are:
  Engineering concepts, for instance the behavior component concept
 * Capella Phases includes functionalities available in different Capella phases, for instance the Operational Analysis phase.
 * Capella Tools includes various Capella tools, for instance the Transitions tool
-[[images/ReleaseNotes/Capella1_005.png]]
+[[images/Capella1_005.png]]
 
 ## Better insertion of components into diagrams
 
@@ -59,13 +59,13 @@ The search bar above filtered trees was reduced with new filtering
 options and the search in Description button was removed: simply hit 
 Enter to trigger the search.
 
-[[images/ReleaseNotes/Capella1_014.png]]
+[[images/Capella1_014.png]]
 
 The filtered tree is used in the Capella Project Explorer view 
 and many others wizards like Transfer Dialog, Replicable Elements 
 Dialog, Delete Dialog, etc.
 
-[[images/ReleaseNotes/Capella1_007.png]]
+[[images/Capella1_007.png]]
 
 New Quick Filters menu offers 3 quick actions:
 
@@ -88,7 +88,7 @@ documentation of Sirius representations.
 information about referenced elements, like new "Properties" heading 
 giving Type and some additional attributes (e.g Actor).
 
-[[images/ReleaseNotes/Capella1_004.png]]
+[[images/Capella1_004.png]]
 
 ## Added Capella in the Tips and Tricks help menu
 
@@ -96,16 +96,16 @@ Opening Tips and Tricks in Capella Help menu, will redirect the user
 towards the help documentation in Capella Guide &gt; User Manual &gt; 
 Tips and Tricks.
 
-[[images/ReleaseNotes/Capella1_006.png]]
+[[images/Capella1_006.png]]
 
 ## Simplification of Capella Preference update for Delete page
-[[images/ReleaseNotes/Capella1_009.png]]
+[[images/Capella1_009.png]]
 
 ## Added preferences to select CSV delimiter used in export
 * The available delimiters are the one in the picture below
 * The default delimiter is "comma"
 * The user can chose another delimiter by selecting the "other" radio box and entering a single character
-[[images/ReleaseNotes/Capella1.png]]
+[[images/Capella1.png]]
 
 ## Integration of Eclipse EGit and Capella DiffMerge capabilities in Capella - Comparison with Git and Version Control Systems (VCS) ## 
 
@@ -170,10 +170,10 @@ category of Semantic Browser. Capability also available for
 Cybersecurity Viewpoint in order to display assigned values.
 
 * In Semantic Browser
-[[images/ReleaseNotes/Capella1_013.png]]
+[[images/Capella1_013.png]]
 
 * In Mass Visualization
-[[images/ReleaseNotes/Capella1_010.png]]
+[[images/Capella1_010.png]]
 
 ## Organize diagrams in Project Explorer (Blank Diagrams&nbsp;: IDBs and XABs)
 
@@ -182,4 +182,4 @@ between Components or Component packages. For example, a sub-package can
  be created under the Logical System to group certain LAB diagrams as 
 follows:
 
-[[images/ReleaseNotes/Capella1_003.png]]
+[[images/Capella1_003.png]]

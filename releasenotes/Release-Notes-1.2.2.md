@@ -17,7 +17,7 @@ It may come from models managed&nbsp;:
 
 You can also remove these invalid representations using the "delete" command through Project Explorer.
 
-[[images/ReleaseNotes/1_012.png]]
+[[images/1_012.png]]
 
 
 
@@ -29,7 +29,7 @@ The purpose of this work is to provide a new relation called
 "Elements of Interest" between diagrams and model elements for 
 navigation and documentation purpose
 
-[[images/ReleaseNotes/1.PNG]]
+[[images/1.PNG]]
 
 This work will provide:
 
@@ -44,7 +44,7 @@ The purpose of this work is to allow organization of diagrams per
 package when several diagrams are defined under the same model element 
 (e.g. all SAB diagrams are defined under the system)
 
-[[images/ReleaseNotes/1_002.PNG]]
+[[images/1_002.PNG]]
 
 
 

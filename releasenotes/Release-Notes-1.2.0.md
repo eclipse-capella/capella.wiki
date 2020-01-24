@@ -46,7 +46,7 @@ deactivated via the dedicated preference page.
 
 
 
-[[images/ReleaseNotes/UsageMonitoringPref.png]]
+[[images/UsageMonitoringPref.png]]
 
 ### Capella based on Eclipse Neon
 
@@ -63,7 +63,7 @@ For instance, we can mention 2 nice ergonomic features available in Capella Proj
 
 Linked Text editor is now editable. Users can use the key "Ctrl+Space" to add links to model elements
 
-[[images/ReleaseNotes/OpaqueExpressionEditor.png]]
+[[images/OpaqueExpressionEditor.png]]
 
 ### Unused Constraint are detected through a new Validation Rule I_36 (back-ported to Capella 1.1.2)
 
@@ -71,7 +71,7 @@ New validation rule (I_36) with related quickfix checks whether a
 Constraint isn't used in the model (constraining an element or used 
 through Guard / Pre-Postcondition, context)
 
-[[images/ReleaseNotes/I_36.png]]
+[[images/I_36.png]]
 
 <h4>Ease
  the Constraint edition for Guards, Pre/Post condition, Exchange 
@@ -85,14 +85,14 @@ Constraint edition is facilitated, with Linked Text and Content Assist for:
 * Exchange Context on Scenario
 * Expression on Change Event and Time Event
 * Owned Specification on Constraint
-[[images/ReleaseNotes/ConstraintEdition.png]]
+[[images/ConstraintEdition.png]]
 
 ### Provide a specific blue color for functions allocated to Actors (back-ported to Capella 1.1.2)
 
 In Project Explorer, Semantic Browser and wizards, Functions directly
  allocated to Actors (i.e. Actor Functions) are now displayed in blue.
 
-[[images/ReleaseNotes/ActorFunction.png]]
+[[images/ActorFunction.png]]
 
 ### Project migration more explicit and better documented (back-ported to Capella 1.1.1)
 
@@ -103,7 +103,7 @@ Advanced migration menus (on model or diagram files) hare been masked by
 A new Migration category is available in Preferences: Capella &gt; 
 Commands Configurability &gt; Commands
 
-[[images/ReleaseNotes/MigrationMenu.png]]
+[[images/MigrationMenu.png]]
 
 ### Optimize DCON_01 Pattern Conformance check and provide quickfix to clean unreferenced patterns (back-ported to Capella 1.1.1)
 
@@ -111,13 +111,13 @@ If there is no catalog at all or all catalogs are closed, the rule
 DCON_01 stops with the error message “No catalog found or all catalogs 
 are closed”.
 
-[[images/ReleaseNotes/DCON_01.png]]
+[[images/DCON_01.png]]
 
 In case of pattern not being loaded, the rule DCON_01 proposes 2 quickfixes:
 
 * The first one is a soft delete in which only pattern instances are deleted, instantiated pattern elements are kept.
 * The second one is a hard delete in which both pattern instances and instantiated pattern elements are deleted.
-[[images/ReleaseNotes/DCON_01_Quickfixes.png]]
+[[images/DCON_01_Quickfixes.png]]
 
 <h4>New
  validation rule DCON_03 to detect invalid pattern instances and provide
@@ -139,7 +139,7 @@ Exchange Item which is not allocated to any connected Functional
 Exchange. A quickfix allows to remove those exchange items from the 
 allocating port.
 
-[[images/ReleaseNotes/DCOM_21.png]]
+[[images/DCOM_21.png]]
 
 ### New Validation Rule DCOM 22 – Unsynchronized Function Port Exchange Items (back-ported to Capella 1.0.5)
 
@@ -148,7 +148,7 @@ This new rule generates a warning if i) outgoing Functional Exchanges
 ii) incoming Functional Exchanges to the same Function Port do not 
 convey the same Exchange Items. The rule is by default disabled.
 
-[[images/ReleaseNotes/DCOM_22.png]]
+[[images/DCOM_22.png]]
 
 ### New Validation Rule I 35 – Related Functional Exchanges must have identical names (back-ported to Capella 1.0.5)
 
@@ -156,7 +156,7 @@ This new rule generates a warning for Functional Exchanges connected
 to the same Function Port and do not have identical names. The rule is 
 by default disabled.
 
-[[images/ReleaseNotes/I_35.png]]
+[[images/I_35.png]]
 
 ### New Validation Rule DWF_I 23 – Compare expected and actual Exchange Items on generated Interfaces (back-ported to Capella 1.0.5)
 
@@ -166,10 +166,10 @@ allocated Functions” modelling accelerator and proposes several
 quickfixes.
 
 * In case of Exchange Item being present on the Interface but not on any Functional/Component Exchanges
-[[images/ReleaseNotes/I_23_Case1.png]]
+[[images/I_23_Case1.png]]
 
 * In case of Exchange Item being present on Functional/Component Exchanges but not on any generated Interfaces
-[[images/ReleaseNotes/I_23_Case2.png]]
+[[images/I_23_Case2.png]]
 
 ### Propagate/Synchronize Exchange Items to Function Ports (back-ported to Capella 1.0.5)
 
@@ -194,14 +194,14 @@ must hold:
 
 
 
-[[images/ReleaseNotes/InterfaceGeneration_Case1.png]]
+[[images/InterfaceGeneration_Case1.png]]
 
 
 2. A Functional Exchange is allocated on a Component Exchange that is connected to the Component Port
 
 
 
-[[images/ReleaseNotes/InterfaceGeneration_Case2.png]]
+[[images/InterfaceGeneration_Case2.png]]
 
 
 
@@ -221,7 +221,7 @@ language (see AQL documentation, link available in Capella Help Content)
 
 
 
-[[images/ReleaseNotes/AQL.png]]
+[[images/AQL.png]]
 
 ### Diagram palette tool ergonomic: merge insert Function and insert Actor Function tools
 
@@ -232,11 +232,11 @@ In XDFB diagram, the "insert Actor Functions" tool was removed and its behavior 
 
 From a Capability Realization, involved Actors and Components can be navigated:
 
-[[images/ReleaseNotes/CapabilityRealization_involvedActorsComponents.png]]
+[[images/CapabilityRealization_involvedActorsComponents.png]]
 
 From either a Logical Actor or a Logical Component, involving Capability Realizations can be navigated:
 
-[[images/ReleaseNotes/LogicalActor_CapabilityRealization.png]]
+[[images/LogicalActor_CapabilityRealization.png]]
 
 ### Do not allow to modify Physical Component Nature through Properties to avoid model inconsistency
 
@@ -246,7 +246,7 @@ Capella/Model preference page.
 
 
 
-[[images/ReleaseNotes/PhysicalComponentNature.png]]
+[[images/PhysicalComponentNature.png]]
 
 ### Enhance Capella diff merge matching policies to manage complex use cases
 
@@ -258,18 +258,18 @@ predefined usages and advanced usages, and avoid exposing non-experts to
 
 
 
-[[images/ReleaseNotes/EnhancedDiffMerge_1.png]]
+[[images/EnhancedDiffMerge_1.png]]
 
 
 
-[[images/ReleaseNotes/EnhancedDiffMerge_2.png]]
+[[images/EnhancedDiffMerge_2.png]]
 
 
 Each item in the GUI has an associated tooltip that provides some explanations
 
 
 
-[[images/ReleaseNotes/EnhancedDiffMerge_3.png]]
+[[images/EnhancedDiffMerge_3.png]]
 
 
 The Diff Merge editor has been enhanced, providing for instance the 
@@ -278,7 +278,7 @@ changed.
 
 
 
-[[images/ReleaseNotes/EnhancedDiffMerge_4.png]]
+[[images/EnhancedDiffMerge_4.png]]
 
 ### Computed simplified links between parent components
 
@@ -302,7 +302,7 @@ simplified links in order not to modify the current display).
 
 
 
-[[images/ReleaseNotes/SimplifiedLinks.png]]
+[[images/SimplifiedLinks.png]]
 
 ### Provide Migration in command line for Capella filesystem models
 
@@ -328,7 +328,7 @@ elements from a project/library to a referenced library.
 
 
 
-[[images/ReleaseNotes/ModelElementTransfer.png]]
+[[images/ModelElementTransfer.png]]
 
 
 It detects illegal backreferences and check Capella Semantic Validation 
@@ -337,7 +337,7 @@ avoid model inconsistency.
 
 
 
-[[images/ReleaseNotes/ModelElementTransfer_1.png]]
+[[images/ModelElementTransfer_1.png]]
 
 ### Provide a read only capability on instantiate RPL
 
@@ -350,26 +350,26 @@ back and an error dialog will open, indicating which changes were not in
 
 
 
-[[images/ReleaseNotes/RPLCompliancy.png]]
+[[images/RPLCompliancy.png]]
 
 ### Straighten Edges Horizontally or Vertically enhancement
 
 Four additional contextual menus are added under "Layout  &gt; Straighten" for selection of one or more edges.
 
 * "To Top"  or "To bottom"
-[[images/ReleaseNotes/Straighten_1.png]]
+[[images/Straighten_1.png]]
 
 * "To left"  or "To right" 
-[[images/ReleaseNotes/Straighten_2.png]]
+[[images/Straighten_2.png]]
 
 
 Some special cases when less straightening options are proposed:
 
 * "To bottom" is disable because over lapping of ports are not possible
-[[images/ReleaseNotes/Straighten_3.png]]
+[[images/Straighten_3.png]]
 
 * "To top" is disable because not possible to straighten the edge in void space
-[[images/ReleaseNotes/Straighten_4.png]]
+[[images/Straighten_4.png]]
 
 ### Usability of Straighten layout of edges
 
@@ -382,7 +382,7 @@ some cannot be modified. New capabilities to combine with other existing
 
 * "Straighten\With left side pinned" and "Straighten\With right side pinned" for horizontal layouting
 * "Straighten\With top side pinned" and "Straighten\With bottom side pinned" for vertical layouting
-[[images/ReleaseNotes/Straighten_5.png]]
+[[images/Straighten_5.png]]
 
 ### Remove "Bend-points" works on Rectilinear edges
 
@@ -390,14 +390,14 @@ The "Remove Bend-points" option on rectilinear edge, like Oblique Style Routing,
 
 
 
-[[images/ReleaseNotes/RemoveBenchPoints.png]]
+[[images/RemoveBenchPoints.png]]
 
 ### Edge creation improvements
 * Edge creation with ports are now snap correctly.
 * When a new "Rectilinear" edge is created horizontal or vertical, it
  is correctly created horizontal or vertical, without useless 
 rectilinear Bend-points.
-[[images/ReleaseNotes/EdgeCreation.png]]
+[[images/EdgeCreation.png]]
 
 ### Do not automatically scroll or provide a way to select element without scrolling
 
@@ -423,7 +423,7 @@ An Eclipse status bar message indicates if the selected diagram is
 
 
 
-[[images/ReleaseNotes/SynchronizationStatus.png]]
+[[images/SynchronizationStatus.png]]
 
 ### It is possible to create an edge to the opposite side of a node
 
@@ -431,7 +431,7 @@ When creating an edge, it is now possible to force to select the opposite side o
 
 
 
-[[images/ReleaseNotes/EdgeCreationToOppositeNode.png]]
+[[images/EdgeCreationToOppositeNode.png]]
 
 ### Ease the resize of fragments and inner Operands inside a Scenario
 
@@ -441,7 +441,7 @@ Inside a scenario, fragment resizing is now automatically done when:
    * User selects and resizes the bottom of the lower Operand side (inside this fragment)
    * User selects and resizes the top of the upper Operand side (inside this fragment).
 </pre>
-[[images/ReleaseNotes/FragmentResize.png]]
+[[images/FragmentResize.png]]
 
 ### Perform Sirius Actions on Multi-Selected Set of Model Elements
 * "Show Label" and "Hide Label work with a subset of diagram 
@@ -456,7 +456,7 @@ Provides auto-scaling (i.e. better resolution when exporting image from Sirius).
 
 
 
-[[images/ReleaseNotes/AutoScaling.png]]
+[[images/AutoScaling.png]]
 
 
 Due to performance issue, this functionality is not enabled by default 
@@ -467,7 +467,7 @@ have smart exported documents, through an eclipse.ini customization.
 
 
 
-[[images/ReleaseNotes/AutoScalingPreference.png]]
+[[images/AutoScalingPreference.png]]
 
 ### Performance enhancement
 * The first launch of Capella is much quicker in Capella 1.2.0 
@@ -475,7 +475,7 @@ thanks to the fix about plugin resolution algorithm in Eclipse Neon
 * Global Capella performance enhancement when refreshing diagrams: refresh time is divided by 2
 * Class Diagram performance enhancement when inserting/removing data or assigning a type to a property
 * New preferences not to expand trees in Transfer viewer Dialogs and to reduce label computation time
-[[images/ReleaseNotes/TransferViewerPref.png]]
+[[images/TransferViewerPref.png]]
 
 
 

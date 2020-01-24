@@ -18,13 +18,13 @@ Function. This implies that each Functional Chain contains a Involvement
 
 A example of two Functional Chains assembled through the means of the **Functional Exchange 2**.
 
-[[images/ReleaseNotes/Capella131_image1.png]]
+[[images/Capella131_image1.png]]
 
 ### Assembling Functional Chains by using a common Function
 
 A example of two Functional Chains assembled through the means of the common **System Function 3**. Please note that the source and target of the connecting Involvement Link are two Involvement Functions that both reference **System Function 3**.
 
-[[images/ReleaseNotes/Capella131_image2.png]]
+[[images/Capella131_image2.png]]
 
 ### Folding Involved Functional Chains
 
@@ -34,14 +34,14 @@ In order to do so, you must first select the the region of the
 Functional chain (this displays a button in the top left corner), and 
 then the **fold** button must be pressed as illustrated bellow.
 
-[[images/ReleaseNotes/Capella131_image3.png]]
+[[images/Capella131_image3.png]]
 
 Once the Functional Chain is folded, all the displayed 
 Involvement Links and Sequence Links having as source or target the now 
 hidden involvements will be displayed directly on the container 
 Functional Chain. Please note how the **Functional Exchange 2** edge has now as source the **Functional Chain 1** instead of the previous **System Function 2**.
 
-[[images/ReleaseNotes/Capella131_image4.png]]
+[[images/Capella131_image4.png]]
 
 ### Composite Functional Chains
 
@@ -49,9 +49,9 @@ Functional Chains can be involved in other Functional Chains, and thus producing
 
 Please note how **Functional Chain 1** and **Functional Chain 2** are involved in **Level2** which itself is involved in another Functional Chain.
 
-[[images/ReleaseNotes/Capella131_image5.png]]
+[[images/Capella131_image5.png]]
 
-[[images/ReleaseNotes/Capella131_image6.png]]
+[[images/Capella131_image6.png]]
 
 ## Sequencing and Controlling Functional Chains in Capella
 
@@ -66,13 +66,13 @@ More precisely, the target Function cannot produce its expected outputs
 before receiving the inputs produced by the source Function.
 * A Sequence Link has an optional triggering condition and can be combined with Control Nodes (OR, AND, ITERATE).
 <blockquote>
-[[images/ReleaseNotes/Capella131_image7.png]]
+[[images/Capella131_image7.png]]
 </blockquote>
-[[images/ReleaseNotes/Capella131_image8.png]]
+[[images/Capella131_image8.png]]
 
 The sequencing information can also be displayed in **xAB diagrams**. By default the associated elements are hidden, but they can be displayed by unchecking the **Hide Sequencing Information** filter.
 
-[[images/ReleaseNotes/Capella131_image9.png]]
+[[images/Capella131_image9.png]]
 
 ## "Show in Diagram Editor" (F10) manage multiple diagram instances selection and complex use cases (categories etc...)
 
@@ -81,7 +81,7 @@ The sequencing information can also be displayed in **xAB diagrams**. By default
 * **multiple selection and navigation** to related multiple diagram elements
 * **selection the whole category model elements (ports, exchanges)** in the diagram
 * multiple diagram selection of the same mappying
-[[images/ReleaseNotes/Capella131_image10.png]]
+[[images/Capella131_image10.png]]
 
 
 
@@ -96,26 +96,26 @@ New command **Functional Chain/Operational Process to Functional Scenario/Operat
 cases (i.e assembled chains and multiple functional chain involvement of
  same Function/Exchange) is fixed too.*
 * *order of sequence messages might be reordered based on FCD/OPCD sequencing information, no implemented yet.*
-[[images/ReleaseNotes/Capella131_image11.png]]
+[[images/Capella131_image11.png]]
 
-[[images/ReleaseNotes/Capella131_image12.png]]
+[[images/Capella131_image12.png]]
 
 New preference group in Transition/Generation page to control the 
 creation of interaction during initialization (with or without return 
 branch)
 
-[[images/ReleaseNotes/Capella131_image13.png]]
+[[images/Capella131_image13.png]]
 
 ## Better management of cut/copy/paste on diagrams
 * **Cut (Ctrl+x) is disabled for diagram model elements**, only Copy/Paste is supported
 * **Copying diagram elements and pasting them is a different diagram kind is disabled** (e.g. copy diagram model elements in CDB, pasted in xAB diagrams)&nbsp;:
-[[images/ReleaseNotes/Capella131_image14.png]]
+[[images/Capella131_image14.png]]
 
 * The contextual menu **Edit/Copy/Paste** on diagram only works on elements of type **note/text**
-[[images/ReleaseNotes/Capella131_image41.png]]
+[[images/Capella131_image41.png]]
 
 * A precondition is checked for the **Capella Copy/Paste (Ctrl + C / Ctrl + V)**  command on diagram elements
-[[images/ReleaseNotes/Capella131_image42.png]]
+[[images/Capella131_image42.png]]
 
 * The **Copy/Paste operation** takes into account the zoom factor (in/out) of the diagram in order to set pasted elements at the right location.
 
@@ -141,7 +141,7 @@ the current user edition and avoid it (e.g to avoid association creation
 <li>
 Enhancement of legacy validation rule **I_34**: based on same **Tarjan algorithm as** **DWF_D_55 [Live]**, enabled **on "System Engineering"** to detect all Data pkg cycles, with a QuickFix to get involved model elements.
 </ol>
-[[images/ReleaseNotes/Capella131_image15.png]]
+[[images/Capella131_image15.png]]
 
 
 
@@ -166,29 +166,29 @@ Optimized project renaming process and related Eclipse Help clarified:
 * Display in separate sections the ExchangeItems of the selected interface under the "*Exchange Items*".
 * Display all the inherited interfaces under the *"Generalized Elements"* section &amp; Display all the inheriting interfaces under the "*Generalizing Elements"* section.
 * info: The *"Generalized Elements"* and "*Generalizing Elements"* sections are now available for similar Generalization links.
-[[images/ReleaseNotes/Capella131_image16.png]]
+[[images/Capella131_image16.png]]
 
 ### Show the Source and the Target on all links (Generalization, Generic Trace, Allocation, Realization etc...)
-[[images/ReleaseNotes/Capella131_image17.png]]
+[[images/Capella131_image17.png]]
 
 ### Information about the associations in a Class Diagram in Semantic Browser
 * "*Roles*" of selected association is displayed in Current Element Category.
-[[images/ReleaseNotes/Capella131_image18.png]]
+[[images/Capella131_image18.png]]
 
 * Display "*Type*" of ExchangeItemElement and Collection.
-[[images/ReleaseNotes/Capella131_image19.png]]
+[[images/Capella131_image19.png]]
 
 ### Information about State Fragment linked Functions/Activities in Semantic Browser
 * Display "*Related Function*" or "*Related State*" on selection of State Fragment in Scenario Diagram.
-[[images/ReleaseNotes/Capella131_image20.png]]
+[[images/Capella131_image20.png]]
 
 ### Information about Allocated Component Ports and Allocating Physical Ports in Semantic Browser
 * Display "*Allocating*" and "*Allocated*" information of FunctionPort, ComponentPort and PhysicalPort in semantic browser.
-[[images/ReleaseNotes/Capella131_image21.png]]
+[[images/Capella131_image21.png]]
 
 ### Information about the Included/Extended/... Capabilities/Missions in Semantic Browser
 * *Display "Included", "Extended", "Involved Actors", "Involving Actors", "Exploited Capabilities" and "Exploiting Missions"* in semantic browser.
-[[images/ReleaseNotes/Capella131_image22.png]]
+[[images/Capella131_image22.png]]
 
 
 
@@ -196,7 +196,7 @@ Optimized project renaming process and related Eclipse Help clarified:
 
 ### Information about the Active Elements (computed) in all the parent States/Modes
 * *Display computed Active Elements (Functions, Functional Chains, Capabilities) in all parent States/Modes hierarchy.*
-[[images/ReleaseNotes/Capella131_image23.png]]
+[[images/Capella131_image23.png]]
 
 
 
@@ -210,19 +210,19 @@ In the property view of a REC's CatalogElementLink, it is now
 possible to make suffixable or not the target element without using the 
 "update REC" window:
 
-[[images/ReleaseNotes/Capella131_image24.png]]
+[[images/Capella131_image24.png]]
 
 But only on REC's CatalogElementLink, it is grayed for RPL's 
 CatalogElementLink and have an information tooltip to explain that you 
 have to update the REC link:
 
-[[images/ReleaseNotes/Capella131_image25.png]]
+[[images/Capella131_image25.png]]
 
 **"Naming differences on Suffixed Elements" filter:**
 
 The "Naming differences on Suffixed Elements" filter is now not active by default (Normal column):
 
-[[images/ReleaseNotes/Capella131_image26.png]]
+[[images/Capella131_image26.png]]
 
 So now, all naming updates of suffixed elements appear during a 
 REC/RPL update if RPL elements don't have the name of the corresponding 
@@ -247,7 +247,7 @@ Now, updates on 'suffixed' feature is not propagated from a REC to its RPL eleme
 
 You can also remove these invalid representations using the **"delete" command** through Project Explorer.
 
-[[images/ReleaseNotes/Capella131_image28.png]]
+[[images/Capella131_image28.png]]
 
 ## Upgrades on validation rules
 
@@ -335,13 +335,13 @@ having 2 IN links and 1 OUT link or 2 OUT links and 1 IN link.
 ## Upgrades on all Architecture Diagram Blank to Insert/Remove of Port Allocations in unsynchronized mode
 
 ### Added Component Port Allocation show/hide tool both in synchronized and unsynchronized mode
-[[images/ReleaseNotes/Capella131_image29.png]]
+[[images/Capella131_image29.png]]
 
 ### Added Port Allocation show/hide tool both in synchronized and unsynchronized mode
-[[images/ReleaseNotes/Capella131_image30.png]]
+[[images/Capella131_image30.png]]
 
 ### Show "DELEGATION" tag in show/hide transfer dialog for better usability
-[[images/ReleaseNotes/Capella131_image31.png]]
+[[images/Capella131_image31.png]]
 
 
 
@@ -355,7 +355,7 @@ Added Tools for Contextual Capability Realization Involvement ([CRI]) Diagrams:
 
 Added Relationships ToolUpgrade on Contextual (Detailed, External, Internal) Interface Diagrams ([CDI], [CEI], [CII])
 
-[[images/ReleaseNotes/Capella131_image32.png]]
+[[images/Capella131_image32.png]]
 
 
 
@@ -372,7 +372,7 @@ See related embedded documentation in Help Content *Capella Guide\User Manual\Us
 It detects **illegal backreferences and assistance to include mandatory model elements to move too.
 **
 
-[[images/ReleaseNotes/Capella131_image33.png]]
+[[images/Capella131_image33.png]]
 
 **
 **
@@ -394,23 +394,23 @@ either "Force move" and do the correction in library with the help of validation
 or "Cancel move" and correct the semantic element move move before applying move action.
 </ol>
 </ol>
-[[images/ReleaseNotes/Capella131_image34.png]]
+[[images/Capella131_image34.png]]
 
 Note: **Orchestra URI migration is still out-of-scope for the moment**: you might have some lost Orchestra URI for model elements moved if you are in an Orchestra context
 
 ## Extensions Properties View for Capella Elements now properly displays all available PropertyValues and PropertyValueGroups from current project and referenced libraries ## 
-[[images/ReleaseNotes/Capella131_image35.png]]
-[[images/ReleaseNotes/Capella131_image36.png]]
+[[images/Capella131_image35.png]]
+[[images/Capella131_image36.png]]
 
 ## Capella Properties View for EnumerationPropertyValues now properly displays all available PropertyValueTypes from current project and referenced libraries ## 
-[[images/ReleaseNotes/Capella131_image37.png]]
-[[images/ReleaseNotes/Capella131_image38.png]]
+[[images/Capella131_image37.png]]
+[[images/Capella131_image38.png]]
 
 ## Management of categories and related delegations
 
 Related delegations of a displayed category are displayed as belonging to this category (only the first level).
 
-[[images/ReleaseNotes/Capella131_image390.png]]
+[[images/Capella131_image390.png]]
 
 ## New tool (Key Strokes) to remove blank space vertically in scenario diagrams
 
@@ -421,7 +421,7 @@ Related delegations of a displayed category are displayed as belonging to this c
 With 1.3.1, it is also possible to **add or remove space through this shortcut not only on the scenario background**, for instance **on diagram element** (e.g big fragment). It does not work a non Sirius graphical elements (e.g. Note, Text elements etc...) *
 *
 
-[[images/ReleaseNotes/Capella131_image43.png]]
+[[images/Capella131_image43.png]]
 
 ## Performance Improvement
 * In **xAB** diagram, the refresh operation is about **60% faster**
