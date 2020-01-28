@@ -14,6 +14,7 @@
 * [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
 * [Sonar](https://sonar.eclipse.org/)
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
+* [Platform](https://github.com/eclipse/capella/wiki/Platform)
 
 ### Extends Capella
 * [Capella Studio](https://wiki.eclipse.org/Capella/Studio)
