@@ -7,3 +7,5 @@
 * [XHTML Documentation Generation](https://github.com/eclipse/capella/wiki/XHTML-Documentation-Generation): Advanced lessons to customize the XHTML documentation generation (add-on)
 * [Command Line](https://github.com/eclipse/capella/wiki/Command-Line): Lessons on using and extending the Capella Command Line Mechanism.
 * [Viewpoint Development](https://github.com/eclipse/capella/wiki/Viewpoint-Development): Lessons on using and extending capella through viewpoints
+* [Write JUnit](https://github.com/eclipse/capella/wiki/Write-Junit): Lessons on how to write some Junit
+
