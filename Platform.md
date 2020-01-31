@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|---|
 |Platform|Win-Linux-Mac|Win-Linux-Mac|Win-Linux-Mac|Win-Linux-Mac|Win-Linux-Mac|Win-Linux-Mac|
 |Architecture|64b|64b|64b|32-64b|32-64b|32-64b|
-|Architecture|1.8.0.x|1.8.0.x|1.8.0.x|1.7.0.79|1.7.0.79|1.7.0.60|
+|Java|1.8.0.x|1.8.0.x|1.8.0.x|1.7.0.79|1.7.0.79|1.7.0.60|
 |![Eclipse](images/logo_eclipse_100.png)|[2019-06](https://download.eclipse.org/releases/2019-06/)|[Oxygen.3](https://download.eclipse.org/releases/oxygen/201803211000/)|[Neon.3](https://download.eclipse.org/releases/neon/201705151400/)|Mars|Juno|Juno|
 |Amalgam|1.11.x|1.10.x|1.9.x|1.8.x|1.7.x|-|
 |![Kitalpha](images/logo_kitalpha_100.png)|1.4.x|1.3.x|1.2.x|1.1.x|1.0.x|0.5.x|
