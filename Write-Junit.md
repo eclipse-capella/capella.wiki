@@ -52,6 +52,8 @@ In this plugin, many `DiagramContext` defining all tools
 
 In a Junit, a use of this diagram context, [CreateInterface.java](https://github.com/eclipse/capella/blob/91bc87ffa88a17ac5058e1d0d7f546e4ff5fc448/tests/plugins/org.polarsys.capella.test.diagram.tools.ju/src/org/polarsys/capella/test/diagram/tools/ju/idb/CreateInterface.java) testing that the tool is enabled and create correct element in the right container. (All the asserts are done in super implementations, so the test is readable even if we think it does nothing).
 
+Some other samples, [CreateFunction.java](https://github.com/eclipse/capella/blob/master/tests/plugins/org.polarsys.capella.test.diagram.tools.ju/src/org/polarsys/capella/test/diagram/tools/ju/xab/CreateFunction.java)
+or [PABStyleChecksDiagramElements.java](https://github.com/eclipse/capella/blob/master/tests/plugins/org.polarsys.capella.test.diagram.misc.ju/src/org/polarsys/capella/test/diagram/misc/ju/testcases/PABStyleChecksDiagramElements.java)
 
 * In [MANIFEST/MANIFEST.MF](https://github.com/eclipse/capella/blob/91bc87ffa88a17ac5058e1d0d7f546e4ff5fc448/tests/plugins/org.polarsys.capella.test.diagram.tools.ju/META-INF/MANIFEST.MF#L9) file we need to depend on `org.polarsys.capella.test.diagram.common.ju`
 
