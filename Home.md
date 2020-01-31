@@ -26,3 +26,4 @@
 * [Forum](https://www.eclipse.org/forums/index.php/i/11/)
 * [Twitter](https://twitter.com/capella_arcadia)
 * [LinkedIn](https://www.linkedin.com/company/capella-modelling-workbench)
+

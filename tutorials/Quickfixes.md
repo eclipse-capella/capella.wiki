@@ -31,6 +31,7 @@ The contribution to the extension point is done in the plugin.xml file of the pl
 * `label`: a short name for the quickfix
 * `ruleId`: the identifier of the rule the quickfix is related to 
 
+
 ## Quickfix implementation
 
 The [AbstractCapellaMarkerResolution](https://github.com/eclipse/capella/blob/master/core/plugins/org.polarsys.capella.core.validation.ui.ide/src/org/polarsys/capella/core/validation/ui/ide/quickfix/AbstractCapellaMarkerResolution.java) class provides some facilities to manage messages.
