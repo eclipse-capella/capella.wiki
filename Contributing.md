@@ -1,24 +1,21 @@
-Capella is a comprehensive, extensible and field-proven MBSE tool to
-successfully design system, software, and hardware architecture. Relying on
-Arcadia, a model-based methodology that covers each engineering phase, Capella
-helps systems architects to formalize specification and master architectural
-design
-
-* https://www.eclipse.org/projects/polarsys.capella
-
-## Developer resources
+## Github Repositories
 
 The project maintains the following source code repositories
 
 * https://github.com/eclipse/capella
-* https://github.com/eclipse/capella-basic-vp
+* https://github.com/eclipse/capella-studio
+* https://github.com/eclipse/capella-cybersecurity
 * https://github.com/eclipse/capella-filtering
 * https://github.com/eclipse/capella-requirements-vp
 * https://github.com/eclipse/capella-sss-transition
-* https://github.com/eclipse/capella-studio
-* https://github.com/eclipse/capella-tools
+* https://github.com/eclipse/capella-basic-vp
 * https://github.com/eclipse/capella-xhtml-docgen
+* https://github.com/eclipse/capella-vpms
+* https://github.com/eclipse/capella-tools
+* https://github.com/eclipse/capella-releng-parent
+* https://github.com/eclipse/capella-pipeline-library
 
+## Issues tracker
 
 This project uses Bugzilla to track ongoing development and issues.
 
@@ -51,21 +48,21 @@ Contact the project developers via the project's "dev" list.
 * https://eclipse.org/mailman/listinfo/capella-dev
 
 
-## Capella code requirements
+## Capella Code Guidelines
 
 ### Code Formatting
 If you contribute to Capella core, you have to import `capella.epf` preferences to use proper text formatting.
 (`File > Import > General > Preferences` and choose the `capella.epf` at the root of Capella Git repository with all options checked)
 
-### License headers for new source files
+### License headers
 Before submitting a patch, make sure that newly added source files have a proper license header. 
 The license header must be applied to `.java`, `.xml`, `.properties` files.
 
 You can refer to any existing file to see Copyright header format.
 
-### Update documentation
+### Documentation
 Please make sure that documentation is updated accordingly to new added features and changed interfaces.
 
-### Add/Update Automated tests
+### Automated tests
 Before submitting a patch, make sure that new added features and fixed issues are covered by automated tests.
 Tests are defined in tests/ git repository.
