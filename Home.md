@@ -5,9 +5,9 @@
 * [User manual](https://github.com/eclipse/capella/wiki/User-manual)
 * [Releases](https://github.com/eclipse/capella/releases)
 
-### Development
+### Capella Development
 * [Contributing](https://github.com/eclipse/capella/wiki/Contributing)
-* [Technical Information](https://wiki.polarsys.org/Capella/Technical_Information)
+* [How to?](https://github.com/eclipse/capella/wiki/Development-How-To)
 * [Jenkins](https://ci.eclipse.org/capella/)
 * [Download space](https://download.eclipse.org/capella/)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
