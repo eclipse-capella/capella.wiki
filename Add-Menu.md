@@ -40,7 +40,6 @@ An example importing elements from another DSL/metamodel to a Capella model with
    <menuContribution locationURI="popup:org.eclipse.ui.popup.any?after=additions">
       
       <menu id="org.polarsys.capella.xxxx"
-           icon="icons/full/etool16/plugin.gif"
            label="XXXXXX">
 
            <separator visible="true" name="mainCommands"/>
@@ -168,4 +167,4 @@ public class Command1Handler extends CommandHandler {
 }
 ```
 
-> And reference it into the `handler` section of the plugin.xml file (there shall have no warning)
+And reference it into the `handler` section of the plugin.xml file (there shall have no warning)
