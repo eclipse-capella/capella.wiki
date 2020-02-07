@@ -1,20 +1,17 @@
-# Development Platform
+## Development Platform
 
-## Enable Capella development in a Capella,
-
- In the top left, click on `Open Perspective` > `Show all` > `Debug`, and enable activities as asked by Capella. 
- It will enable Debug, development plugins, etc.
+See [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment) to use an IDE for development.
 
 ## How to create an basic addon adding a menu
 
 * Do `File` > `New` > `Plugin Project`
-* In the opened editor, Manifest.mf,
-  * in Dependencies, add for instance org.polarsys.capella.core.model.helpers org.polarsys.capella.core.model.handler
+* In the opened editor, (this editor can opened again if you double click on Manifest.mf file)
+  * in Dependencies, add for instance `org.eclipse.ui` `org.polarsys.capella.core.model.helpers` `org.polarsys.capella.core.model.handler`
   * in Extensions, click Add, and untick ‘show only extensions point from requiring plugin’
-     * add 'org.eclipse.ui.commands', 'org.eclipse.ui.handlers', 'org.eclipse.ui.menus'
-  * if you go to plugin.xml tab, you will see similar xml sections like : https://github.com/eclipse/capella/wiki/Add-Menu
+     * add `org.eclipse.ui.commands`, `org.eclipse.ui.handlers`, `org.eclipse.ui.menus` (when eclipse ask you to add them as dependencies, answer Yes)
+  * if you go to plugin.xml tab, you will see similar xml sections like in [Add a Menu](https://github.com/eclipse/capella/wiki/Add-Menu)
   * based on these extensions points, you will create a command, a menu containing the command, then a handler, which is java code done when user click the command.
-     * The Command1Handler in the sample, it set the name of a System Function. In this class, you can manipulate capella model elements as you want.
+     * The `Command1Handler` in the sample sets the name of a System Function. In this class, you can manipulate capella model elements as you want. (see [Edit an Element](https://github.com/eclipse/capella/wiki/Edit))
 
 ## Test you addon in Capella as Debug
 
