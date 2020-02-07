@@ -1,7 +1,7 @@
 * [Create Addons](https://github.com/eclipse/capella/wiki/Create-Addons): First steps to create an addon
-* [Metamodel](https://github.com/eclipse/capella/wiki/Metamodel): Capella Metamodel
 * [Add a Menu](https://github.com/eclipse/capella/wiki/Add-Menu): Add a menu on the right click menu, to edit elements
 * [Edit elements](https://github.com/eclipse/capella/wiki/Edit): Main API and how to edit elements
+* [Metamodel](https://github.com/eclipse/capella/wiki/Metamodel): Capella Metamodel
 * [Validation Rules](https://github.com/eclipse/capella/wiki/Validation-Rules): Lessons on using and extending the Capella Validation Rules Framework.
 * [Quick Fixes](https://github.com/eclipse/capella/wiki/Quickfixes): Lessons on using and extending the Capella Quick Fixes Mechanism.
 * [XHTML Documentation Generation](https://github.com/eclipse/capella/wiki/XHTML-Documentation-Generation): Advanced lessons to customize the XHTML documentation generation (add-on)
