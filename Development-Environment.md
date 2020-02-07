@@ -1,24 +1,34 @@
+You can code in any Eclipse Platform. If you have a Capella installed, you can even code in Capella, even it's not the recommended IDE.
+
+## Capella Studio
+
+If you are unfamiliar with Eclipse development, best way is to use [Capella Studio](https://www.polarsys.org/capella/download.html). It will ensure you to have all necessary extensions to develop.
+
 ## In a standard Eclipse Plugin Development platform
 
-- If you intend to contribute to Capella core code (for addons developements, you shall use a Capella Studio), one way is to use an standard Eclipse and run Capella as a Target Platform.
+You can download an [Eclipse Platform](https://www.eclipse.org/downloads/packages/), for instance an  *Eclipse Modeling Tools* if you intend to edit diagrams, or an *Eclipse IDE for Commiters* for a more general platform.
+
+Set Capella as a Target Platform:
 
 `Windows > Preferences > Plugin Development > Target Platform` and set the capella folder of a Capella installation.
 
 When running as Normal/Debug, you just have to choose `org.polarsys.capella.rcp.product` as `Product to Run`
 
-`Run > Run Configurations > Double Click on Eclipse Application to create a new Running Platform > Program to Run > org.polarsys.capella.rcp.product`
+`Run > Run Configurations` > Double Click on Eclipse Application to create a new Running Platform
+Then in `Program to Run`, choose `org.polarsys.capella.rcp.product`
 
-## Capella Studio
+> Note: except if you use an Eclipse Modeling Platform, you will not be able enrich existing diagrams of Capella. You will not be able to create extensions to enrich concepts of Capella. Use Capella Studio in that case.
 
-A development environment can also be configured manually by Installing a Capella Studio and install GIT adapter in it.
-
-* First, download and run Capella Studio ;
-* After launch, open Help then Install new software... wizard ; 
-* Type in EGit update site URL in Work with field and press ENTER ;
-* Tick Eclipse Git Team Provider then Next twice and Finish. 
-* Open Windows then Open Perspective and select Other.. Git ;
-
-## Automated Setup
+## Oomph Setup
 
 Another way to setup a capella development environment is by using the eclipse installer. See the [Oomph Setup](https://wiki.eclipse.org/Capella/Oomph_Setup) page for more info.
 * Wait and Accept when asked for restart
+
+## Enable Capella development in a Capella
+
+ You can still develop in Capella if you are in an hurry.
+
+ In the top right, click on `Open Perspective` > `Show all` > `Debug`, and enable activities as asked by Capella. 
+ It will enable Debug, development plugins, etc.
+
+> Note: you will not be able to create extensions to enrich concepts of Capella, or enrich existing diagrams.
