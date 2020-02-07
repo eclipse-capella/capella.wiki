@@ -17,7 +17,7 @@
 * [Platform](https://github.com/eclipse/capella/wiki/Platform)
 
 ### Extends Capella
-* [Capella Studio](https://wiki.eclipse.org/Capella/Studio)
+* [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment)
 * [Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
 * [Viewpoint Development](https://github.com/eclipse/capella/wiki/Viewpoint-Development)
 
