@@ -136,6 +136,13 @@ public abstract class CommandHandler extends AbstractHandler {
 ```
 
 ```java
+import java.util.Collection;
+
+import org.eclipse.emf.ecore.EObject;
+import org.polarsys.capella.common.ef.command.AbstractReadWriteCommand;
+import org.polarsys.capella.common.ef.command.ICommand;
+import org.polarsys.capella.core.data.ctx.SystemFunction;
+
 public class Command1Handler extends CommandHandler {
 	 
   @Override
