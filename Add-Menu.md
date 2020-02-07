@@ -99,6 +99,8 @@ An example importing elements from another DSL/metamodel to a Capella model with
 
 ## Command Handler
 
+Create a class for your command in the src folder (with java packages) similar to:
+
 You can inherit this following class and create an AbstractReadWriteCommand where you perform model modifications.
 
 ```java
@@ -165,3 +167,5 @@ public class Command1Handler extends CommandHandler {
   }
 }
 ```
+
+> And reference it into the `handler` section of the plugin.xml file (there shall have no warning)
