@@ -15,7 +15,7 @@ See [Development Environment](https://github.com/eclipse/capella/wiki/Developmen
 
 ## Test you addon in Capella as Debug
 
-In the Run Menu, Debug As, Eclipse Application, then it will launch a Capella in debug mode, with you new menu in it.
+In the `Run Menu`, `Debug Configuration`, double click on `Eclipse Application`. Ensure that `org.polarsys.capella.rcp.product` is selected in `Product to Run` in the right pane, then `Debug` it will launch a Capella in debug mode, with you new menu in it. If you click on an element of your model in the `Project Explorer` then menu shall appear.
 
 ## Deploy an addon
 
