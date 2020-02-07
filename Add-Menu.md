@@ -41,17 +41,13 @@ An example importing elements from another DSL/metamodel to a Capella model with
       
       <menu id="org.polarsys.capella.xxxx"
            icon="icons/full/etool16/plugin.gif"
-           label="REC / RPL">
+           label="XXXXXX">
 
            <separator visible="true" name="mainCommands"/>
-           <separator visible="true" name="additions"/>
 
       </menu>
    </menuContribution>
-</extension>
 
-<extension point="org.eclipse.ui.menus">
-      
    <menuContribution locationURI="popup:org.polarsys.capella.xxxx?after=mainCommands">
       <command
             commandId="org.polarsys.capella.xxxx.command1"
@@ -130,7 +126,7 @@ public abstract class CommandHandler extends AbstractHandler {
 
   public Object execute(ISelection selection) {
  Collection<EObject> semanticElements = CapellaAdapterHelper
-     .resolveSemanticObjects(((IStructuredSelection) selection).toList(), true);
+     .resolveSemanticObjects(((IStructuredSelection) selection).toList());
  ICommand cmd = createCommand(semanticElements);
  TransactionHelper.getExecutionManager(semanticElements).execute(cmd);
  return null;
@@ -143,7 +139,7 @@ public abstract class CommandHandler extends AbstractHandler {
 public class Command1Handler extends CommandHandler {
 	 
   @Override
-  protected ICommand createCommand(final Collection<EObject> selection, IProgressMonitor progressMonitor) {
+  protected ICommand createCommand(Collection<EObject> selection) {
 	 
  return new AbstractReadWriteCommand() {
 	 
