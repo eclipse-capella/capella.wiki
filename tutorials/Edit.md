@@ -165,7 +165,7 @@ ExecutionManager manager = TransactionHelper.getExecutionManager(element).execut
 
 ## Create an element
 
-To create an element, you need to know its type (for instance by looking at the properties view) and know from which metamodel it comes from. [See Metamodel Tutorial](https://wiki.polarsys.org/Capella/Tutorials/Extensibility/Metamodel)
+To create an element, you need to know its type (for instance by looking at the properties view) and know from which metamodel it comes from. [See Metamodel Tutorial](https://github.com/eclipse/capella/wiki/Metamodel)
 
 ```java
 EObject element = ... //an element from physical layer
