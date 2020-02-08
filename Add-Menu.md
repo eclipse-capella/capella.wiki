@@ -61,9 +61,9 @@ Add some dependencies to your plugins, as [Create Basic Addon](https://github.co
 		           ifEmpty="false">
 		         <or>
                         <!-- Enable on Diagram elements -->
-                        <instanceof
+                        <!--instanceof
                               value="org.eclipse.gmf.runtime.diagram.ui.editparts.IGraphicalEditPart">
-                        </instanceof>
+                        </instanceof-->
 
                         <!-- Enable on Model elements -->
                         <instanceof
@@ -72,8 +72,8 @@ Add some dependencies to your plugins, as [Create Basic Addon](https://github.co
 
                         <!-- Enable on Aird file -->
                         <!--adapt type="org.eclipse.core.resources.IResource">
-				 <test property="org.eclipse.core.resources.extension" value="aird" />
-			   </adapt-->
+			      <test property="org.eclipse.core.resources.extension" value="aird" />
+			</adapt-->
                      </or>
 		      </iterate>
 		   </with>
