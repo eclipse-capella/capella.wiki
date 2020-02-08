@@ -6,7 +6,7 @@ See [Development Environment](https://github.com/eclipse/capella/wiki/Developmen
 
 * Do `File` > `New` > `Plugin Project`
 * In the opened editor, (this editor can opened again if you double click on Manifest.mf file)
-  * in Dependencies, add for instance `org.eclipse.ui`, `org.eclipse.core.expressions` `org.polarsys.capella.core.model.helpers` `org.polarsys.capella.core.model.handler`
+  * in Dependencies, add for instance `org.eclipse.ui` `org.polarsys.capella.core.model.helpers` `org.polarsys.capella.core.model.handler`
   * in Extensions, click Add, and untick ‘show only extensions point from requiring plugin’
      * add `org.eclipse.ui.commands`, `org.eclipse.ui.handlers`, `org.eclipse.ui.menus` (when eclipse ask you to add them as dependencies, answer Yes)
   * if you go to plugin.xml tab, you will see similar xml sections like in [Add a Menu](https://github.com/eclipse/capella/wiki/Add-Menu)
