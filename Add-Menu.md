@@ -5,6 +5,7 @@ An example importing elements from another DSL/metamodel to a Capella model with
 [APA to Capella Example](http://git.eclipse.org/c/diffmerge/org.eclipse.emf.diffmerge.coevolution.git/tree/core/examples/apa)
 
 ## Extensions Points
+Add some dependencies to your plugins, as [Create Basic Addon](https://github.com/eclipse/capella/wiki/Create-Addons#how-to-create-an-basic-addon-adding-a-menu)
 
 **org.eclipse.ui.commands**
 
