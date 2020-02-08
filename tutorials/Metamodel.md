@@ -1,6 +1,6 @@
 ## Retrieve type of an element
 
-When developping an addon, knowing by heart all metamodels is not relevant, and most of us doesn't know it either.
+When developping an addon, knowing by heart all metamodels is not relevant, and many of us doesn't know it either.
 
 To manipulate or create an element with a simple API, you just need to know its type. 
 It is often displayed on the top left of Property views when you click on an element.
