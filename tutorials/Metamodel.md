@@ -1,3 +1,19 @@
+## Retrieve type of an element
+
+When developping an addon, knowing by heart all metamodels is not relevant, and most of us doesn't know it either.
+
+To manipulate or create an element with a simple API, you just need to know its type. 
+It is often displayed on the top left of Property views when you click on an element.
+
+Then, using Open Type wizard `Ctrl+Shift+T` and writing the type, you will find in which metamodel it is defined. 
+
+For instance, with `PhysicalFunction`, you will see org.polarsys.capella.xxx.**pa**.PhysicalFunction, meaning it is coming from `pa` metamodel (Physical Architecture)
+
+Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysicalFunction()`
+
+> To open Open Type wizard, you have to be in Capella Studio, Eclipse development platform or at least within Capella with Java features enabled (see [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment))
+
+## Metamodels
 
 | Usage Name  | ePackage Name | Java ePackage | Java eFactory  | Bundle |
 |---|---|---|---|---|
