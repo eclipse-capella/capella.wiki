@@ -5,11 +5,14 @@ When developping an addon, knowing by heart all metamodels is not relevant, and 
 To manipulate or create an element with a simple API, you just need to know its type. 
 It is often displayed on the top left of Property views when you click on an element.
 
-Then, using Open Type wizard `Ctrl+Shift+T` and writing the type, you will find in which metamodel it is defined. 
+With its type, for instance, a `PhysicalFunction`, you will be able to retrieve its sub functions `((PhysicalFunction)function).getOwnedFunctions()`.
+
+
+To create a `PhysicalFunction`, you will need to know from which metamodel part it is defined. Using `Open Type` wizard with `Ctrl+Shift+T` and writing the type, you will find its metamodel.
 
 For instance, with `PhysicalFunction`, you will see org.polarsys.capella.xxx.**pa**.PhysicalFunction, meaning it is coming from `pa` metamodel (Physical Architecture)
 
-Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysicalFunction()`
+Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysicalFunction()` allowing you to create a Physical Function. 
 
 > To open Open Type wizard, you have to be in Capella Studio, Eclipse development platform or at least within Capella with Java features enabled (see [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment))
 
