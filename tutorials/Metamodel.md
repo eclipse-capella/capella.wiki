@@ -13,6 +13,8 @@ Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysical
 
 > To open Open Type wizard, you have to be in Capella Studio, Eclipse development platform or at least within Capella with Java features enabled (see [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment))
 
+> Don't forget to add some dependencies to your plugin, at least `org.polarsys.capella.core.model.helpers` `org.polarsys.capella.core.model.handler` will do the job.
+
 ## Metamodels
 
 | Usage Name  | ePackage Name | Java ePackage | Java eFactory  | Bundle |
