@@ -4,7 +4,8 @@ See [Development Environment](https://github.com/eclipse/capella/wiki/Developmen
 
 ## How to create an basic addon adding a menu
 
-* Do `File` > `New` > `Plugin Project`
+* Do `File` > `New` > `Plugin Project`, then follow the wizard. Give a name `org.polarsys.capella.addonXX` for instance.
+(There is some templates on the last page, but you can click on Finish after the second page).
 * In the opened editor, (this editor can opened again if you double click on Manifest.mf file)
   * in Dependencies, add for instance `org.eclipse.ui` `org.polarsys.capella.core.model.helpers` `org.polarsys.capella.core.model.handler`
   * in Extensions, click Add, and untick ‘show only extensions point from requiring plugin’
