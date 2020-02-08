@@ -167,10 +167,6 @@ ExecutionManager manager = TransactionHelper.getExecutionManager(element).execut
 
 To create an element, you need to know its type (for instance by looking at the properties view) and know from which metamodel it comes from. [See Metamodel Tutorial](https://wiki.polarsys.org/Capella/Tutorials/Extensibility/Metamodel)
 
-By using Open Type wizard (Ctrl+Shift+T) and writing the type, you will find it. PhysicalFunction, you will see org.polarsys.capella.xxx.pa.PhysicalFunction.
-
-Using PaFactory, you will have access to PaFactory.eINSTANCE.createPhysicalFunction
-
 ```java
 EObject element = ... //an element from physical layer
 ExecutionManager manager = TransactionHelper.getExecutionManager(element).execute(new AbstractReadWriteCommand() {
