@@ -122,15 +122,15 @@ public abstract class CommandHandler extends AbstractHandler {
   protected abstract ICommand createCommand(Collection<EObject> selection);
 
   public Object execute(final ExecutionEvent event) throws ExecutionException {
- return execute(HandlerUtil.getCurrentSelection(event));
+    return execute(HandlerUtil.getCurrentSelection(event));
   }
 
   public Object execute(ISelection selection) {
- Collection<EObject> semanticElements = CapellaAdapterHelper
-     .resolveSemanticObjects(((IStructuredSelection) selection).toList());
- ICommand cmd = createCommand(semanticElements);
- TransactionHelper.getExecutionManager(semanticElements).execute(cmd);
- return null;
+    Collection<EObject> semanticElements = CapellaAdapterHelper
+        .resolveSemanticObjects(((IStructuredSelection) selection).toList());
+    ICommand cmd = createCommand(semanticElements);
+    TransactionHelper.getExecutionManager(semanticElements).execute(cmd);
+    return null;
   }
 
 }
@@ -145,24 +145,24 @@ import org.polarsys.capella.common.ef.command.ICommand;
 import org.polarsys.capella.core.data.ctx.SystemFunction;
 
 public class Command1Handler extends CommandHandler {
-	 
+
   @Override
   protected ICommand createCommand(Collection<EObject> selection) {
-	 
- return new AbstractReadWriteCommand() {
-	 
-   @Override
-   public void run() {
-     System.out.println(selection.toString());
-	 
-     for (EObject object : selection) {
-         if (object instanceof SystemFunction) {
-           ((SystemFunction)object).setName("new name");
-         }
-     }
-   }
-	 
- };
+
+    return new AbstractReadWriteCommand() {
+
+      @Override
+      public void run() {
+        System.out.println(selection.toString());
+
+        for (EObject object : selection) {
+          if (object instanceof SystemFunction) {
+            ((SystemFunction) object).setName("new name");
+          }
+        }
+      }
+
+    };
   }
 }
 ```
