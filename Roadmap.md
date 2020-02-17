@@ -1,4 +1,4 @@
-## Download Releases
+## Releases
 
 https://github.com/eclipse/capella/releases
 
