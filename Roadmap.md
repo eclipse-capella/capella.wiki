@@ -1,3 +1,7 @@
+## Download Releases
+
+https://github.com/eclipse/capella/releases
+
 ## What's new in upcoming versions
 
 ### master (Q42020)
