@@ -28,10 +28,7 @@ For more details, you can read the [eclipse contribution guide](https://wiki.ecl
 Contact the project developers via the project's "dev" list.
 * https://eclipse.org/mailman/listinfo/capella-dev
 
-# How to contribute code
-
-## How to configure the repository
-
+# How to configure the repository
 First of all you must fork and clone the capella repository. Once the clone is over, you should have something similar to this:
 <img src="https://user-images.githubusercontent.com/59692543/75347746-bea9cf00-58a1-11ea-9fad-3d16af18539d.png" width="300"/>
 
@@ -59,7 +56,9 @@ Once this is done, you should have something like this:
 
 <img src="https://user-images.githubusercontent.com/59692543/75351068-cd938000-58a7-11ea-94c1-8475c654efff.png" width=500/>
 
-In order to synchronize your fork just rebase your own branches on the latest eclipse branches.
+In order to synchronize your fork just rebase your **fork** branches on the latest **main** branches.
+
+# How to contribute code
 
 ## Capella Code Guidelines
 
@@ -79,3 +78,31 @@ Please make sure that documentation is updated accordingly to new added features
 ### Automated tests
 Before submitting a patch, make sure that new added features and fixed issues are covered by automated tests.
 Tests are defined in tests/ git repository.
+
+## Pull requests
+
+### Branch name format
+The following format must be used for your branch name: 
+`bugId-branch-small-description-of-your-bug`
+
+Example: 
+* `2235-master-remove-delete-button-precondition`
+* `8969-1.4.x-fix-system-function-copy-paste`
+* `releng-1.3.x-update-target-platform`
+
+### Pull Request name format
+The following format must be used for your branch name: 
+`[bugId] [branch] Small description of your bug`
+
+Example: 
+* `[2235] [master] Remove delete button precondition`
+* `[8969] [1.4.x] Fix system function copy paste`
+* `[releng] [1.3.x] Update target platform`
+
+### Multiple commits policy
+A pull request (PR) can contain multiple commits as long as they are all related to the same bugfix or feature. The first commit may contain the bugfix, and the second commit may contain the associated unit test.
+For commits related to different bugfixes or features, multiple PRs must be opened!
+
+If your PR contains multiple commits but it makes more sense to have a single commit (imagine you forgot to modify a file, or you iterated on the same files multiple times), then you can either squash locally and force push, or ask your reviewer to squash your commits before merging.
+
+## Cherry picks
