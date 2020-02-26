@@ -10,7 +10,7 @@ Be sure to search for existing bugs before you create new ones.
 
 ## Legal stuff
 Apologies in advance for the extra work required here. This is necessary to comply with the Eclipse Foundation's
-strict IP policy.
+IP policy.
 
 In order for any contributions to be accepted you MUST do the following things.
 * Sign the [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php).
