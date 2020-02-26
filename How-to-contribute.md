@@ -82,20 +82,22 @@ The following format must be used for your branch name:
 <img src="https://user-images.githubusercontent.com/59692543/75352984-ea7d8280-58aa-11ea-9f24-a190babc31d1.png" width=500/>
 
 Example: 
-* `2235-master-remove-delete-button-precondition`
-* `8969-1.4.x-fix-system-function-copy-paste`
-* `releng-1.3.x-update-target-platform`
+* 2235-master-remove-delete-button-precondition
+* 8969-1.4.x-fix-system-function-copy-paste
+* releng-1.3.x-update-target-platform
 
 ### Pull Request name format
 The following format must be used for your branch name: 
-`[bugId] [branch] Small description of your bug`
+`Small description of your bug`
 
-<img src="https://user-images.githubusercontent.com/59692543/75352820-a38f8d00-58aa-11ea-92e4-f64bd1394927.png" width=500/>
+<img src="https://user-images.githubusercontent.com/59692543/75356742-a2f9f500-58b0-11ea-99b6-5c677065e053.png" width=500/>
 
-Example: 
-* `[2235] [master] Remove delete button precondition`
-* `[8969] [1.4.x] Fix system function copy paste`
-* `[releng] [1.3.x] Update target platform`
+Here are some valid description examples:
+* **Add** JUnits for diagram creation
+* **Remove** delete button precondition
+* **Fix** create component tool
+* **Update** target platform
+
 
 ### Multiple commits policy
 A pull request (PR) can contain multiple commits as long as they are all related to the same bugfix or feature. The first commit may contain the bugfix, and the second commit may contain the associated unit test.
