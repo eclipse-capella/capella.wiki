@@ -1,6 +1,6 @@
 ## Github Repositories
 
-The project maintains the following source code repositories
+The project maintains the following source code repositories:
 
 * https://github.com/eclipse/capella
 * https://github.com/eclipse/capella-pipeline-library
