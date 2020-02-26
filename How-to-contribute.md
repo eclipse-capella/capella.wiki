@@ -32,7 +32,7 @@ Contact the project developers via the project's "dev" list.
 First of all you must fork and clone the capella repository. Once the clone is over, you should have something similar to this:
 <img src="https://user-images.githubusercontent.com/59692543/75347746-bea9cf00-58a1-11ea-9fad-3d16af18539d.png" width="300"/>
 
-In order to keep your repository synchronized with the original eclipse repository you must add a new remote, in this example we call it **eclipse**, but the name is up to you. If you do decide to use another name, please update the **fetch** and **push** data accordingly:
+In order to keep your repository synchronized with the original eclipse repository you must add a new remote, in this example we call it **eclipse**, but the name is up to you. If you do decide to use another name, please update the **fetch** data accordingly:
 
 <img src="https://user-images.githubusercontent.com/59692543/75349438-11d15100-58a5-11ea-9015-24d3aaed65b9.png" width="300"/>
 
@@ -45,12 +45,6 @@ Once this is done, we must configure the fetch for this remote, you can only add
 * refs/heads/v*:refs/remotes/eclipse/v*
 
 <img src="https://user-images.githubusercontent.com/59692543/75349666-85735e00-58a5-11ea-9171-61112b01bddb.png" width=350/>
-
-And the push:
-* refs/heads/master:refs/heads/master
-* refs/heads/v*:refs/heads/v*
-
-<img src="https://user-images.githubusercontent.com/59692543/75349934-e733c800-58a5-11ea-9e0c-b87bfba2b424.png" width=350/>
 
 Once this is done, you should have something like this:
 
@@ -85,6 +79,8 @@ Tests are defined in tests/ git repository.
 The following format must be used for your branch name: 
 `bugId-branch-small-description-of-your-bug`
 
+<img src="https://user-images.githubusercontent.com/59692543/75352984-ea7d8280-58aa-11ea-9f24-a190babc31d1.png" width=500/>
+
 Example: 
 * `2235-master-remove-delete-button-precondition`
 * `8969-1.4.x-fix-system-function-copy-paste`
@@ -93,6 +89,8 @@ Example:
 ### Pull Request name format
 The following format must be used for your branch name: 
 `[bugId] [branch] Small description of your bug`
+
+<img src="https://user-images.githubusercontent.com/59692543/75352820-a38f8d00-58aa-11ea-92e4-f64bd1394927.png" width=500/>
 
 Example: 
 * `[2235] [master] Remove delete button precondition`
@@ -106,3 +104,4 @@ For commits related to different bugfixes or features, multiple PRs must be open
 If your PR contains multiple commits but it makes more sense to have a single commit (imagine you forgot to modify a file, or you iterated on the same files multiple times), then you can either squash locally and force push, or ask your reviewer to squash your commits before merging.
 
 ## Cherry picks
+Cherry picks should **always** be done in a ascending branch order. For example **v1.3.x** > **v1.4.x** > **master**.
