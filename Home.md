@@ -7,6 +7,7 @@
 * [Releases](https://github.com/eclipse/capella/releases)
 
 ### Capella Development
+* [Maintained repositories](https://github.com/eclipse/capella/wiki/Maintained-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/Contributing)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
 * [Jenkins](https://ci.eclipse.org/capella/)
