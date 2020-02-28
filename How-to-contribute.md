@@ -86,17 +86,15 @@ Example:
 * 8969-1.4.x-fix-system-function-copy-paste
 * releng-1.3.x-update-target-platform
 
-### Pull Request name format
-The following format must be used for your branch name: 
-`Small description of your bug`
-
-<img src="https://user-images.githubusercontent.com/59692543/75356742-a2f9f500-58b0-11ea-99b6-5c677065e053.png" width=500/>
+### Commit title and Pull Request title format
+The following format must be used: 
+`[bug-id] Small description of your bug`
 
 Here are some valid description examples:
-* **Add** JUnits for diagram creation
-* **Remove** delete button precondition
-* **Fix** create component tool
-* **Update** target platform
+* [947394] **Add** JUnits for diagram creation
+* [129583] **Remove** delete button precondition
+* [937853] **Fix** create component tool
+* [393412] **Update** target platform
 
 
 ### Multiple commits policy
