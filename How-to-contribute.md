@@ -97,6 +97,8 @@ Here are some valid description examples:
 * [937853] **Fix** create component tool
 * [393412] **Update** target platform
 
+### Request a review
+When your code is finished, just add label `review-requested` on your Pull Request.
 
 ### Multiple commits policy
 A pull request (PR) can contain multiple commits as long as they are all related to the same bugfix or feature. The first commit may contain the bugfix, and the second commit may contain the associated unit test.
