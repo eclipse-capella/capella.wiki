@@ -30,6 +30,7 @@ Contact the project developers via the project's "dev" list.
 
 # How to configure the repository
 First of all you must fork and clone the capella repository. Once the clone is over, you should have something similar to this:
+
 <img src="https://user-images.githubusercontent.com/59692543/75347746-bea9cf00-58a1-11ea-9fad-3d16af18539d.png" width="300"/>
 
 In order to keep your repository synchronized with the original eclipse repository you must add a new remote, in this example we call it **eclipse**, but the name is up to you. If you do decide to use another name, please update the **fetch** data accordingly:
