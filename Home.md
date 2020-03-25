@@ -7,12 +7,11 @@
 * [Releases](https://github.com/eclipse/capella/releases)
 
 ### :factory: Capella Development
-[![capella](https://img.shields.io/github/issues-pr/eclipse/capella?color=5C5&label=capella)](https://github.com/eclipse/capella)
-[![sss-transitions](https://img.shields.io/github/issues-pr/eclipse/capella-sss-transition?color=5C5&label=capella-sss-transition)](https://github.com/eclipse/capella-sss-transition)
-[![requirements](https://img.shields.io/github/issues-pr/eclipse/capella-requirements-vp?color=5C5&label=capella-requirements-vp)](https://github.com/eclipse/capella-requirements-vp)
-[![filtering](https://img.shields.io/github/issues-pr/eclipse/capella-filtering?color=5C5&label=capella-filtering)](https://github.com/eclipse/capella-filtering)
-[![cybersecurity](https://img.shields.io/github/issues-pr/eclipse/capella-cybersecurity?color=5C5&label=capella-cybersecurity)](https://github.com/eclipse/capella-cybersecurity)
-
+[![capella](https://img.shields.io/github/issues-pr/eclipse/capella?color=5C5&label=capella)](https://github.com/eclipse/capella/pulls)
+[![sss-transitions](https://img.shields.io/github/issues-pr/eclipse/capella-sss-transition?color=5C5&label=sss-transition)](https://github.com/eclipse/capella-sss-transition/pulls)
+[![requirements](https://img.shields.io/github/issues-pr/eclipse/capella-requirements-vp?color=5C5&label=requirements-vp)](https://github.com/eclipse/capella-requirements-vp/pulls)
+[![filtering](https://img.shields.io/github/issues-pr/eclipse/capella-filtering?color=5C5&label=filtering)](https://github.com/eclipse/capella-filtering/pulls)
+[![cybersecurity](https://img.shields.io/github/issues-pr/eclipse/capella-cybersecurity?color=5C5&label=cybersecurity)](https://github.com/eclipse/capella-cybersecurity/pulls)
 
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
