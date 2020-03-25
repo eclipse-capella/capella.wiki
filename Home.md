@@ -7,6 +7,9 @@
 * [Releases](https://github.com/eclipse/capella/releases)
 
 ### :factory: Capella Development
+![sss-transitions](https://img.shields.io/github/issues-pr/eclipse/capella-sss-transition?color=5C5&label=capella-sss-transition)
+![requirements](https://img.shields.io/github/issues-pr/eclipse/capella-requirements-vp?color=5C5&label=capella-sss-transition)
+
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
