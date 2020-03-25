@@ -1,4 +1,4 @@
-### Information
+### :cherry_blossom: Information
 
 * [Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/01.%20Overview/1.1.%20Introduction%20to%20Capella.mediawiki)
 * [Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
@@ -6,7 +6,7 @@
 * [Roadmap](https://github.com/eclipse/capella/wiki/Roadmap)
 * [Releases](https://github.com/eclipse/capella/releases)
 
-### Capella Development
+### :factory: Capella Development
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
@@ -18,12 +18,12 @@
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
 * [Platform](https://github.com/eclipse/capella/wiki/Platform)
 
-### Extends Capella
+### :seedling: Extends Capella
 * [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment)
 * [Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
 * [Viewpoint Development](https://github.com/eclipse/capella/wiki/Viewpoint-Development)
 
-### Community
+### :gem: Community
 * [Website](https://www.eclipse.org/capella/)
 * [Forum](https://www.eclipse.org/forums/index.php/i/11/)
 * [Twitter](https://twitter.com/capella_arcadia)
