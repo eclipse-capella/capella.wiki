@@ -25,7 +25,7 @@
 
 ### :gem: Community
 * [Website](https://www.eclipse.org/capella/)
-* [Forum](https://www.eclipse.org/forums/index.php/i/11/)
+* [Forum](https://www.eclipse.org/forums/index.php/i/11/) [![ ](https://img.shields.io/badge/dynamic/xml?label=General&style=social&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D505)](https://www.eclipse.org/forums/index.php/f/505/) [![ ](https://img.shields.io/badge/dynamic/xml?label=Arcadia&style=social&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D506)](https://www.eclipse.org/forums/index.php/f/506/) [![ ](https://img.shields.io/badge/dynamic/xml?label=Workbench&style=social&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D507)](https://www.eclipse.org/forums/index.php/f/507/)
 * [Twitter](https://twitter.com/capella_arcadia)
 * [LinkedIn](https://www.linkedin.com/company/capella-modelling-workbench)
 
