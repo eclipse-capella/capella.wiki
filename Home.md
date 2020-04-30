@@ -4,7 +4,7 @@
 * [Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
 * [User manual](https://github.com/eclipse/capella/wiki/User-manual)
 * [Roadmap](https://github.com/eclipse/capella/wiki/Roadmap)
-* [Releases](https://github.com/eclipse/capella/releases) [![ ](https://img.shields.io/badge/release-1.4.0-green)](https://github.com/eclipse/capella/releases/tag/v1.4.0) [![ ](https://img.shields.io/badge/stable-1.4.1--S20200407-yellow)](https://github.com/eclipse/capella/releases/tag/v1.4.1-S20200407) [![ ](https://img.shields.io/badge/nightly-5.0-orange)](https://download.eclipse.org/capella/core/products/nightly/master/)
+* [Releases](https://github.com/eclipse/capella/releases) [![ ](https://img.shields.io/badge/release-1.4.0-green)](https://github.com/eclipse/capella/releases/tag/v1.4.0) [![ ](https://img.shields.io/badge/stable-1.4.1--S20200428-yellow)](https://github.com/eclipse/capella/releases/tag/v1.4.1-S20200428) [![ ](https://img.shields.io/badge/nightly-5.0-orange)](https://download.eclipse.org/capella/core/products/nightly/master/)
 
 ### :factory: Capella Development
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
