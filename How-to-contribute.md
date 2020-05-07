@@ -3,8 +3,8 @@
 ## Issues tracker
 Capella uses Bugzilla to track ongoing development and issues.
 
-* Search for issues: https://bugs.eclipse.org/bugs/buglist.cgi?product=Capella
-* Create a new report: https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Capella
+* [Search for issues](https://bugs.eclipse.org/bugs/buglist.cgi?product=Capella)
+* [Create a new report](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Capella)
 
 Be sure to search for existing bugs before you create new ones. 
 
@@ -36,7 +36,9 @@ First of all you must fork and clone the capella repository. Once the clone is o
 
 <img src="https://user-images.githubusercontent.com/59692543/75347746-bea9cf00-58a1-11ea-9fad-3d16af18539d.png" width="300"/>
 
-In order to keep your repository synchronized with the original eclipse repository you must add a new remote, in this example we call it **eclipse**, but the name is up to you. If you do decide to use another name, please update the **fetch** data accordingly:
+**That's it, you can contribute. You can directly go to the [next section](https://github.com/eclipse/capella/wiki/How-to-contribute#how-to-contribute-code)**...
+
+But in order to keep your repository synchronized with the original eclipse repository you can add a new remote, in this example we call it **eclipse**, but the name is up to you. If you do decide to use another name, please update the **fetch** data accordingly:
 
 <img src="https://user-images.githubusercontent.com/59692543/75349438-11d15100-58a5-11ea-9015-24d3aaed65b9.png" width="300"/>
 
@@ -58,7 +60,13 @@ In order to synchronize your fork just rebase your **fork** branches on the late
 
 # How to contribute code
 
-## Capella Code Guidelines
+- Just import a plugin from Capella GIT repository.
+
+- If it doesn't compile, [Set Capella as Target platform](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
+
+- If it compile, then you can run [Capella with Debug mode !](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
+
+## Code Guidelines
 
 ### Code Formatting
 If you contribute to Capella core, you have to import `capella.epf` preferences to use proper text formatting.
