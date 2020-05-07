@@ -62,7 +62,7 @@ In order to synchronize your fork just rebase your **fork** branches on the late
 
 - If it doesn't compile, [Set Capella as Target platform](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
 
-- If it compile, then you can run [Capella with Debug mode !](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
+- If it compile, then you can start to write code and run [Capella as Debug](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
 
 ## Code Formatting
 
