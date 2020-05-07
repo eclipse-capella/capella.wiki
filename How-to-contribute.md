@@ -1,4 +1,3 @@
-# Introduction
 
 ## Issues tracker
 Capella uses Bugzilla to track ongoing development and issues.
@@ -28,10 +27,9 @@ For more details, you can read the [eclipse contribution guide](https://wiki.ecl
 * Email : Uncheck `Keep my email addresses private` as Github will replace sometimes your Author email with an "users.noreply.github.com" one, which are not compliant with Signed-off.
 
 ## Contact
-Contact the project developers via the project's "dev" list.
-* https://eclipse.org/mailman/listinfo/capella-dev
+Use [Mattermost Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev) to contact developpers
 
-# How to configure the repository
+## How to configure the repository
 First of all you must fork and clone the capella repository. Once the clone is over, you should have something similar to this:
 
 <img src="https://user-images.githubusercontent.com/59692543/75347746-bea9cf00-58a1-11ea-9fad-3d16af18539d.png" width="300"/>
@@ -58,7 +56,7 @@ Once this is done, you should have something like this:
 
 In order to synchronize your fork just rebase your **fork** branches on the latest **main** branches.
 
-# How to contribute code
+## How to contribute code
 
 - Just import a plugin from Capella GIT repository.
 
@@ -66,21 +64,19 @@ In order to synchronize your fork just rebase your **fork** branches on the late
 
 - If it compile, then you can run [Capella with Debug mode !](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
 
-## Code Guidelines
-
-### Code Formatting
+## Code Formatting
 
 You have to import `capella.epf` preferences to use proper text formatting.
 (`File > Import > General > Preferences` and choose the `capella.epf` at the root of Capella Git repository with all options checked)
 
-### License headers
+## License headers
 Make sure that newly added source files have a proper license header. (on all `.java`, `.xml`, `.properties` files )
 You can refer to any existing file to see Copyright header format.
 
-### Documentation
+## Documentation
 Please make sure that documentation is updated accordingly to new added features and changed interfaces.
 
-### Automated tests
+## Automated tests
 Before submitting a patch, make sure that new added features and fixed issues are covered by automated tests.
 Tests are defined in tests/ git repository.
 
