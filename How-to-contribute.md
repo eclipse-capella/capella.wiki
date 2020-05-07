@@ -69,13 +69,12 @@ In order to synchronize your fork just rebase your **fork** branches on the late
 ## Code Guidelines
 
 ### Code Formatting
-If you contribute to Capella core, you have to import `capella.epf` preferences to use proper text formatting.
+
+You have to import `capella.epf` preferences to use proper text formatting.
 (`File > Import > General > Preferences` and choose the `capella.epf` at the root of Capella Git repository with all options checked)
 
 ### License headers
-Before submitting a patch, make sure that newly added source files have a proper license header. 
-The license header must be applied to `.java`, `.xml`, `.properties` files.
-
+Make sure that newly added source files have a proper license header. (on all `.java`, `.xml`, `.properties` files )
 You can refer to any existing file to see Copyright header format.
 
 ### Documentation
