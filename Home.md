@@ -7,7 +7,6 @@
 * [Releases](https://github.com/eclipse/capella/releases) [![ ](https://img.shields.io/badge/release-1.4.0-green)](https://github.com/eclipse/capella/releases/tag/v1.4.0) [![ ](https://img.shields.io/badge/stable-1.4.1--S20200514-yellow)](https://github.com/eclipse/capella/releases/tag/v1.4.1-S20200514) [![ ](https://img.shields.io/badge/nightly-5.0-orange)](https://download.eclipse.org/capella/core/products/nightly/master/)
 
 ### :factory: Capella Development
-* [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella?color=726BA6&labelColor=262057&label=capella)](https://github.com/eclipse/capella/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-cybersecurity?color=726BA6&labelColor=262057&label=cyber)](https://github.com/eclipse/capella-cybersecurity/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-filtering?color=726BA6&labelColor=262057&label=filtering)](https://github.com/eclipse/capella-filtering/pulls)
@@ -17,7 +16,7 @@
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/kitalpha?color=726BA6&labelColor=262057&label=kitalpha)](https://github.com/eclipse/kitalpha/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-studio?color=726BA6&labelColor=262057&label=capella-studio)](https://github.com/eclipse/capella-studio/pulls)
 
-
+* [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
 * [Jenkins](https://ci.eclipse.org/capella/)
