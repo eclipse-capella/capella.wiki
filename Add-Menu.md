@@ -163,9 +163,3 @@ public class Command1Handler extends CommandHandler {
 
 And reference it into the `handler` section of the plugin.xml file (there shall have no warning)
 
-
-## Example
-
-A more complex example importing elements from another DSL/metamodel to a Capella model with iterativity (based on diff/merge technology) :
-
-[APA to Capella Example](http://git.eclipse.org/c/diffmerge/org.eclipse.emf.diffmerge.coevolution.git/tree/core/examples/apa)
