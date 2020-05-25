@@ -33,13 +33,12 @@
 * [Viewpoint Development](https://github.com/eclipse/capella/wiki/Viewpoint-Development)
 
 ### :gem: Community
-* [Website](https://www.eclipse.org/capella/)
-* [Forum](https://www.eclipse.org/forums/index.php/i/11/)&emsp;[![ ](https://img.shields.io/badge/dynamic/xml?label=General&color=ada5e4&labelColor=726BA6&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D505)](https://www.eclipse.org/forums/index.php/f/505/)
+[![ ](https://img.shields.io/badge/dynamic/xml?label=General&color=ada5e4&labelColor=726BA6&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D505)](https://www.eclipse.org/forums/index.php/f/505/)
 [![ ](https://img.shields.io/badge/dynamic/xml?label=Arcadia&color=ada5e4&labelColor=726BA6&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D506)](https://www.eclipse.org/forums/index.php/f/506/)
 [![ ](https://img.shields.io/badge/dynamic/xml?label=Workbench&color=ada5e4&labelColor=726BA6&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D507)](https://www.eclipse.org/forums/index.php/f/507/)
 [![ ](https://img.shields.io/badge/dynamic/xml?label=Studio&color=ada5e4&labelColor=726BA6&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D508)](https://www.eclipse.org/forums/index.php/f/508/)
 [![ ](https://img.shields.io/badge/dynamic/xml?label=Requirements&color=ada5e4&labelColor=726BA6&query=count(//rss/channel/item)&url=https%3A%2F%2Fwww.eclipse.org%2Fforums%2Ffeed.php%3Fformat%3Drss%26frm%3D510)](https://www.eclipse.org/forums/index.php/f/510/)
+[![ ](https://img.shields.io/twitter/follow/capella_arcadia?label=capella_arcadia&color=ada5e4&labelColor=726BA6&style=square&logo=Twitter&logoColor=white)](https://twitter.com/capella_arcadia)
+[![ ](https://img.shields.io/badge/-capella--modeling--workbench-red?logo=linkedIn&color=ada5e4&labelColor=726BA6&style=square&logoColor=white)](https://www.linkedin.com/company/capella-modelling-workbench)
 
-* [Twitter](https://twitter.com/capella_arcadia)&emsp;[![ ](https://img.shields.io/twitter/follow/capella_arcadia?label=capella_arcadia&color=ada5e4&labelColor=726BA6&style=square&logo=Twitter&logoColor=white)](https://twitter.com/capella_arcadia)
-* [LinkedIn](https://www.linkedin.com/company/capella-modelling-workbench)
 
