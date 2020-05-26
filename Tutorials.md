@@ -2,7 +2,7 @@
 |----------|-------------|
 | :fire: [Create Addons](https://github.com/eclipse/capella/wiki/Create-Addons) |  First steps to create an addon |
 | :bookmark_tabs: [Add a Menu](https://github.com/eclipse/capella/wiki/Add-Menu) |    Add a menu on the right click menu, to edit elements   |
-| :pencil2: [Edit elements](https://github.com/eclipse/capella/wiki/Edit) | Main API and how to edit elements |
+| :pencil2: [Access and Edit elements](https://github.com/eclipse/capella/wiki/Edit) | Main API and how to edit elements |
 | :factory: [Metamodel](https://github.com/eclipse/capella/wiki/Metamodel) | Capella Metamodel |
 | :ballot_box_with_check: [Validation Rules](https://github.com/eclipse/capella/wiki/Validation-Rules) | Lessons on using and extending the Capella Validation Rules Framework. |
 | :hammer: [Quick Fixes](https://github.com/eclipse/capella/wiki/Quickfixes) | Lessons on using and extending the Capella Quick Fixes Mechanism. |
