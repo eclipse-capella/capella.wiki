@@ -24,7 +24,7 @@ Then in `Program to Run`, choose `org.polarsys.capella.rcp.product`
 Another way to setup a capella development environment is by using the eclipse installer. See the [Oomph Setup](https://wiki.eclipse.org/Capella/Oomph_Setup) page for more info.
 * Wait and Accept when asked for restart
 
-## Enable Capella development in a Capella
+## Whithin Capella
 
  You can still develop in Capella if you are in an hurry.
 
