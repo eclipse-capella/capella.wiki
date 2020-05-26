@@ -2,7 +2,7 @@ You can code in any Eclipse Platform. If you have a Capella installed, you can e
 
 ## Capella Studio
 
-If you are unfamiliar with Eclipse development, best way is to use [Capella Studio](https://www.polarsys.org/capella/download.html). It will ensure you to have all necessary extensions to develop.
+If you are unfamiliar with Eclipse development, best way is to use [Capella Studio](https://www.eclipse.org/capella/download.html#capellaStudio). It will ensure you to have all necessary extensions to develop.
 
 ## In a standard Eclipse Plugin Development platform
 
