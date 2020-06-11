@@ -14,11 +14,11 @@ IP policy.
 In order for any contributions to be accepted you MUST do the following things.
 * Sign the [Eclipse Contributor Agreement](https://www.eclipse.org/legal/ECA.php).
 To sign the Eclipse ECA you need to:
-  * Create an eclipse account if you don't already have one. Anyone who currently uses Eclipse Bugzilla or Gerrit systems already has one of those.
+  * Create an Eclipse Account **with the same mail than your GitHub account**, if you don't already have one. Anyone who currently uses Eclipse Bugzilla or Gerrit systems already has one of those.
 If you don’t, you need to [register](https://accounts.eclipse.org/user/register).
   * [Login to sign ECA](https://accounts.eclipse.org/user/login?destination=user/eca), select the “Contributor License Agreement” tab.
 * Add your github username in your Eclipse Foundation account settings. Log in it to Eclipse and go to account settings.
-* "Sign-off" your commits
+* "Sign-off" your commits. Mail used in your commit shall be the same than your Eclipse Account and your GitHub account
 
 Every commit you make in your patch or pull request MUST be "signed off".
 For more details, you can read the [eclipse contribution guide](https://wiki.eclipse.org/Development_Resources/Contributing_via_Git).
