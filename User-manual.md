@@ -351,9 +351,12 @@ User manual is available by installing Capella:
       * [Command Line Application Examples](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Command_Line_Application_Examples)
         * [Model Validation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Model_Validation)
         * [HTML Production](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#HTML_Production)
-        * [XML Export](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#XML_Export)
         * [Export as ZIP](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Export_as_ZIP)
         * [Migration](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Migration)
+        * [Refresh Representations](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Refresh_Representations)
+        * [Remove Hidden Elements from Representations](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Remove_Hidden_Elements_from_Representations)
+        * [Export Representations as Images](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.1.%20Core%20Mechanism%20and%20Applications.mediawiki#Export_Representations_as_Images)
+      * [Migration and Post-Migration script example](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.commandline.doc/html/19.%20Command%20Line%20Support/19.2.%20Migration%20and%20Post-Migration%20script%20example.mediawiki)
     * [Filtering Capella capabilities](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Filtering%20of%20Capella%20capabilities/Filtering%20of%20Capella%20capabilities.mediawiki)
       * [Deactivating Capella capabilities via the Capabilities preference page](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Filtering%20of%20Capella%20capabilities/Filtering%20of%20Capella%20capabilities.mediawiki#Deactivating_Capella_capabilities_via_the_Capabilities_preference_page)
       * [Sharing the Capella capabilities configuration with other users](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Filtering%20of%20Capella%20capabilities/Filtering%20of%20Capella%20capabilities.mediawiki#Sharing_the_Capella_capabilities_configuration_with_other_users)
@@ -404,6 +407,7 @@ User manual is available by installing Capella:
       * Sirius
         * [Diagram Preferences](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.preferences.doc/html/06.%20Preferences/6.3.%20Diagram%20preferences.mediawiki)
       * Capella
+        * [Appearance](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.preferences.doc/html/06.%20Preferences/6.6.%20Appearance.mediawiki)
         * [General](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.preferences.doc/html/06.%20Preferences/6.2.%20Model%20preferences.mediawiki#General)
         * [Delete](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.preferences.doc/html/06.%20Preferences/6.2.%20Model%20preferences.mediawiki#Delete)
         * [Diagrams](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.preferences.doc/html/06.%20Preferences/6.2.%20Model%20preferences.mediawiki#Diagrams)
@@ -690,4 +694,3 @@ User manual is available by installing Capella:
       * [Advanced Constructs](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.th.doc/html/Interfaces%20and%20Data%20Modeling/Advanced%20Constructs.mediawiki)
       * [Methodological Recommendation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.th.doc/html/Interfaces%20and%20Data%20Modeling/Methodological%20Recommendations.mediawiki)
       * [Appendix](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.th.doc/html/Interfaces%20and%20Data%20Modeling/Appendix.mediawiki)
-
