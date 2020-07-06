@@ -33,28 +33,29 @@ A `Session` is created containing a `TransactionalEditingDomain` which contains 
 ```java
 Session session = SessionManager.INSTANCE.getSession(EObject object);
 Session session = SessionManager.INSTANCE.getExistingSession(EcoreUtil2.getURI(airdFile));
+TransactionalEditingDomain domain = session.getTransactionalEditingDomain();
 ```
 
 ## TransactionalEditingDomain
 
+[TransactionalEditingDomain](https://git.eclipse.org/c/emf-transaction/org.eclipse.emf.transaction.git/tree/org.eclipse.emf.transaction/src/org/eclipse/emf/transaction/TransactionalEditingDomain.java)
 
 [TransactionHelper](https://github.com/eclipse/capella/blob/master/common/plugins/org.polarsys.capella.common.helpers/src/org/polarsys/capella/common/helpers/TransactionHelper.java)
+
+```java
+TransactionalEditingDomain domain = TransactionHelper.getEditingDomain(element)
+TransactionalEditingDomain domain = TransactionHelper.getEditingDomain(resource)
+```
 
 [TransactionUtil](http://git.eclipse.org/c/emf-transaction/org.eclipse.emf.transaction.git/tree/org.eclipse.emf.transaction/src/org/eclipse/emf/transaction/util/TransactionUtil.java)
 
 [EObjectExt](https://github.com/eclipse/capella/blob/master/common/plugins/org.polarsys.capella.common.helpers/src/org/polarsys/capella/common/helpers/EObjectExt.java)
 
-[TransactionalEditingDomain](https://git.eclipse.org/c/emf-transaction/org.eclipse.emf.transaction.git/tree/org.eclipse.emf.transaction/src/org/eclipse/emf/transaction/TransactionalEditingDomain.java)
-
-
 ```java
-TransactionalEditingDomain domain = TransactionHelper.getEditingDomain(element) //from org.polarsys.capella.common.helpers
-TransactionalEditingDomain domain = TransactionHelper.getEditingDomain(resource)
-TransactionalEditingDomain domain = session.getTransactionalEditingDomain();
+Collection<EObject> subComponents = EObjectExt.getAll(element, CsPackage.Literals.COMPONENT)
 ```
 
 ## ExecutionManager
-
 
 [ExecutionManager](https://github.com/eclipse/capella/blob/master/common/plugins/org.polarsys.capella.common.ef/src/org/polarsys/capella/common/ef/ExecutionManager.java)
 
@@ -85,6 +86,12 @@ EcoreUtil2.getURI(file)
 
 ```java
 element.eResource()
+```
+
+[ResourcesPlugin](https://git.eclipse.org/c/platform/eclipse.platform.resources.git/tree/bundles/org.eclipse.core.resources/src/org/eclipse/core/resources/ResourcesPlugin.java)
+
+```java
+ResourcesPlugin.getWorkspace().getRoot().getProject("project").getFile("toto.melodymodeller");
 ```
 
 

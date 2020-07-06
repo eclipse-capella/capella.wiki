@@ -83,11 +83,12 @@ The contribution to the extension point is done in the plugin.xml file of the pl
 
 * `id`: A unique identifier for the constraint.
 * `name`: A localizable name for the constraint (appears in the GUI). Note that {0} identify the element type and {1} its name.
-    lang - Identifies the language in which the constraint is expressed. The language is not case-sensitive. The currently supported languages are Java and OCL. For the Java language, this element identifies a class that extends the AbstractValidationRule class. Other languages, such as OCL, may make use of the body of the constraint element and/or one or more parameters.
 * `severity`: The severity of the problem if the constraint is violated. This correlates to the severity of tasks in the Tasks view of the Eclipse environment. The default severity (if none specified) is ERROR. The CANCEL severity should be used with caution, as it causes the validation operation to be interrupted, possibly resulting in the loss of valuable diagnostic information from other constraints.
-* `statusCode`: The plug-in unique status code, useful for logging.
 * `class`: For "Java" language constraints only, identifies a class implementing the constraint. The class must extend the AbstractValidationRule class, providing an implementation of the abstract method: `validate()`
-
+* `target`: The type on which the rule is applied.
+* `message`: A localizable name for the constraint (appears in the GUI). You can use {0}, {1} to make dynamic messages computed by tour Java code.
+* `statusCode`: The plug-in unique status code, useful for logging.
+* `lang`: Identifies the language in which the constraint is expressed. The language is not case-sensitive. The currently supported languages are Java and OCL. For the Java language, this element identifies a class that extends the AbstractValidationRule class. Other languages, such as OCL, may make use of the body of the constraint element and/or one or more parameters.
 * `mode`: Describes whether a constraint operates in batch mode, live mode, or feature mode. The default is batch if not specified.
 * `isEnabledByDefault`: Indicates if this constraint should be enabled by default. User can change this setting in preferences. The default value is true.
 

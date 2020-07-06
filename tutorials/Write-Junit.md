@@ -21,7 +21,6 @@ public List<String> getRequiredTestModels(); //OPTIONAL, list of models to impor
 > When the model is defined at the test suite level, the test case are not allowed to modify the content of the model.
 
 
-
 ## Sample on semantic tests
 
 Test for the creation of elements in the Project Explorer: [CreateElement.java](https://github.com/eclipse/capella/blob/91bc87ffa88a17ac5058e1d0d7f546e4ff5fc448/tests/plugins/org.polarsys.capella.test.navigator.ju/src/org/polarsys/capella/test/navigator/ju/CreateElement.java)

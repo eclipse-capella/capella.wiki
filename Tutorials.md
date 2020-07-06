@@ -6,7 +6,8 @@
 | :factory: [Metamodel](https://github.com/eclipse/capella/wiki/Metamodel) | Capella Metamodel |
 | :ballot_box_with_check: [Validation Rules](https://github.com/eclipse/capella/wiki/Validation-Rules) | Lessons on using and extending the Capella Validation Rules Framework. |
 | :hammer: [Quick Fixes](https://github.com/eclipse/capella/wiki/Quickfixes) | Lessons on using and extending the Capella Quick Fixes Mechanism. |
-| :clipboard: [XHTML Documentation Generation](https://github.com/eclipse/capella/wiki/XHTML-Documentation-Generation) | Advanced lessons to customize the XHTML documentation generation (add-on) |
+| :running: [Query (Semantic Browser / Mass Visualization)](https://github.com/eclipse/capella/wiki/Semantic-Browser) | Lessons on using and extending the Capella Semantic Browser Framework, and its connected component Mass Visualization|
 | :white_square_button: [Command Line](https://github.com/eclipse/capella/wiki/Command-Line) | Lessons on using and extending the Capella Command Line Mechanism.|
 | :telescope: [Viewpoint Development](https://github.com/eclipse/capella/wiki/Viewpoint-Development) | Lessons on using and extending capella through viewpoints|
+| :clipboard: [XHTML Documentation Generation](https://github.com/eclipse/capella/wiki/XHTML-Documentation-Generation) | Advanced lessons to customize the XHTML documentation generation (add-on) |
 | :heavy_check_mark: [Write JUnit](https://github.com/eclipse/capella/wiki/Write-Junit) | Lessons on how to write some Junit|
