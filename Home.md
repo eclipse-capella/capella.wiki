@@ -23,7 +23,7 @@
 * [Download space](https://download.eclipse.org/capella/)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
 * [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
-* [Sonar](https://sonar.eclipse.org/)
+* [Sonar](https://sonarcloud.io/project/configuration?id=eclipse_capella)
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
 * [Platform](https://github.com/eclipse/capella/wiki/Platform)
 
