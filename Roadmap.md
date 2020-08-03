@@ -19,6 +19,7 @@ https://github.com/eclipse/capella/releases
   - More consistent views icons
   - Improved theme
 - Performance improvements
+- Patterns will be removed (as replaced in methodology with REC/RPL since several years)
 - Java 11 compatibility
 - Use of Eclipse Platform 2020-06
   - In addition to changes we contributed in Eclipse with theme contributions and fixes, there are quite other changes from Eclipse community (see related release notes : [4.16](https://www.eclipse.org/eclipse/news/4.16/) - [4.15](https://www.eclipse.org/eclipse/news/4.15) - [4.14](https://www.eclipse.org/eclipse/news/4.14) - [4.13](https://www.eclipse.org/eclipse/news/4.13))
