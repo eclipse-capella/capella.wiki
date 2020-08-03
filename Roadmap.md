@@ -30,9 +30,4 @@ https://github.com/eclipse/capella/releases
 
 - Performance improvements
 
-### 1.3.3 (082020)
-
-[Release Notes](https://github.com/eclipse/capella/wiki/Release-Notes-1.3.3) - [Changelog](https://github.com/eclipse/capella/compare/v1.3.2...v1.3.x)
-
-- Fix some Description editing issues
 
