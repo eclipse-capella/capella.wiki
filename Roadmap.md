@@ -26,7 +26,7 @@ https://github.com/eclipse/capella/releases
 
 ### 1.4.2 (112020)
 
-[Changelog](https://github.com/eclipse/capella/compare/v1.4.1...v1.4.x) [Current and planned issues](https://bugs.eclipse.org/bugs/buglist.cgi?list_id=19826517&product=Capella&query_format=advanced&target_milestone=1.4.2)
+[Changelog](https://github.com/eclipse/capella/compare/v1.4.1...v1.4.x) - [Current and planned issues](https://bugs.eclipse.org/bugs/buglist.cgi?list_id=19826517&product=Capella&query_format=advanced&target_milestone=1.4.2)
 
 - Performance improvements
 - REC/RPL fixes
