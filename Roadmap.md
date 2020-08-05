@@ -29,5 +29,8 @@ https://github.com/eclipse/capella/releases
 [Changelog](https://github.com/eclipse/capella/compare/v1.4.1...v1.4.x)
 
 - Performance improvements
+- REC/RPL fixes
+- Transitions fixes
+
 
 
