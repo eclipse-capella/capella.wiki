@@ -18,6 +18,7 @@ https://github.com/eclipse/capella/releases
 - Usability
   - More consistent views icons
   - Improved theme
+  - Ease installation, compatible Java will be directly embedded into Capella
 - Performance improvements
 - Patterns will be removed (replaced in methodology with REC/RPL since several years)
 - Java 11 compatibility
