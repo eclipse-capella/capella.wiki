@@ -8,6 +8,7 @@
 
 ### :factory: Capella Development
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella?color=726BA6&labelColor=262057&label=capella)](https://github.com/eclipse/capella/pulls)
+[![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-textual-editor?color=726BA6&labelColor=262057&label=textual)](https://github.com/eclipse/capella-textual-editor/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-cybersecurity?color=726BA6&labelColor=262057&label=cyber)](https://github.com/eclipse/capella-cybersecurity/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-filtering?color=726BA6&labelColor=262057&label=filtering)](https://github.com/eclipse/capella-filtering/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-requirements-vp?color=726BA6&labelColor=262057&label=requirements)](https://github.com/eclipse/capella-requirements-vp/pulls)
