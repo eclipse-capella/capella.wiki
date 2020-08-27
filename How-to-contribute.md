@@ -83,7 +83,7 @@ Tests are defined in tests/ git repository.
 ## Pull requests
 
 ### Branch name format
-The following format must be used for your branch name: 
+To ease analysis of the pull request, the following format may be used for your branch name: 
 `bugId-branch-small-description-of-your-bug`
 
 <img src="https://user-images.githubusercontent.com/59692543/75352984-ea7d8280-58aa-11ea-9f24-a190babc31d1.png" width=500/>
@@ -104,13 +104,14 @@ Here are some valid description examples:
 * [393412] **Update** target platform
 
 ### Request a review
-When your code is finished, just add label `review-requested` on your Pull Request.
+Use 'draft' button if the pull request is not yet ready.
+When your code is finished, you can add label `review-requested` on your Pull Request when you are sure you want a review
 
 ### Multiple commits policy
 A pull request (PR) can contain multiple commits as long as they are all related to the same bugfix or feature. The first commit may contain the bugfix, and the second commit may contain the associated unit test.
 For commits related to different bugfixes or features, multiple PRs must be opened!
 
-If your PR contains multiple commits but it makes more sense to have a single commit (imagine you forgot to modify a file, or you iterated on the same files multiple times), then you can either squash locally and force push, or ask your reviewer to squash your commits before merging.
+If your PR contains multiple commits but it makes more sense to have a single commit (imagine you forgot to modify a file, or you iterated on the same files multiple times), then you can either squash locally and force push, or ask your reviewer to squash your commits (commits merged all in once) or not before merging by adding and `to: squash` or `to: rebase-and-merge`.
 
 ## Cherry picks
 Cherry picks should **always** be done in a ascending branch order. For example **v1.3.x** > **v1.4.x** > **master**.
