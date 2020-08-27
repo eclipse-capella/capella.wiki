@@ -26,7 +26,7 @@
 * [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
 * [Sonar](https://sonarcloud.io/project/configuration?id=eclipse_capella)
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
-* [Platform](https://github.com/eclipse/capella/wiki/Platform)
+* [Dependency versions](https://github.com/eclipse/capella/wiki/Dependency%20versions)
 
 ### :seedling: Extends Capella
 * [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment)
