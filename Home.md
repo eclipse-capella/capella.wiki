@@ -19,14 +19,14 @@
 
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
+* [Dependency versions](https://github.com/eclipse/capella/wiki/Dependency%20versions)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
-* [Jenkins](https://ci.eclipse.org/capella/)
-* [Download space](https://download.eclipse.org/capella/)
+* [Jenkins](https://ci.eclipse.org/capella)
+* [Download space](https://download.eclipse.org/capella)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
 * [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
-* [Sonar](https://sonarcloud.io/project/configuration?id=eclipse_capella)
+* [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella)
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
-* [Dependency versions](https://github.com/eclipse/capella/wiki/Dependency%20versions)
 
 ### :seedling: Extends Capella
 * [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment)
