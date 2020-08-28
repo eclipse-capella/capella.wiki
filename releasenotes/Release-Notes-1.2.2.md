@@ -1,19 +1,17 @@
 # Capella 1.2.2
 
 ## Enhancements
-## Display
- invalid Diagram in gray in Project Explorer to show descriptors with no
- target diagram or diagram with no root model element ## 
+## Display invalid Diagram in gray in Project Explorer to show descriptors with no target diagram or diagram with no root model element ## 
 
 Lost diagrams (i.e descriptors/diagram references with no target 
 diagram or diagram with no root model element) are displayed in Capella 
 Project Explorer as invalid and in gray.
 
-It may come from models managed&nbsp;:
+It may come from models managed :
 
-<pre>   - through Team for Capella (e.g. diagram created by a user#1 committed after user#2 deleting model elements owing this diagram)
-   - with concurrent modification on filesystem fragments (e.g. fragment removed)
-</pre>
+- through Team for Capella (e.g. diagram created by a user#1 committed after user#2 deleting model elements owing this diagram)
+- with concurrent modification on filesystem fragments (e.g. fragment removed)
+
 
 You can also remove these invalid representations using the "delete" command through Project Explorer.
 
