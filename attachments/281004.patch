@@ -1,0 +1,29 @@
+diff --git a/common/plugins/org.polarsys.capella.common.ui.toolkit.browser/src/org/polarsys/capella/common/ui/toolkit/browser/action/BrowserHistory.java b/common/plugins/org.polarsys.capella.common.ui.toolkit.browser/src/org/polarsys/capella/common/ui/toolkit/browser/action/BrowserHistory.java
+index 36bc21e..6cc666e 100644
+--- a/common/plugins/org.polarsys.capella.common.ui.toolkit.browser/src/org/polarsys/capella/common/ui/toolkit/browser/action/BrowserHistory.java
++++ b/common/plugins/org.polarsys.capella.common.ui.toolkit.browser/src/org/polarsys/capella/common/ui/toolkit/browser/action/BrowserHistory.java
+@@ -186,6 +186,16 @@
+     _shouldDoUpdate = doUpdate_p;
+   }
+ 
++  /*
++   * Remove all entries after the active entry.
++   */
++  private void removeForwardEntries() {
++      int length = _entries.size();
++      for (int i = _currentEntryIndex + 1; i < length; i++) {
++          _entries.remove(_currentEntryIndex + 1);
++      }
++  }
++  
+   /**
+    * Update is called when an new input is set. Add element to the history. Update index. retain backward history.
+    * @param realObject_p
+@@ -200,6 +210,7 @@
+         _entries.remove(0); // remove the oldest entry.
+       }
+       // Add new entry.
++      removeForwardEntries();
+       _entries.add(new BrowserNavigationHistoryEntry(realObject_p));
+       _currentEntryIndex = _entries.size() - 1;
+     }

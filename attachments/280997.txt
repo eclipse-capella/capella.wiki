@@ -1,0 +1,48 @@
+eclipse.buildId=unknown
+java.version=1.8.0_181
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=de_DE
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+org.eclipse.core.jobs
+Error
+Wed Sep 12 17:10:30 CEST 2018
+An internal error occurred during: "Import from ReqIF".
+
+java.lang.ClassCastException: org.polarsys.capella.core.data.oa.impl.OperationalAnalysisImpl cannot be cast to org.polarsys.capella.core.data.capellamodeller.Project
+	at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:250)
+	at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+	at org.polarsys.capella.vp.requirements.importer.transposer.launcher.RequirementsImportLauncher.launch(RequirementsImportLauncher.java:50)
+	at org.polarsys.capella.vp.requirements.ui.commands.importer.ReqIFImportCommandHandler$1.run(ReqIFImportCommandHandler.java:73)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:55)
+Caused by: java.lang.ClassCastException: org.polarsys.capella.core.data.oa.impl.OperationalAnalysisImpl cannot be cast to org.polarsys.capella.core.data.capellamodeller.Project
+	at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:185)
+	at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+	at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+	at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:256)
+	at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:248)
+	... 4 more
+Caused by: java.lang.ClassCastException: org.polarsys.capella.core.data.oa.impl.OperationalAnalysisImpl cannot be cast to org.polarsys.capella.core.data.capellamodeller.Project
+	at org.polarsys.capella.vp.requirements.importer.transposer.bridge.RequirementsVPBridge$2.run(RequirementsVPBridge.java:128)
+	at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+	at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+	at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+	at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+	at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+	at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+	at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+	at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+	at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+	at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+	at org.polarsys.capella.vp.requirements.importer.transposer.bridge.RequirementsVPBridge.initializeTemporaryScope(RequirementsVPBridge.java:122)
+	at org.polarsys.capella.vp.requirements.importer.transposer.bridge.RequirementsVPBridge.createIntermediateDataSet(RequirementsVPBridge.java:108)
+	at org.polarsys.capella.vp.requirements.importer.transposer.bridge.RequirementsVPBridge.createIntermediateDataSet(RequirementsVPBridge.java:1)
+	at org.eclipse.emf.diffmerge.bridge.impl.emf.AbstractWrappingIncrementalEMFBridge.createIntermediateDataSet(AbstractWrappingIncrementalEMFBridge.java:1)
+	at org.eclipse.emf.diffmerge.bridge.operations.IncrementalWrappingBridgeOperation.run(IncrementalWrappingBridgeOperation.java:116)
+	at org.eclipse.emf.diffmerge.impl.helpers.AbstractExpensiveOperation.run(AbstractExpensiveOperation.java:69)
+	at org.eclipse.emf.diffmerge.bridge.impl.emf.AbstractWrappingIncrementalBridge.executeOn(AbstractWrappingIncrementalBridge.java:91)
+	at org.polarsys.capella.vp.requirements.importer.transposer.activities.TransposerTransformation._run(TransposerTransformation.java:90)
+	at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+	at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:177)
+	... 8 more
+

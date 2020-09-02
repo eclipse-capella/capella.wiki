@@ -1,0 +1,82 @@
+reverted:
+--- org/polarsys/kitalpha/validation/ocl/provider/generic/EValidatorAdapter.java	Mon Jun 29 02:38:38 2015
++++ org/polarsys/kitalpha/validation/ocl/provider/generic/EValidatorAdapter.java	Tue Jan 26 09:42:54 2016
+@@ -24,6 +24,7 @@
+ import org.eclipse.emf.validation.model.EvaluationMode;
+ import org.eclipse.emf.validation.model.IConstraintStatus;
+ import org.eclipse.emf.validation.service.IBatchValidator;
++import org.eclipse.emf.validation.service.ITraversalStrategy;
+ import org.eclipse.emf.validation.service.ModelValidationService;
+ 
+ /**
+@@ -32,21 +33,6 @@
+ public class EValidatorAdapter extends EObjectValidator {
+ 
+   /**
+-   * Model Validation Service interface for batch validation of EMF elements.
+-   */
+-  private final IBatchValidator batchValidator;
+-
+-  /**
+-   * Initializes me.
+-   */
+-  public EValidatorAdapter() {
+-    super();
+-    batchValidator = (IBatchValidator) ModelValidationService.getInstance().newValidator(EvaluationMode.BATCH);
+-    batchValidator.setIncludeLiveConstraints(true);
+-    batchValidator.setReportSuccesses(false);
+-  }
+-
+-  /**
+    * Converts a status result from the EMF validation service to diagnostics.
+    * @param status the EMF validation service's status result
+    * @param diagnostics a diagnostic chain to accumulate results on
+@@ -124,6 +110,10 @@
+       // help it
+       if (!hasProcessed(eObject, context)) {
+         // BH DBG System.out.println("Evalidator: batchValidator.validate");
++        IBatchValidator batchValidator = (IBatchValidator) ModelValidationService.getInstance().newValidator(EvaluationMode.BATCH);
++        batchValidator.setIncludeLiveConstraints(true);
++        batchValidator.setTraversalStrategy(new ITraversalStrategy.Recursive());
++        batchValidator.setReportSuccesses(false);
+         status = batchValidator.validate(eObject, new NullProgressMonitor());
+ 
+         processed(eObject, context, status);
+reverted:
+--- org/polarsys/kitalpha/validation/ocl/provider/generic/util/OCLConstraint.java	Mon Jun 29 02:38:38 2015
++++ org/polarsys/kitalpha/validation/ocl/provider/generic/util/OCLConstraint.java	Tue Jan 26 09:48:55 2016
+@@ -30,26 +30,29 @@
+ public class OCLConstraint extends
+ 		AbstractOCLModelConstraint<EClassifier, Constraint, EClass, EObject> {
+ 	
++	/** the ocl to bind. */
++	private OCL _ocl;
+ 	
++	/** the constraint descriptor. */
++	private OCLConstraintDescriptor _descriptor;
+-
+-	private final OCL.Query query;
+ 
+ 	public OCLConstraint(OCLConstraintDescriptor desc, OCL ocl) {
+ 		super(desc);
+ 
++		this._ocl = ocl;
++		this._descriptor = desc;
+-		this.query = ocl.createQuery(desc.getConstraint());
+ 	}
+ 
+ 	// override this method to indicate that we are doing new-style OCL
+ 	@Override
+ 	protected EnvironmentFactory<?, EClassifier, ?, ?, ?, ?, ?, ?, ?, Constraint, EClass, EObject> createOCLEnvironmentFactory() {
++		return _ocl.getEnvironment().getFactory();
+-		return query.getOCL().getEnvironment().getFactory();
+ 	}
+ 
+ 	@Override
+ 	public Query<EClassifier, EClass, EObject> getConstraintCondition(
+ 			EObject target) {
++		return _ocl.createQuery(_descriptor.getConstraint());
+-		return query;
+ 	}
+ 
+ 	@SuppressWarnings("nls")

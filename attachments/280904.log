@@ -1,0 +1,1474 @@
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:68:35: The style property GtkButton:child-displacement-x is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:69:35: The style property GtkButton:child-displacement-y is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:71:36: The style property GtkCheckMenuItem:indicator-size is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:76:30: The style property GtkExpander:expander-size is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): GLib-CRITICAL **: g_base64_encode_step: assertion 'in != NULL' failed
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:68:35: The style property GtkButton:child-displacement-x is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:69:35: The style property GtkButton:child-displacement-y is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:71:36: The style property GtkCheckMenuItem:indicator-size is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:73:46: The style property GtkScrolledWindow:scrollbars-within-bevel is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:76:30: The style property GtkExpander:expander-size is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:68:35: The style property GtkButton:child-displacement-x is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:69:35: The style property GtkButton:child-displacement-y is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:71:36: The style property GtkCheckMenuItem:indicator-size is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:73:46: The style property GtkScrolledWindow:scrollbars-within-bevel is deprecated and shouldn't be used anymore. It will be removed in a future version
+
+(Capella:7240): Gtk-WARNING **: Theme parsing error: gtk.css:76:30: The style property GtkExpander:expander-size is deprecated and shouldn't be used anymore. It will be removed in a future version
+ERROR => PROHIBITED SITUATION : There are many specifics mappings for the purpose <org.polarsys.capella.common.re>
+org.polarsys.capella.common.re.rpl2re extends org.polarsys.capella.common.re
+org.polarsys.capella.common.re.createRec extends org.polarsys.capella.common.re.rpl2re
+org.polarsys.capella.common.re.updateCur extends org.polarsys.capella.common.re.rpl2re
+org.polarsys.capella.common.re.updateDef extends org.polarsys.capella.common.re.rpl2re
+org.polarsys.capella.common.re.re2rpl extends org.polarsys.capella.common.re
+org.polarsys.capella.common.re.createReplica extends org.polarsys.capella.common.re.re2rpl
+org.polarsys.capella.common.re.rpl2rec.conformance.check extends org.polarsys.capella.common.re.re2rpl
+org.polarsys.capella.common.re.updateReplica extends org.polarsys.capella.common.re.re2rpl
+org.polarsys.capella.common.re.deleteReplicaPreserveRelatedElements extends org.polarsys.capella.common.re.re2rpl
+org.polarsys.capella.common.re.deleteReplicaAndRelatedElements extends org.polarsys.capella.common.re.re2rpl
+org.polarsys.capella.core.re extends org.polarsys.capella.core.transition.system
+org.polarsys.capella.core.re extends org.polarsys.capella.common.re
+org.polarsys.capella.core.re.createRec extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.createRec extends org.polarsys.capella.common.re.createRec
+org.polarsys.capella.core.re.updateCur extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.updateCur extends org.polarsys.capella.common.re.updateCur
+org.polarsys.capella.core.re.updateDef extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.updateDef extends org.polarsys.capella.common.re.updateDef
+org.polarsys.capella.core.re.createReplica extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.createReplica extends org.polarsys.capella.common.re.createReplica
+org.polarsys.capella.core.re.updateReplica extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.updateReplica extends org.polarsys.capella.common.re.updateReplica
+org.polarsys.capella.core.re.deleteReplicaPreserveRelatedElements extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.deleteReplicaPreserveRelatedElements extends org.polarsys.capella.common.re.deleteReplicaPreserveRelatedElements
+org.polarsys.capella.core.re.deleteReplicaAndRelatedElements extends org.polarsys.capella.core.re
+org.polarsys.capella.core.re.deleteReplicaAndRelatedElements extends org.polarsys.capella.common.re.deleteReplicaAndRelatedElements
+org.polarsys.capella.core.transition.system.topdown.oe2actor extends org.polarsys.capella.core.transition.system.topdown
+org.polarsys.capella.core.transition.system.topdown.oe2system extends org.polarsys.capella.core.transition.system.topdown
+org.polarsys.capella.core.transition.system.topdown.oa2capability extends org.polarsys.capella.core.transition.system.topdown
+org.polarsys.capella.core.transition.system.topdown.oa2mission extends org.polarsys.capella.core.transition.system.topdown
+org.polarsys.capella.core.transition.system.topdown.oc2mission extends org.polarsys.capella.core.transition.system.topdown
+org.polarsys.capella.core.transition.system.topdown.lc2pc extends org.polarsys.capella.core.transition.system.topdown
+org.polarsys.capella.core.transition.system.topdown extends org.polarsys.capella.core.transition.system
+ADD Solar Panel : Solar Panel
+ADD-includeChildren Solar Panel : Solar Panel
+ADD Solar Panel
+ADD-includeChildren Solar Panel
+ADD Solar Panel : Solar Panel abstractType Solar Panel
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+ADD  name Solar Panel
+ADD 
+ADD-includeChildren 
+ADD  name Solar Panel
+ADD  summary Symmetry M160W
+ADD  nature NODE
+ADD 
+ADD-includeChildren 
+ADD  abstractType 
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)
+java.lang.IllegalArgumentException: Argument not valid
+        at org.eclipse.swt.SWT.error(SWT.java:4514)
+        at org.eclipse.swt.SWT.error(SWT.java:4448)
+        at org.eclipse.swt.SWT.error(SWT.java:4419)
+        at org.eclipse.swt.widgets.Widget.error(Widget.java:487)
+        at org.eclipse.swt.widgets.Control._setBackground(Control.java:4440)
+        at org.eclipse.swt.widgets.Control.setBackground(Control.java:4430)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.setBackgroundTextControl(TextRenderer.java:354)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.TextRenderer.initialize(TextRenderer.java:273)
+        at org.polarsys.capella.common.flexibility.wizards.renderer.AbstractRenderer.render(AbstractRenderer.java:35)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:163)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.renderGroup(DefaultGroupRenderer.java:137)
+        at org.polarsys.capella.common.flexibility.wizards.group.renderer.DefaultGroupRenderer.render(DefaultGroupRenderer.java:46)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyControl.createControl(PropertyControl.java:156)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizardPage.createControl(PropertyWizardPage.java:110)
+        at org.eclipse.jface.wizard.Wizard.createPageControls(Wizard.java:176)
+        at org.polarsys.capella.common.flexibility.wizards.ui.PropertyWizard.createPageControls(PropertyWizard.java:73)
+        at org.eclipse.jface.wizard.WizardDialog.createPageControls(WizardDialog.java:688)
+        at org.eclipse.jface.wizard.WizardDialog.createContents(WizardDialog.java:580)
+        at org.eclipse.jface.window.Window.create(Window.java:426)
+        at org.eclipse.jface.dialogs.Dialog.create(Dialog.java:1096)
+        at org.polarsys.capella.common.re.ui.handlers.scope.ScopeUIHandler.computeScope(ScopeUIHandler.java:133)
+        at org.polarsys.capella.common.re.activities.InitializeReMgtActivity._run(InitializeReMgtActivity.java:66)
+        at org.polarsys.capella.core.transition.common.activities.AbstractActivity.run(AbstractActivity.java:103)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:175)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:161)
+        at org.polarsys.capella.core.transition.common.transposer.ExtendedCadenceLauncher.cadence(ExtendedCadenceLauncher.java:103)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.cadence(ActivitiesLauncher.java:253)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:245)
+        at org.polarsys.capella.core.transition.common.launcher.ActivitiesLauncher.triggerActivities(ActivitiesLauncher.java:186)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.launch(TransposerLauncher.java:142)
+        at org.polarsys.capella.core.transition.common.launcher.TransposerLauncher.run(TransposerLauncher.java:116)
+        at org.polarsys.capella.core.transition.common.commands.LauncherCommand.performTransformation(LauncherCommand.java:39)
+        at org.polarsys.capella.core.transition.common.commands.DefaultCommand.run(DefaultCommand.java:103)
+        at org.polarsys.capella.common.ef.ExecutionManager$2.doExecute(ExecutionManager.java:127)
+        at org.eclipse.emf.transaction.RecordingCommand.execute(RecordingCommand.java:135)
+        at org.eclipse.emf.workspace.EMFCommandOperation.doExecute(EMFCommandOperation.java:119)
+        at org.eclipse.emf.workspace.AbstractEMFOperation.execute(AbstractEMFOperation.java:150)
+        at org.eclipse.core.commands.operations.DefaultOperationHistory.execute(DefaultOperationHistory.java:488)
+        at org.polarsys.capella.common.ef.internal.command.WorkspaceCommandStackImpl.doExecute(WorkspaceCommandStackImpl.java:148)
+        at org.polarsys.capella.common.platform.sirius.ted.SemanticEditingDomainFactory$SemanticCommandStack.doExecute(SemanticEditingDomainFactory.java:276)
+        at org.eclipse.emf.transaction.impl.AbstractTransactionalCommandStack.execute(AbstractTransactionalCommandStack.java:165)
+        at org.polarsys.capella.common.ef.ExecutionManager.executeReadWriteCommand(ExecutionManager.java:91)
+        at org.polarsys.capella.common.ef.ExecutionManager.execute(ExecutionManager.java:66)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:82)
+        at org.polarsys.capella.core.transition.common.commands.CommandHandler.execute(CommandHandler.java:59)
+        at org.eclipse.ui.internal.handlers.HandlerProxy.execute(HandlerProxy.java:291)
+        at org.eclipse.ui.internal.handlers.E4HandlerProxy.execute(E4HandlerProxy.java:92)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.e4.core.internal.di.MethodRequestor.execute(MethodRequestor.java:55)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invokeUsingClass(InjectorImpl.java:305)
+        at org.eclipse.e4.core.internal.di.InjectorImpl.invoke(InjectorImpl.java:239)
+        at org.eclipse.e4.core.contexts.ContextInjectionFactory.invoke(ContextInjectionFactory.java:132)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceHandler.execute(HandlerServiceHandler.java:152)
+        at org.eclipse.core.commands.Command.executeWithChecks(Command.java:494)
+        at org.eclipse.core.commands.ParameterizedCommand.executeWithChecks(ParameterizedCommand.java:487)
+        at org.eclipse.e4.core.commands.internal.HandlerServiceImpl.executeHandler(HandlerServiceImpl.java:210)
+        at org.eclipse.e4.ui.workbench.renderers.swt.HandledContributionItem.executeItem(HandledContributionItem.java:431)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.handleWidgetSelection(AbstractContributionItem.java:446)
+        at org.eclipse.e4.ui.workbench.renderers.swt.AbstractContributionItem.lambda$2(AbstractContributionItem.java:472)
+        at org.eclipse.swt.widgets.EventTable.sendEvent(EventTable.java:86)
+        at org.eclipse.swt.widgets.Display.sendEvent(Display.java:5348)
+        at org.eclipse.swt.widgets.Widget.sendEvent(Widget.java:1348)
+        at org.eclipse.swt.widgets.Display.runDeferredEvents(Display.java:4602)
+        at org.eclipse.swt.widgets.Display.readAndDispatch(Display.java:4183)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine$5.run(PartRenderingEngine.java:1150)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1039)
+        at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
+        at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:680)
+        at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:336)
+        at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:594)
+        at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:148)
+        at org.polarsys.capella.core.platform.sirius.ui.app.CapellaApplication.start(CapellaApplication.java:115)
+        at org.eclipse.equinox.internal.app.EclipseAppHandle.run(EclipseAppHandle.java:196)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.runApplication(EclipseAppLauncher.java:134)
+        at org.eclipse.core.runtime.internal.adaptor.EclipseAppLauncher.start(EclipseAppLauncher.java:104)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:388)
+        at org.eclipse.core.runtime.adaptor.EclipseStarter.run(EclipseStarter.java:243)
+        at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+        at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+        at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+        at java.lang.reflect.Method.invoke(Method.java:498)
+        at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:653)
+        at org.eclipse.equinox.launcher.Main.basicRun(Main.java:590)
+        at org.eclipse.equinox.launcher.Main.run(Main.java:1499)
+        at org.eclipse.equinox.launcher.Main.main(Main.java:1472)

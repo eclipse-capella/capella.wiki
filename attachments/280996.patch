@@ -1,0 +1,37 @@
+diff --git a/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/META-INF/MANIFEST.MF b/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/META-INF/MANIFEST.MF
+index 7816f8c..9bd548e 100644
+--- a/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/META-INF/MANIFEST.MF
++++ b/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/META-INF/MANIFEST.MF
+@@ -6,7 +6,8 @@
+ Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+ Require-Bundle: org.eclipse.core.runtime,
+  org.polarsys.capella.vp.requirements.model.edit,
+- org.polarsys.capella.core.model.handler
++ org.polarsys.capella.core.model.handler,
++ org.polarsys.capella.core.data.gen.edit.decorators
+ Export-Package: org.polarsys.capella.vp.requirements.Requirements.provider,
+  org.polarsys.capella.vp.requirements.model.edit.decorators
+ Bundle-Vendor: %providerName
+diff --git a/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/src/org/polarsys/capella/vp/requirements/Requirements/provider/CapellaRequirementsItemProviderDecoratorAdapterFactory.java b/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/src/org/polarsys/capella/vp/requirements/Requirements/provider/CapellaRequirementsItemProviderDecoratorAdapterFactory.java
+index 87c295a..039aa37 100644
+--- a/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/src/org/polarsys/capella/vp/requirements/Requirements/provider/CapellaRequirementsItemProviderDecoratorAdapterFactory.java
++++ b/plugins/org.polarsys.capella.vp.requirements.model.edit.decorators/src/org/polarsys/capella/vp/requirements/Requirements/provider/CapellaRequirementsItemProviderDecoratorAdapterFactory.java
+@@ -10,8 +10,8 @@
+  *******************************************************************************/
+ package org.polarsys.capella.vp.requirements.Requirements.provider;
+ 
+-import org.eclipse.emf.edit.provider.DecoratorAdapterFactory;
+ import org.eclipse.emf.edit.provider.IItemProviderDecorator;
++import org.polarsys.capella.core.data.gen.edit.decorators.CustomDecoratorAdapterFactory;
+ import org.polarsys.capella.vp.requirements.CapellaRequirements.CapellaIncomingRelation;
+ import org.polarsys.capella.vp.requirements.CapellaRequirements.CapellaModule;
+ import org.polarsys.capella.vp.requirements.CapellaRequirements.CapellaOutgoingRelation;
+@@ -22,7 +22,7 @@
+ /**
+  * @author Joao Barata
+  */
+-public class CapellaRequirementsItemProviderDecoratorAdapterFactory extends DecoratorAdapterFactory {
++public class CapellaRequirementsItemProviderDecoratorAdapterFactory extends CustomDecoratorAdapterFactory {
+ 
+ 	public CapellaRequirementsItemProviderDecoratorAdapterFactory() {
+ 		super(new CapellaRequirementsItemProviderAdapterFactory());
