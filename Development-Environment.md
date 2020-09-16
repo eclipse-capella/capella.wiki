@@ -8,7 +8,7 @@ If you are unfamiliar with Eclipse development, best way is to use [Capella Stud
 
 You can download an [Eclipse Platform](https://www.eclipse.org/downloads/packages/), for instance an  *Eclipse Modeling Tools* if you intend to edit diagrams, or an *Eclipse IDE for Commiters* for a more general platform.
 
-You will also need Java installed on your platform. We use [open-jdk 14.0.2](https://jdk.java.net/14/) with Bundle Required Execution Environment 1.8.
+You will also need Java installed on your platform. For Capella 5.0 we use [open-jdk 14.0.2](https://jdk.java.net/14/) with Bundle Required Execution Environment 1.8, for previous versions of Capella we use Java 1.8.
 
 Set Capella as a Target Platform:
 
