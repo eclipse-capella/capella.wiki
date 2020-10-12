@@ -11,11 +11,11 @@
 
 This step can only be done in a Capella Studio environment
 
-* Import all releng project, *gen, *.gen.edit from core and common plugins, and m2 folder ;
-* Import in your workspace *emde.model and *emde plugins from Capella Studio.
+* Import releng/*.egf, core/plugins/*.gen*, common/plugins/*.gen*, and m2/*
+* Import in your workspace *emde.model as source from Capella Studio
 * Do your modifications into m2 folder ecore (data.def) ;
-* Run EGF Activity org.polarsys.capella.common.extension.migration.egf / G3&G4, this will copy data.def M2 into data.gen ;
-* Run org.polarsys.capella.core.egf root EGF Activity to generate EMF code.
+* Open the file org.polarsys.capella.core.egf/egf/capella.fcore
+* Right Click on org.polarsys.capella.core.egf root element and Run EGF Activity.
 
 ## Documentation
 
