@@ -11,11 +11,11 @@
 
 This step can only be done in a Capella Studio environment
 
-* Import releng/\*.egf, core/plugins/\*.gen\*, common/plugins/\*.gen\*, and m2/\*
-* Import in your workspace *emde.model as source from Capella Studio
+* Import `releng/*.egf`, `core/plugins/*.gen*`, `common/plugins/*.gen*`, and `m2/*`
+* Import in your workspace `*emde.model` as source from Capella Studio
 * Do your modifications into m2 folder ecore (data.def) ;
-* Open the file org.polarsys.capella.core.egf/egf/capella.fcore
-* Right Click on org.polarsys.capella.core.egf root element and Run EGF Activity.
+* Open the file `org.polarsys.capella.core.egf/egf/capella.fcore`
+* Right Click on `org.polarsys.capella.core.egf` root element and Run EGF Activity.
 
 ## Documentation
 
