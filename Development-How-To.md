@@ -12,10 +12,13 @@
 This step can only be done in a Capella Studio environment
 
 * Import `releng/*.egf`, `core/plugins/*.gen*`, `common/plugins/*.gen*`, and `m2/*`
-* Import in your workspace `*emde.model` as source from Capella Studio
+* Import in your workspace `*emde.model` as source from Capella Studio `(File → Import... → Plug-in Development → Plug-ins and Fragments → Projects with source folders → Add emde.model → Finish )`
 * Do your modifications into m2 folder ecore (data.def) ;
 * Open the file `org.polarsys.capella.core.egf/egf/capella.fcore`
 * Right Click on `org.polarsys.capella.core.egf` root element and Run EGF Activity.
+* If new derived features are added we need to add their implementations in Helper classes and contribute Viatra surrogate queries
+Tip: To avoid rebuilding the whole Viatra project, we can remove existing queries and only generate new queries.
+* **Edit the release note** located in the embedded doc of Capella (Release Note)
 
 ## Documentation
 
