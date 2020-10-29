@@ -5,3 +5,8 @@
 - Performance improvements
 - REC/RPL fixes
 - Transitions fixes
+
+## Richtext edition improvements
+### Introduction of new toolbar buttons to avoid data lost in description editor
+The Refresh button has been added in case of problems of editor loading (e.g. images are not loaded).
+
