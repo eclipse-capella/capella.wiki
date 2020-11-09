@@ -13,6 +13,9 @@ User manual is available by installing Capella:
 * Capella Guide
   * Release Note
     * API changes
+      * [Capella 1.4.1 to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki)
+        * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki#Major_changes)
+        * [Raw API changes from 1.4.1 to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki#Raw_API_changes_from_1.4.1_to_5.0.0)
       * [Capella 1.4.0 to 1.4.1](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#Major_changes)
           * [No backward compatibility with Capella 1.4.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#No_backward_compatibility_with_Capella_1.4.0)
@@ -45,6 +48,7 @@ User manual is available by installing Capella:
       * [Capella 1.1.x/1.2.0 to 1.2.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.1.x-1.2.0_to_1.2.x.mediawiki)
       * [Capella 1.0.x to 1.1.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.0.x_to_1.1.x.mediawiki)
     * Metamodel changes
+      * [Capella 1.4.x to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.0.0.mediawiki)
       * [Capella 1.3.x to 1.4.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.3.x_to_1.4.x.mediawiki)
       * [Capella 1.2.x to 1.3.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.2.x_to_1.3.x.mediawiki)
       * [Capella 1.1.x to 1.2.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.1.x_to_1.2.x.mediawiki)
