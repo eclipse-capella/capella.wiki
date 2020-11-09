@@ -10,7 +10,7 @@ https://github.com/eclipse/capella/releases
 
 ### 5.0 ~Q4-2020+
 
-[Changelog](https://github.com/eclipse/capella/compare/v1.4.0...master)
+[Changelog](https://github.com/eclipse/capella/compare/v1.4.0...master) [Release Plan](https://github.com/eclipse/capella/projects/1) 
 
 - Overall improved consistency
   - Released version will be the "5.0", not the "1.5.0". The first "1." was misleading as every year we are releasing a major version with one or several service releases, 1.4.1 can be called as 4.1)
