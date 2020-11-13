@@ -13,14 +13,15 @@ User manual is available by installing Capella:
 * Capella Guide
   * Release Note
     * API changes
-      * [Capella 1.4.1 to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki)
+      * [Capella 1.4.x to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki#Major_changes)
-        * [Raw API changes from 1.4.1 to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki#Raw_API_changes_from_1.4.1_to_5.0.0)
-      * [Capella 1.4.0 to 1.4.1](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki)
+        * [Raw API changes from 1.4.0 to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki#Raw_API_changes_from_1.4.0_to_5.0.0)
+      * [Capella 1.4.0 to 1.4.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#Major_changes)
           * [No backward compatibility with Capella 1.4.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#No_backward_compatibility_with_Capella_1.4.0)
           * [Commandline arguments have been modified to be more consistent](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#Commandline_arguments_have_been_modified_to_be_more_consistent)
         * [Raw API changes from 1.4.0 to 1.4.1](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#Raw_API_changes_from_1.4.0_to_1.4.1)
+        * [Raw API changes from 1.4.1 to 1.4.2](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.0_to_1.4.x.mediawiki#Raw_API_changes_from_1.4.1_to_1.4.2)
       * [Capella 1.3.x to 1.4.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki#Major_changes)
           * [Migration from Eclipse Oxygen to Eclipse 2019-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki#Migration_from_Eclipse_Oxygen_to_Eclipse_2019-06)
