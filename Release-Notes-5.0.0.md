@@ -1,8 +1,17 @@
 [Changelog](https://github.com/eclipse/capella/compare/2463c64f06796613e5a218ad0f791dc1b3eba7be...v5.0.0-S20200929) - [Pending reviews](https://github.com/eclipse/capella/pulls?q=is%3Apr++is%3Aopen+base%3Amaster) - [Currently planned issues](https://bugs.eclipse.org/bugs/buglist.cgi?list_id=19961472&product=Capella&query_format=advanced&target_milestone=5.0.0)
 
-* Capella versioning has been changed to be consistent with the way we deliver Capella (one major version and several minor versions each year). This Capella release is versioned 5.0.0 instead of 1.5.0. Before, each version of Capella always begins with "1." (e.g. 1.4.1) which is misleading.
-* Capella 5.0.0 is built with Eclipse 2020-06. 
-* .melodymodeller file extension has been replaced by .capella
-* JDK 14 is directly embedded into Capella to ease its installation
-* The component Patterns has been removed (replaced with REC/RPL since many versions)
-* Capella code has been made compatible with Java 11
+## Clarity
+* The new released version will be the "5.0", not the "1.5.0". The first "1." was misleading as previously major releases were versioned like patch releases and patch releases were versioned like micro releases.
+* Replaced legacy file extension melodymodeller to capella, removing last reference to the initial prototype prior to moving to open source.
+    
+## Usability
+* Designed consistent view icons.
+* Improved the Capella UI theme.
+* Simplified the installation by embedding OpenJDK in the product.
+
+## Others
+* Improved performance
+* Replaced Patterns functionality in the methodology with REC/RPL.
+* Added Java 11 compatibility
+* Migrated to Eclipse Platform 2020-06
+* In addition to the changes that we contributed in Eclipse (theme contributions and other fixes), we benefit from many other changes contributed by the Eclipse community more details: ([4.16](www.eclipse.org/eclipse/news/4.16/), [4.15](www.eclipse.org/eclipse/news/4.15/), [4.14](www.eclipse.org/eclipse/news/4.14/), [4.13](www.eclipse.org/eclipse/news/4.13/))
