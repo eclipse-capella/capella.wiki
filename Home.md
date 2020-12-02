@@ -21,7 +21,7 @@
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
 * [Dependency versions](https://github.com/eclipse/capella/wiki/Dependency%20versions)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
-* [Jenkins](https://ci.eclipse.org/capella)
+* [Jenkins](https://ci.eclipse.org/capella/view/Capella)
 * [Download space](https://download.eclipse.org/capella)
 * [Mailing list](https://dev.eclipse.org/mailman/listinfo/capella-dev)
 * [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
