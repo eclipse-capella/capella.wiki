@@ -16,6 +16,8 @@
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-tools?color=726BA6&labelColor=262057&label=tools)](https://github.com/eclipse/capella-tools/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/kitalpha?color=726BA6&labelColor=262057&label=kitalpha)](https://github.com/eclipse/kitalpha/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-studio?color=726BA6&labelColor=262057&label=capella-studio)](https://github.com/eclipse/capella-studio/pulls)
+[![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-vpms?color=726BA6&labelColor=262057&label=vpms)](https://github.com/eclipse/capella-vpms/pulls)
+[![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-xhtml-docgen?color=726BA6&labelColor=262057&label=docgen)](https://github.com/eclipse/capella-xhtml-docgen/pulls)
 
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
