@@ -9,7 +9,6 @@
 ### :factory: Capella Development
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella?color=726BA6&labelColor=262057&label=capella)](https://github.com/eclipse/capella/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-textual-editor?color=726BA6&labelColor=262057&label=textual)](https://github.com/eclipse/capella-textual-editor/pulls)
-[![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-cybersecurity?color=726BA6&labelColor=262057&label=cyber)](https://github.com/eclipse/capella-cybersecurity/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-filtering?color=726BA6&labelColor=262057&label=filtering)](https://github.com/eclipse/capella-filtering/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-requirements-vp?color=726BA6&labelColor=262057&label=requirements)](https://github.com/eclipse/capella-requirements-vp/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-sss-transition?color=726BA6&labelColor=262057&label=sss-transition)](https://github.com/eclipse/capella-sss-transition/pulls)
@@ -17,6 +16,7 @@
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/kitalpha?color=726BA6&labelColor=262057&label=kitalpha)](https://github.com/eclipse/kitalpha/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-studio?color=726BA6&labelColor=262057&label=capella-studio)](https://github.com/eclipse/capella-studio/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-vpms?color=726BA6&labelColor=262057&label=vpms)](https://github.com/eclipse/capella-vpms/pulls)
+[![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-cybersecurity?color=726BA6&labelColor=262057&label=cyber)](https://github.com/eclipse/capella-cybersecurity/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-xhtml-docgen?color=726BA6&labelColor=262057&label=docgen)](https://github.com/eclipse/capella-xhtml-docgen/pulls)
 
 * [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
