@@ -115,3 +115,7 @@ If your PR contains multiple commits but it makes more sense to have a single co
 
 ## Cherry picks
 Cherry picks should **always** be done in a ascending branch order. For example **v1.3.x** > **v1.4.x** > **master**.
+
+
+## How to build locally
+Please refer to [Jenkins job](https://ci.eclipse.org/capella)
