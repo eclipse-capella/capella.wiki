@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description:Group xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" name="Nowire" version="12.0.0.2017041100">
+  <ownedViewpoints name="Nowire_ID" label="Nowire" modelFileExtension="nowire melodymodeller">
+    <ownedRepresentationExtensions xsi:type="description_1:DiagramExtensionDescription" name="Diagram Extension LAB-Extension" viewpointURI="viewpoint:/org.polarsys.capella.core.sirius.analysis/Logical Architecture" representationName="Logical Architecture Blank">
+      <layers name="Nowire Logical" label="Nowire">
+        <edgeMappings name="NowireEdge_LAB" label="LAB_Nowire_EdgeBetweenLC" preconditionExpression="service:hasProperty()" semanticCandidatesExpression="service:diagram.getABComponentExchangeSemanticCandidates" semanticElements="var:self" targetFinderExpression="service:getComponentExchangeTarget()" sourceFinderExpression="service:getComponentExchangeSource()" domainClass="ComponentExchange" useDomainElement="true">
+          <sourceMapping xsi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']"/>
+          <sourceMapping xsi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='Logical%20Actors']"/>
+          <sourceMapping xsi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']/@borderedNodeMappings[name='LAB%20ComponentPort']"/>
+          <targetMapping xsi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']/@borderedNodeMappings[name='LAB%20ComponentPort']"/>
+          <targetMapping xsi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']"/>
+          <targetMapping xsi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='Logical%20Actors']"/>
+          <style targetArrow="NoDecoration" sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+            <beginLabelStyleDescription labelExpression="&lt;%getBeginLabel($diagram)%>" iconPath="/org.polarsys.capella.vp.nowire.design/icons/ShowHide.gif">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </beginLabelStyleDescription>
+            <endLabelStyleDescription showIcon="false" labelExpression="&lt;%getEndLabel($diagram)%>">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </endLabelStyleDescription>
+            <centeredSourceMappings xsi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']"/>
+            <centeredTargetMappings xsi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']/@borderedNodeMappings[name='LAB%20ComponentPort']"/>
+          </style>
+        </edgeMappings>
+        <customization>
+          <vsmElementCustomizations xsi:type="description:VSMElementCustomization">
+            <featureCustomizations xsi:type="description:EAttributeCustomization" appliedOn="//@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='Diagram%20Extension%20LAB-Extension']/@layers[name='Nowire%20Logical']/@edgeMappings[name='NowireEdge_LAB']/@style/@beginLabelStyleDescription //@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='Diagram%20Extension%20LAB-Extension']/@layers[name='Nowire%20Logical']/@edgeMappings[name='NowireEdge_LAB']/@style/@endLabelStyleDescription //@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='PAB-Extension']/@layers[name='Nowire%20Physical']/@edgeMappings[name='NowireEdge_PAB']/@style/@beginLabelStyleDescription //@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='PAB-Extension']/@layers[name='Nowire%20Physical']/@edgeMappings[name='NowireEdge_PAB']/@style/@endLabelStyleDescription" attributeName="showIcon" value="service:getFalse()"/>
+          </vsmElementCustomizations>
+        </customization>
+      </layers>
+    </ownedRepresentationExtensions>
+    <ownedRepresentationExtensions xsi:type="description_1:DiagramExtensionDescription" name="PAB-Extension" viewpointURI="viewpoint:/org.polarsys.capella.core.sirius.analysis/Physical Architecture" representationName="Physical Architecture Blank">
+      <layers name="Nowire Physical" label="Nowire">
+        <edgeMappings name="NowireEdge_PAB" label="PAB_Nowire_EdgeBetweenPL" preconditionExpression="service:hasProperty()" semanticCandidatesExpression="service:diagram.getABPhysicalLinkSemanticCandidates" semanticElements="var:self" targetFinderExpression="service:getPhysicalLinkTarget()" sourceFinderExpression="service:getPhysicalLinkSource()" domainClass="PhysicalLink" useDomainElement="true">
+          <sourceMapping xsi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@borderedNodeMappings[name='PAB_Port']"/>
+          <targetMapping xsi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/physical.odesign#//@ownedViewpoints[name='Physical%20Architecture']/@ownedRepresentations[name='Physical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='PAB_PC']/@borderedNodeMappings[name='PAB_Port']"/>
+          <style targetArrow="NoDecoration" sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+            <beginLabelStyleDescription showIcon="false" labelExpression="&lt;%getBeginLabel($diagram)%>">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </beginLabelStyleDescription>
+            <endLabelStyleDescription showIcon="false" labelExpression="&lt;%getEndLabel($diagram)%>">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </endLabelStyleDescription>
+            <centeredSourceMappings xsi:type="description_1:ContainerMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']"/>
+            <centeredTargetMappings xsi:type="description_1:NodeMapping" href="platform:/plugin/org.polarsys.capella.core.sirius.analysis/description/logical.odesign#//@ownedViewpoints[name='Logical%20Architecture']/@ownedRepresentations[name='Logical%20Architecture%20Blank']/@defaultLayer/@containerMappings[name='LAB%20Logical%20Component']/@borderedNodeMappings[name='LAB%20ComponentPort']"/>
+          </style>
+        </edgeMappings>
+        <customization>
+          <vsmElementCustomizations xsi:type="description:VSMElementCustomization">
+            <featureCustomizations xsi:type="description:EAttributeCustomization" appliedOn="//@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='Diagram%20Extension%20LAB-Extension']/@layers[name='Nowire%20Logical']/@edgeMappings[name='NowireEdge_LAB']/@style/@beginLabelStyleDescription //@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='Diagram%20Extension%20LAB-Extension']/@layers[name='Nowire%20Logical']/@edgeMappings[name='NowireEdge_LAB']/@style/@endLabelStyleDescription //@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='PAB-Extension']/@layers[name='Nowire%20Physical']/@edgeMappings[name='NowireEdge_PAB']/@style/@beginLabelStyleDescription //@ownedViewpoints[name='Nowire_ID']/@ownedRepresentationExtensions[name='PAB-Extension']/@layers[name='Nowire%20Physical']/@edgeMappings[name='NowireEdge_PAB']/@style/@endLabelStyleDescription" attributeName="showIcon" value="service:getFalse()"/>
+          </vsmElementCustomizations>
+        </customization>
+      </layers>
+    </ownedRepresentationExtensions>
+    <ownedJavaExtensions qualifiedClassName="org.polarsys.capella.vp.nowire.design.service.NowireOpenJavaService"/>
+  </ownedViewpoints>
+</description:Group>
