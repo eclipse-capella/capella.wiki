@@ -1,5 +1,4 @@
-## Github Repositories
-
+## Repositories
 
 The project maintains the following source code repositories:
 
