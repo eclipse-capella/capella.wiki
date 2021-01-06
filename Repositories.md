@@ -2,28 +2,34 @@
 
 The project maintains the following source code repositories:
 
-| Repository |      [Sonar](https://sonarcloud.io/project/issues?id=eclipse_capella) | Jenkins |
-|----------|-------------|----|
-|[Capella](https://github.com/eclipse/capella)|![](https://img.shields.io/badge/dynamic/json?label=blocker&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella%26ps%3D200%26severities%3DBLOCKER%26resolved%3Dfalse) ![](https://img.shields.io/badge/dynamic/json?label=vulnerability&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella%26ps%3D200%26types%3DVULNERABILITY%26resolved%3Dfalse) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=eclipse_capella&metric=coverage)](https://sonarcloud.io/dashboard?id=eclipse_capella)|![](https://img.shields.io/jenkins/tests?jobUrl=https%3A%2F%2Fci.eclipse.org%2Fcapella%2Fjob%2Fcapella-product%2Fjob%2Fmaster%2F&label=Capella)|
-|[Cybersecurity](https://github.com/eclipse/capella-cybersecurity)|![](https://img.shields.io/badge/dynamic/json?label=blocker&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-cybersecurity%26ps%3D200%26severities%3DBLOCKER%26resolved%3Dfalse) ![](https://img.shields.io/badge/dynamic/json?label=vulnerability&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-cybersecurity%26ps%3D200%26types%3DVULNERABILITY%26resolved%3Dfalse) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=eclipse_capella-cybersecurity&metric=coverage)](https://sonarcloud.io/dashboard?id=eclipse_capella-cybersecurity)|![](https://img.shields.io/jenkins/tests?jobUrl=https%3A%2F%2Fci.eclipse.org%2Fcapella%2Fjob%2Fcapella-addon-cybersecurity%2Fjob%2Fmaster%2F&label=Cybersecurity)|
-|[Filtering](https://github.com/eclipse/capella-filtering)|![](https://img.shields.io/badge/dynamic/json?label=blocker&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-filtering%26ps%3D200%26severities%3DBLOCKER%26resolved%3Dfalse) ![](https://img.shields.io/badge/dynamic/json?label=vulnerability&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-filtering%26ps%3D200%26types%3DVULNERABILITY%26resolved%3Dfalse) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=eclipse_capella-filtering&metric=coverage)](https://sonarcloud.io/dashboard?id=eclipse_capella-filtering)|![](https://img.shields.io/jenkins/tests?jobUrl=https%3A%2F%2Fci.eclipse.org%2Fcapella%2Fjob%2Fcapella-addon-filtering%2Fjob%2Fmaster%2F&label=Filtering)|
-|[Requirement](https://github.com/eclipse/capella-requirements-vp)|![](https://img.shields.io/badge/dynamic/json?label=blocker&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-requirements-vp%26ps%3D200%26severities%3DBLOCKER%26resolved%3Dfalse) ![](https://img.shields.io/badge/dynamic/json?label=vulnerability&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-requirements-vp%26ps%3D200%26types%3DVULNERABILITY%26resolved%3Dfalse) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=eclipse_capella-requirements-vp&metric=coverage)](https://sonarcloud.io/dashboard?id=eclipse_capella-requirements-vp)|![](https://img.shields.io/jenkins/tests?jobUrl=https%3A%2F%2Fci.eclipse.org%2Fcapella%2Fjob%2Fcapella-addon-requirements%2Fjob%2Fmaster%2F&label=Requirements)|
-|[SSS Transition](https://github.com/eclipse/capella-sss-transition)|![](https://img.shields.io/badge/dynamic/json?label=blocker&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-sss-transition%26ps%3D200%26severities%3DBLOCKER%26resolved%3Dfalse) ![](https://img.shields.io/badge/dynamic/json?label=vulnerability&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-sss-transition%26ps%3D200%26types%3DVULNERABILITY%26resolved%3Dfalse) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=eclipse_capella-sss-transition&metric=coverage)](https://sonarcloud.io/dashboard?id=eclipse_capella-sss-transition)|![](https://img.shields.io/jenkins/tests?jobUrl=https%3A%2F%2Fci.eclipse.org%2Fcapella%2Fjob%2Fcapella-sss-transition%2Fjob%2Fmaster%2F&label=SSS-Transition)|
-|Textual Editor|![](https://img.shields.io/badge/dynamic/json?label=blocker&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-textual-editor%26ps%3D200%26severities%3DBLOCKER%26resolved%3Dfalse) ![](https://img.shields.io/badge/dynamic/json?label=vulnerability&labelColor=lightgray&color=gray&query=%24.total&url=https%3A%2F%2Fsonarcloud.io%2Fapi%2Fissues%2Fsearch%3FcomponentKeys%3Declipse_capella-textual-editor%26ps%3D200%26types%3DVULNERABILITY%26resolved%3Dfalse) [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=eclipse_capella-textual-editor&metric=coverage)](https://sonarcloud.io/dashboard?id=eclipse_capella-textual-editor)|![](https://img.shields.io/jenkins/tests?jobUrl=https%3A%2F%2Fci.eclipse.org%2Fcapella%2Fjob%2Fcapella-addon-textual-editor%2Fjob%2Fmaster%2F&label=Textual-editor)|
+### Capella & Active Extensions
+
+| Project | Download | Issue Tracker | Sonar |
+|---|---|---|---|
+|[Capella](https://github.com/eclipse/capella)| [Releases](https://github.com/eclipse/capella/releases)| [Issues](https://github.com/eclipse/capella/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella)
+|[Subsystem Transition](https://github.com/eclipse/capella-sss-transition)| [Releases](https://github.com/eclipse/capella-sss-transition/releases)| [Issues](https://github.com/eclipse/capella-sss-transition/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-sss-transition)
+|[Filtering](https://github.com/eclipse/capella-filtering)| [Releases](https://github.com/eclipse/capella-filtering/releases)| [Issues](https://github.com/eclipse/capella-filtering/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-filtering)
+|[Requirements](https://github.com/eclipse/capella-requirements-vp)| [Releases](https://github.com/eclipse/capella-capella-requirements-vp/releases)| [Issues](https://github.com/eclipse/capella-capella-requirements-vp/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-requirements-vp)
+|[XHTML-Docgen](https://github.com/eclipse/capella-xhtml-docgen)| [Releases](https://github.com/eclipse/capella-xhtml-docgen/releases)| [Issues](https://github.com/eclipse/capella-xhtml-docgen/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-xhtml-docgen)
+|[Studio](https://github.com/eclipse/capella-studio)| [Releases](https://github.com/eclipse/capella-studio/releases)| [Issues](https://github.com/eclipse/capella-studio/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-studio)
+
+### Prototype / Showcase / Sample
+| Project | Download | Issue Tracker | Sonar |
+|---|---|---|---|
+|[Textual Editor](https://github.com/eclipse/capella-textual-editor)| [Releases](https://github.com/eclipse/capella-textual-editor/releases)| [Issues](https://github.com/eclipse/capella-textual-editor/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-textual-editor)
+|[VPMS](https://github.com/eclipse/capella-vpms)| [Releases](https://github.com/eclipse/capella-vpms/releases)| [Issues](https://github.com/eclipse/capella-vpms/issues)| |
+|[Basic VP](https://github.com/eclipse/capella-basic-vp)| [Releases](https://github.com/eclipse/capella-basic-vp/releases)| [Issues](https://github.com/eclipse/capella-basic-vp/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-basic-vp)| [Issues
+|[Groovy](https://github.com/eclipse/capella-tools)| [Releases](https://github.com/eclipse/capella-tools/releases)| [Issues](https://github.com/eclipse/capella-tools/issues)| |
+
+### Inactive / Deprecated
+| Project | Download | Issue Tracker | Sonar |
+|---|---|---|---|
+|~~[XML Pivot](https://github.com/eclipse/capella-xmlpivot)~~| [Releases](https://github.com/eclipse/capella-xmlpivot/releases)| [Issues](https://github.com/eclipse/capella-xmlpivot/issues)||
+
+### Capella Developers repositories
+| Project | Download | Issue Tracker | Sonar |
+|---|---|---|---|
+|[Releng](https://github.com/eclipse/capella-releng-parent)| | [Issues](https://github.com/eclipse/capella-releng-parent/issues)| |
+|[Pipeline](https://github.com/eclipse/capella-pipeline-library)| | [Issues](https://github.com/eclipse/capella-releng-parent/issues)| |
 
 
-Other repositories
-
-https://github.com/eclipse/capella-studio
-
-https://github.com/eclipse/capella-basic-vp
-
-https://github.com/eclipse/capella-xhtml-docgen
-
-https://github.com/eclipse/capella-vpms
-
-https://github.com/eclipse/capella-tools
-
-https://github.com/eclipse/capella-releng-parent
-
-https://github.com/eclipse/capella-pipeline-library
