@@ -19,7 +19,7 @@
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-vpms?color=726BA6&labelColor=262057&label=vpms)](https://github.com/eclipse/capella-vpms/pulls)
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella-xhtml-docgen?color=726BA6&labelColor=262057&label=docgen)](https://github.com/eclipse/capella-xhtml-docgen/pulls)
 
-* [Active repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
+* [Code repositories](https://github.com/eclipse/capella/wiki/Active-repositories)
 * [How to contribute](https://github.com/eclipse/capella/wiki/How-to-contribute)
 * [Dependency versions](https://github.com/eclipse/capella/wiki/Dependency%20versions)
 * [FAQ](https://github.com/eclipse/capella/wiki/Development-How-To)
