@@ -95,13 +95,13 @@ Example:
 
 ### Commit title and Pull Request title format
 The following format must be used: 
-`[bug-id] Small description of your bug`
+`#issueid Small description of your bug`
 
 Here are some valid description examples:
-* [947394] **Add** JUnits for diagram creation
-* [129583] **Remove** delete button precondition
-* [937853] **Fix** create component tool
-* [393412] **Update** target platform
+* #12 **Add** JUnits for diagram creation
+* #15 **Remove** delete button precondition
+* #16 **Fix** create component tool
+* #13 **Update** target platform
 
 ### Request a review
 Use 'draft' button if the pull request is not yet ready.
