@@ -1,5 +1,3 @@
-## Repositories
-
 The project maintains the following source code repositories:
 
 ### Capella & Active Extensions
