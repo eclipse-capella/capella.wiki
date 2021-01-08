@@ -25,6 +25,8 @@ The project maintains the following source code repositories:
 | Project | Download | Issue Tracker | Sonar |
 |---|---|---|---|
 |~~[XML Pivot](https://github.com/eclipse/capella-xmlpivot)~~| [Releases](https://github.com/eclipse/capella-xmlpivot/releases)| [Issues](https://github.com/eclipse/capella-xmlpivot/issues)||
+|~~[Git Adapter](https://github.com/eclipse/capella-gitadapter)~~| | | |
+|~~[Addons](https://github.com/eclipse/capella-addons)~~| | | |
 
 ### Capella Developers repositories
 | Project | Download | Issue Tracker | Sonar |
