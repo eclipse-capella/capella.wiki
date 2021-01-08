@@ -17,7 +17,7 @@ The project maintains the following source code repositories:
 
 
 ### Prototype / Showcase / Sample
-| Project | Download | Issue Tracker | Sonar |
+| Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
 |[Textual Editor](https://github.com/eclipse/capella-textual-editor)| [📥](https://github.com/eclipse/capella-textual-editor/releases)| [🔎](https://github.com/eclipse/capella-textual-editor/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-textual-editor)
 |[VPMS](https://github.com/eclipse/capella-vpms)| [📥](https://github.com/eclipse/capella-vpms/releases)| [🔎](https://github.com/eclipse/capella-vpms/issues)| |
@@ -25,13 +25,13 @@ The project maintains the following source code repositories:
 |[Groovy](https://github.com/eclipse/capella-tools)| [📥](https://github.com/eclipse/capella-tools/releases)| [🔎](https://github.com/eclipse/capella-tools/issues)| |
 
 ### Inactive / Deprecated
-| Project | Download | Issue Tracker | Sonar |
+| Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
 |~~[XML Pivot](https://github.com/eclipse/capella-xmlpivot)~~| [📥](https://github.com/eclipse/capella-xmlpivot/releases)| [🔎](https://github.com/eclipse/capella-xmlpivot/issues)||
 |~~[Git Adapter](https://github.com/eclipse/capella-gitadapter)~~| | | |
 
 ### Capella Developers repositories
-| Project | Download | Issue Tracker | Sonar |
+| Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
 |[Releng](https://github.com/eclipse/capella-releng-parent)| | [🔎](https://github.com/eclipse/capella-releng-parent/issues)| |
 |[Pipeline](https://github.com/eclipse/capella-pipeline-library)| | [🔎](https://github.com/eclipse/capella-releng-parent/issues)| |
