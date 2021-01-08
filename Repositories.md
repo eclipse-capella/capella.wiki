@@ -4,7 +4,7 @@ The project maintains the following source code repositories:
 
 ### Capella & Active Extensions
 
-| Project | Download | Issue Tracker | Sonar |
+| Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
 |[Capella](https://github.com/eclipse/capella)| [Releases](https://github.com/eclipse/capella/releases)| [Issues](https://github.com/eclipse/capella/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella)
 |[Subsystem Transition](https://github.com/eclipse/capella-sss-transition)| [Releases](https://github.com/eclipse/capella-sss-transition/releases)| [Issues](https://github.com/eclipse/capella-sss-transition/issues)| [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella-sss-transition)
