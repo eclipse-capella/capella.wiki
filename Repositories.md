@@ -20,6 +20,7 @@ The project maintains the following source code repositories:
 | Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
 |[Textual Editor](https://github.com/eclipse/capella-textual-editor)| [📥](https://github.com/eclipse/capella-textual-editor/releases)| [🔎](https://github.com/eclipse/capella-textual-editor/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-textual-editor)
+|[Deferred Merge](https://github.com/eclipse/capella-deferred-merge)| [📥](https://github.com/eclipse/capella-deferred-merge/releases)| [🔎](https://github.com/eclipse/capella-deferred-merge/issues)| <img width="16" alt="Sonarcloud" src="https://simpleicons.org/icons/sonarcloud.svg"/>
 |[VPMS](https://github.com/eclipse/capella-vpms)| [📥](https://github.com/eclipse/capella-vpms/releases)| [🔎](https://github.com/eclipse/capella-vpms/issues)| |
 |[Basic VP](https://github.com/eclipse/capella-basic-vp)| [📥](https://github.com/eclipse/capella-basic-vp/releases)| [🔎](https://github.com/eclipse/capella-basic-vp/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-basic-vp)| 
 |[Groovy](https://github.com/eclipse/capella-tools)| [📥](https://github.com/eclipse/capella-tools/releases)| [🔎](https://github.com/eclipse/capella-tools/issues)| |
