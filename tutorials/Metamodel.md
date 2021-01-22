@@ -49,3 +49,13 @@ Libraries  | libraries  | LibrariesPackage  | LibrariesFactory  |
 ## Getting the Metamodel
 
 Metamodel are defined in ecore files located under plugins ending by *.gen
+
+## Browse
+
+[Model Analysis documentation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#advanced-queries)
+
+> One easiest way to retrieve references or attributes is to open the Properties View and go the Expert tab then choose relevant references/attributes for your query 
+> 
+> ![](https://raw.githubusercontent.com/eclipse/capella/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/Images/12_5_%20Acceleo%20Queries_html_m44230212.png)
+> 
+> You just have to write the reference name in a camelCaseFormat to use it with Aql (e.g. Available In States => availableInStates) or in some case with the corresponding getter function 
