@@ -1,6 +1,8 @@
+## Development Tutorials
+https://github.com/eclipse/capella/wiki/Tutorials
 
 ## Issues tracker
-Capella uses Bugzilla to track ongoing development and issues.
+Capella uses Github to track ongoing development and issues.
 
 * [Search for issues](https://bugs.eclipse.org/bugs/buglist.cgi?product=Capella)
 * [Create a new report](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Capella)
@@ -115,7 +117,6 @@ If your PR contains multiple commits but it makes more sense to have a single co
 
 ## Cherry picks
 Cherry picks should **always** be done in a ascending branch order. For example **v1.3.x** > **v1.4.x** > **master**.
-
 
 ## How to build locally
 Please refer to [Jenkins job](https://ci.eclipse.org/capella)
