@@ -2,10 +2,8 @@
 https://github.com/eclipse/capella/wiki/Tutorials
 
 ## Issues tracker
-Capella uses Github to track ongoing development and issues.
-
-* [Search for issues](https://bugs.eclipse.org/bugs/buglist.cgi?product=Capella)
-* [Create a new report](https://bugs.eclipse.org/bugs/enter_bug.cgi?product=Capella)
+Capella uses Github to track ongoing development and issues. 
+* [Repositories](https://github.com/eclipse/capella/wiki/Repositories)
 
 Be sure to search for existing bugs before you create new ones. 
 
