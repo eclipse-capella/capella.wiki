@@ -58,4 +58,4 @@ Metamodel are defined in ecore files located under plugins ending by *.gen
 > 
 > ![](https://raw.githubusercontent.com/eclipse/capella/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/Images/12_5_%20Acceleo%20Queries_html_m44230212.png)
 > 
-> You just have to write the reference name in a camelCaseFormat to use it with Aql (e.g. Available In States => availableInStates) or in some case with the corresponding getter function 
+> You just have to write the reference name in a camelCaseFormat to use it with Aql (e.g. Available In States => availableInStates) or in some case with the corresponding getter function getAvailableInStates
