@@ -16,6 +16,6 @@
 * Migrated to Eclipse Platform 2020-06
 * In addition to the changes that we contributed in Eclipse (theme contributions and other fixes), we benefit from many other changes contributed by the Eclipse community more details: ([4.16](www.eclipse.org/eclipse/news/4.16/), [4.15](www.eclipse.org/eclipse/news/4.15/), [4.14](www.eclipse.org/eclipse/news/4.14/), [4.13](www.eclipse.org/eclipse/news/4.13/))
 
-## API Changes
-[Metamodel changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.0.0.mediawiki)
-API changes ([Capella](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki) - [Sirius](https://www.eclipse.org/sirius/doc/Release_Notes.html#sirius6.4.1) - [Diffmerge](https://wiki.eclipse.org/EMF_DiffMerge/New_And_Noteworthy#v0.13.0))
+## Developper Changes
+* [Metamodel changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.0.0.mediawiki)
+* API changes ([Capella](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki) - [Sirius](https://www.eclipse.org/sirius/doc/Release_Notes.html#sirius6.4.1) - [Diffmerge](https://wiki.eclipse.org/EMF_DiffMerge/New_And_Noteworthy#v0.13.0))
