@@ -19,3 +19,8 @@
 ## Developper Changes
 * [Metamodel changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.0.0.mediawiki)
 * API changes ([Capella](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.0.0.mediawiki) - [Sirius](https://www.eclipse.org/sirius/doc/Release_Notes.html#sirius6.4.1) - [Diffmerge](https://wiki.eclipse.org/EMF_DiffMerge/New_And_Noteworthy#v0.13.0))
+
+### How to migrate extensions from 1.4.x to 5.0.0
+- File *.melodymodeller have been renamed to *.capella
+- nsUri have upgraded to 5.0.0
+- Diffmerge API have slightly changed (mostly imports and rename of classes) (see Diffmerge API and [Capella adaptation](https://github.com/eclipse/capella/pull/397/files))
