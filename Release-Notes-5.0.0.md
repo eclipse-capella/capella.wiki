@@ -22,4 +22,4 @@
 ### How to migrate extensions from 1.4.x to 5.0.0
 - File *.melodymodeller have been renamed to *.capella
 - nsUri have upgraded to 5.0.0
-- Diffmerge API have slightly changed (mostly imports and rename of classes) (see Diffmerge API and [Capella adaptation](https://github.com/eclipse/capella/pull/397/files))
+- Diffmerge API have slightly changed (mostly imports and rename of classes) (see [Diffmerge API](https://wiki.eclipse.org/EMF_DiffMerge/New_And_Noteworthy#v0.13.0)) and [Capella adaptation](https://github.com/eclipse/capella/pull/397/files))
