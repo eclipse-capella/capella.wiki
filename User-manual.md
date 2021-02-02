@@ -11,6 +11,8 @@ User manual is available by installing Capella:
 
 > As this version is the embedded version displayed in an online environment, some links may be broken. On some parts of documentations, an alternative link (online documentation) is added aside the original link. Otherwise, you can probably find it by using search on top of Github with the following expression : `Link name repo:eclipse/capella extension:mediawiki`.
 
+### Table of Contents
+
 * Capella Guide
   * Release Note
     * API changes
