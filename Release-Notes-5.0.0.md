@@ -22,4 +22,5 @@
 ### Main impacting changes for extension development from 1.4.x to 5.0.0
 - File *.melodymodeller have been renamed to *.capella
 - nsUri of metamodels have upgraded to 5.0.0
+- Feature capella.rcp.feature has been renamed to capella.rcp (in target platform)
 - Diffmerge API have slightly changed (mostly imports and rename of classes) (see [Diffmerge API](https://wiki.eclipse.org/EMF_DiffMerge/New_And_Noteworthy#v0.13.0)) and [Capella adaptation](https://github.com/eclipse/capella/pull/397/files))
