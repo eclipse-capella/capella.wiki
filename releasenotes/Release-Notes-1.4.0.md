@@ -1,5 +1,3 @@
-# Capella 1.4.0
-
 ## Improvements on Components
 
 ### Conceptual changes to support the definition of Actor
