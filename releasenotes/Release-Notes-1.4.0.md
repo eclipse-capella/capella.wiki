@@ -183,3 +183,10 @@ between Components or Component packages. For example, a sub-package can
 follows:
 
 [[images/Capella1_003.png]]
+
+
+## Developper Changes
+* [Changelog](https://github.com/eclipse/capella/compare/v1.3.0...v1.4.0)
+* [Metamodel changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.3.x_to_1.4.x.mediawiki)
+* API changes ([Capella](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki) - [Sirius](https://www.eclipse.org/sirius/doc/Release_Notes.html#sirius6.3.0))
+
