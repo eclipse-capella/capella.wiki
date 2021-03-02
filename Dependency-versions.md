@@ -1,4 +1,4 @@
-|  | 5.0.0  | 1.4.x  | 1.3.x |
+|  | 5.x  | 1.4.x  | 1.3.x |
 |---|---|---|---|
 |Platform|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|
 |Architecture|64b|64b|64b|
