@@ -4,7 +4,7 @@
 |Architecture|64b|64b|
 |Java|14.0.2, Compatibility 1.8 (BREE 1.8)|1.8.0.x only|
 |Eclipse|[2020-06](https://download.eclipse.org/releases/2020-06)|[2019-06](https://download.eclipse.org/releases/2019-06/)|
-|Amalgam|[1.12.0](https://download.eclipse.org/modeling/amalgam/updates/releases/1.12.0/capella)|[1.11.0](https://download.eclipse.org/modeling/amalgam/updates/stable/1.11.0-S20191007/capella)|
+|Amalgam|[1.12.0 (5.0)](https://download.eclipse.org/modeling/amalgam/updates/releases/1.12.0/capella) [1.12.1 (5.1)](https://download.eclipse.org/modeling/amalgam/updates/releases/1.12.1/capella) |[1.11.0](https://download.eclipse.org/modeling/amalgam/updates/stable/1.11.0-S20191007/capella)|
 |Kitalpha| [5.x](https://download.eclipse.org/kitalpha/updates/release/runtimecore/) |[1.4.x](https://download.eclipse.org/kitalpha/updates/release/runtimecore/)|
 |Sirius| [6.4.0 (5.0)](https://download.eclipse.org/sirius/updates/releases/6.4.0/2020-06) - [6.5.0 (5.1)](https://download.eclipse.org/sirius/updates/releases/6.5.0/2020-06) | [6.3.0 (1.4.0)](https://download.eclipse.org/sirius/updates/releases/6.3.0/2019-06) - [6.3.2 (1.4.1)](https://download.eclipse.org/sirius/updates/releases/6.3.2/2019-06) - [6.3.3 (1.4.2)](https://download.eclipse.org/sirius/updates/releases/6.3.3/2019-06) |
 |Git|[2020-06](https://download.eclipse.org/releases/2020-06)|[2019-06](https://download.eclipse.org/releases/2019-06/)|
