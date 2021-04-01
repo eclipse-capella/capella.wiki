@@ -1,4 +1,13 @@
-|  | 5.x  | 1.4.x |
+The table below list the dependency versions used for a corresponding Capella version. 
+
+
+Those components might provide additional features that can be installed onto Capella.
+
+To look for additional features, add the corresponding URL on `Window > Preferences > Install/Update > Available Software Sites` then `Help > Install new software > Work with > All sites`
+
+## Versions
+
+|  | Capella 5.x  | Capella 1.4.x |
 |---|---|---|
 |Platform|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|
 |Architecture|64b|64b|
