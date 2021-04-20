@@ -20,3 +20,6 @@ To look for additional features, add the corresponding URL on `Window > Preferen
 |Mylyn|[2020-06](https://download.eclipse.org/releases/2020-06)|[2019-06](https://download.eclipse.org/releases/2019-06/)|
 |[Diffmerge](https://wiki.eclipse.org/EMF_DiffMerge)| [0.13.0 (5.0)](https://download.eclipse.org/diffmerge/releases/0.13.0/emf-diffmerge-site/) - [0.13.1 (5.1)](https://download.eclipse.org/diffmerge/releases/0.13.1/emf-diffmerge-site/) |[0.12.0](https://download.eclipse.org/diffmerge/releases/0.12.0/emf-diffmerge-site/)|
 |CDO| [4.7.0](https://download.eclipse.org/modeling/emf/cdo/drops/R20180613-0111)|[4.7.0](https://download.eclipse.org/modeling/emf/cdo/drops/R20180613-0111)|
+
+## Third-party Content
+[Third-party Content](https://github.com/eclipse/capella/blob/master/NOTICE.md#third-party-content)
