@@ -5,7 +5,7 @@ Those components might provide additional features that can be installed onto Ca
 
 To look for additional features, add the corresponding URL on `Window > Preferences > Install/Update > Available Software Sites` then `Help > Install new software > Work with > All sites`
 
-## Eclipse components
+## Versions
 
 |  | Capella 5.x  | Capella 1.4.x |
 |---|---|---|
