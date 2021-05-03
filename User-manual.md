@@ -529,6 +529,8 @@ User manual is available by installing Capella:
         * [Usage Restrictions](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.re.doc/html/09.%20Libraries/9.4.%20Usage%20Restrictions.mediawiki)
           * [Libraries Usage Restriction](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.re.doc/html/09.%20Libraries/9.4.%20Usage%20Restrictions.mediawiki#Libraries_Usage_Restriction)
           * [Nominal Case vs Downgraded Case](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.re.doc/html/09.%20Libraries/9.4.%20Usage%20Restrictions.mediawiki#Nominal_Case_vs_Downgraded_Case)
+        * [Advanced Operations](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.re.doc/html/09.%20Libraries/9.5.%20Advanced%20Operations.mediawiki)
+          * [Unreference a Library](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.re.doc/html/09.%20Libraries/9.5.%20Advanced%20Operations.mediawiki#Unreference_a_Library)
     * [Task and application lifecycle management](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.mylyn.doc/html/main.mediawiki)
     * [Version Control with GIT](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.git.doc/html/GitAdapter/GitAdapter.mediawiki)
       * [Tutorials](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.git.doc/html/GitAdapter/GitAdapter.mediawiki#Tutorials)
