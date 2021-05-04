@@ -25,6 +25,7 @@ Some Capella contextual menus ("Delete", "Copy As", Diagram access, Show In) ava
 
 * You can run a query, and then, clean or analyse/navigate into your model
 
+![image](https://user-images.githubusercontent.com/34767327/116980997-3e61d380-acc7-11eb-9379-0b095f37dea5.png)
 
 ### Semantic Browser new data queries 
 
