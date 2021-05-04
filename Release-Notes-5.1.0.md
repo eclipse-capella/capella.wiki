@@ -9,8 +9,9 @@
 
 **New group "Copy As"** menu gathering customized copy facilities ("Copy Qualified Name", "Copy as Description Link" and "Copy as Text").
 
-Some Capella contextual menus ("Delete", "Copy As", Diagram access, Show In) available in Semantic Browser, even in Interpreter view for better data exploration and navigation.
+**Add menu on Semantic Browser and Interpreter views**
 
+Some Capella contextual menus ("Delete", "Copy As", Diagram access, Show In) available in Semantic Browser, even in Interpreter view for better data exploration and navigation.
 
 **Semantic Browser**:
 
