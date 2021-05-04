@@ -158,7 +158,7 @@ In any case, the session must be closed before the conflict resolving step. This
 
 ![image](https://user-images.githubusercontent.com/34767327/116980537-a49a2680-acc6-11eb-8cf9-9048edd57816.png)
 
-
-
-
-
+## Developper Changes
+* [Changelog](https://github.com/eclipse/capella/compare/v5.0.0...v5.1.0)
+* [Metamodel changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.x.mediawiki)
+* API changes ([Capella](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki) - [Sirius](https://www.eclipse.org/sirius/doc/Release_Notes.html#sirius6.5.0) - [Diffmerge](https://wiki.eclipse.org/EMF_DiffMerge/New_And_Noteworthy#v0.13.1))
