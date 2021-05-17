@@ -17,6 +17,14 @@
 | icon_capella_32_black.png | ![icon_capella_32_black.png](images/icon_capella_32_black.png) | 
 | icon_capella_32_bw.png | ![icon_capella_32_bw.png](images/icon_capella_32_bw.png) | 
 | icon_capella_32_white.png | ![icon_capella_32_white.png](images/icon_capella_32_white.png) | 
+| icon_capella_48.png | ![icon_capella_48.png](images/icon_capella_48.png) | 
+| icon_capella_48_black.png | ![icon_capella_48_black.png](images/icon_capella_48_black.png) | 
+| icon_capella_48_bw.png | ![icon_capella_48_bw.png](images/icon_capella_48_bw.png) | 
+| icon_capella_48_white.png | ![icon_capella_48_white.png](images/icon_capella_48_white.png) | 
+| icon_capella_64.png | ![icon_capella_64.png](images/icon_capella_64.png) | 
+| icon_capella_64_black.png | ![icon_capella_64_black.png](images/icon_capella_64_black.png) | 
+| icon_capella_64_bw.png | ![icon_capella_64_bw.png](images/icon_capella_64_bw.png) | 
+| icon_capella_64_white.png | ![icon_capella_64_white.png](images/icon_capella_64_white.png) | 
 | icon_capella_100.png | ![icon_capella_100.png](images/icon_capella_100.png) | 
 | icon_capella_100_black.png | ![icon_capella_100_black.png](images/icon_capella_100_black.png) | 
 | icon_capella_100_bw.png | ![icon_capella_100_bw.png](images/icon_capella_100_bw.png) | 
