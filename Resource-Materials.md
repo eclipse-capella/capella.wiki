@@ -1,5 +1,14 @@
 | Filename | Image |
 |--- | --- |
+| capella_project.png | ![capella_project](https://raw.githubusercontent.com/eclipse/capella/dc40e3775c64e70c289ef6ea1f31e841de12ef11/core/plugins/org.polarsys.capella.core.platform.sirius.ui.project/icons/capella_project.png) ![capella_library](https://raw.githubusercontent.com/eclipse/capella/dc40e3775c64e70c289ef6ea1f31e841de12ef11/core/plugins/org.polarsys.capella.core.libraries.ui/icons/full/etool16/capella_library.png) | 
+| information.png | ![](https://raw.githubusercontent.com/eclipse/capella/dc40e3775c64e70c289ef6ea1f31e841de12ef11/core/plugins/org.polarsys.capella.core.ui.reportlog/icons/eview16/information.png) | 
+| sembrowser.png | ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.ui.semantic.browser/icons/full/eview16/sembrowser.png) |
+| fastlinker.png | ![](https://raw.githubusercontent.com/eclipse/capella/dc40e3775c64e70c289ef6ea1f31e841de12ef11/core/plugins/org.polarsys.capella.core.ui.fastlinker/icons/eview16/fastlinker.png ) |
+| project_explorer.png | ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.platform.sirius.ui.navigator/icons/eview16/project_explorer.png) | 
+| prop_ps.png | ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.ui.views/nl/en/icons/full/eview16/prop_ps.png) | 
+| transfer.png | ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.libraries.ui/icons/full/eview16/transfer.png) | 
+| me_view.png | ![](https://raw.githubusercontent.com/eclipse/capella/master/common/plugins/org.polarsys.capella.common.ui.massactions/icons/full/obj16/me_view.gif) | 
+| mv_view.png | ![](https://raw.githubusercontent.com/eclipse/capella/master/common/plugins/org.polarsys.capella.common.ui.massactions/icons/full/obj16/mv_view.gif) | 
 | icon_capella_16.png | ![icon_capella_16.png](images/icon_capella_16.png) | 
 | icon_capella_16_black.png | ![icon_capella_16_black.png](images/icon_capella_16_black.png) | 
 | icon_capella_16_bw.png | ![icon_capella_16_bw.png](images/icon_capella_16_bw.png) | 
