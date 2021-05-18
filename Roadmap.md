@@ -10,6 +10,5 @@ https://github.com/eclipse/capella/releases
 
 ### 5.1 ~Q2-2021+
 
-[Changelog](https://github.com/eclipse/capella/compare/v5.0.0...master) - [Release Plan](https://github.com/eclipse/capella/projects/3) 
+[Release Notes](https://github.com/eclipse/capella/wiki/Release-Notes-5.1.0) 
 
-- Physical Path and Functional Chain display improvements
