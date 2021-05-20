@@ -22,17 +22,17 @@
 | logo_capella_400_bw.png | ![logo_capella_400_bw.png](images/logo_capella_400_bw.png) | 
 | logo_capella_400_white.png | ![logo_capella_400_white.png](images/logo_capella_400_white.png) | 
 | logo_capella_full.png | ![logo_capella_full.png](images/logo_capella_full.png) | 
-| icon_eclipse_16.png | ![icon_eclipse_16.png](images/icon_eclipse_16.png) ![icon_eclipse_32.png](images/icon_eclipse_32.png)  ![icon_eclipse_100.png](images/icon_eclipse_100.png) | 
+| icon_eclipse_16.png |  ![icon_eclipse_100.png](images/icon_eclipse_100.png) ![icon_eclipse_32.png](images/icon_eclipse_32.png) ![icon_eclipse_16.png](images/icon_eclipse_16.png)  | 
 | logo_eclipse_100.png | ![logo_eclipse_100.png](images/logo_eclipse_100.png) | 
 | logo_eclipse_200.png | ![logo_eclipse_200.png](images/logo_eclipse_200.png) | 
 | logo_eclipse_400.png | ![logo_eclipse_400.png](images/logo_eclipse_400.png) | 
 | logo_eclipse_full.png | ![logo_eclipse_full.png](images/logo_eclipse_full.png) | 
-| icon_kitalpha_16.png | ![icon_kitalpha_16.png](images/icon_kitalpha_16.png) ![icon_kitalpha_32.png](images/icon_kitalpha_32.png)  ![icon_kitalpha_100.png](images/icon_kitalpha_100.png) | 
+| icon_kitalpha_16.png | ![icon_kitalpha_100.png](images/icon_kitalpha_100.png) ![icon_kitalpha_32.png](images/icon_kitalpha_32.png) ![icon_kitalpha_16.png](images/icon_kitalpha_16.png)  | 
 | logo_kitalpha_100.png | ![logo_kitalpha_100.png](images/logo_kitalpha_100.png) | 
 | logo_kitalpha_200.png | ![logo_kitalpha_200.png](images/logo_kitalpha_200.png) | 
 | logo_kitalpha_400.png | ![logo_kitalpha_400.png](images/logo_kitalpha_400.png) | 
 | logo_kitalpha_full.png | ![logo_kitalpha_full.png](images/logo_kitalpha_full.png) | 
-| icon_sirius_16.png | ![icon_sirius_16.png](images/icon_sirius_16.png) ![icon_sirius_32.png](images/icon_sirius_32.png) ![icon_sirius_100.png](images/icon_sirius_100.png) | 
+| icon_sirius_16.png | ![icon_sirius_100.png](images/icon_sirius_100.png) ![icon_sirius_32.png](images/icon_sirius_32.png) ![icon_sirius_16.png](images/icon_sirius_16.png) | 
 | logo_sirius_100.png | ![logo_sirius_100.png](images/logo_sirius_100.png) | 
 | logo_sirius_200.png | ![logo_sirius_200.png](images/logo_sirius_200.png) | 
 | logo_sirius_400.png | ![logo_sirius_400.png](images/logo_sirius_400.png) | 
