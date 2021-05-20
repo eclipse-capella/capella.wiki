@@ -8,15 +8,9 @@
 | 64px | ![icon_capella_64.png](images/icon_capella_64.png)  ![icon_capella_64_black.png](images/icon_capella_64_black.png)  ![icon_capella_64_bw.png](images/icon_capella_64_bw.png)  ![icon_capella_64_white.png](images/icon_capella_64_white.png) | 
 | 100px | ![icon_capella_100.png](images/icon_capella_100.png) ![icon_capella_100_black.png](images/icon_capella_100_black.png)  ![icon_capella_100_bw.png](images/icon_capella_100_bw.png)  ![icon_capella_100_white.png](images/icon_capella_100_white.png) | 
 | logo_only_capella_big.png | ![logo_only_capella_big.png](images/logo_only_capella_big.png) | 
-| icon_eclipse_16.png | ![icon_eclipse_16.png](images/icon_eclipse_16.png) | 
-| icon_eclipse_32.png | ![icon_eclipse_32.png](images/icon_eclipse_32.png) | 
-| icon_eclipse_100.png | ![icon_eclipse_100.png](images/icon_eclipse_100.png) | 
-| icon_kitalpha_16.png | ![icon_kitalpha_16.png](images/icon_kitalpha_16.png) | 
-| icon_kitalpha_32.png | ![icon_kitalpha_32.png](images/icon_kitalpha_32.png) | 
-| icon_kitalpha_100.png | ![icon_kitalpha_100.png](images/icon_kitalpha_100.png) | 
-| icon_sirius_16.png | ![icon_sirius_16.png](images/icon_sirius_16.png) | 
-| icon_sirius_32.png | ![icon_sirius_32.png](images/icon_sirius_32.png) | 
-| icon_sirius_100.png | ![icon_sirius_100.png](images/icon_sirius_100.png) | 
+| icon_eclipse_16.png | ![icon_eclipse_16.png](images/icon_eclipse_16.png) ![icon_eclipse_32.png](images/icon_eclipse_32.png)  ![icon_eclipse_100.png](images/icon_eclipse_100.png) | 
+| icon_kitalpha_16.png | ![icon_kitalpha_16.png](images/icon_kitalpha_16.png) ![icon_kitalpha_32.png](images/icon_kitalpha_32.png)  ![icon_kitalpha_100.png](images/icon_kitalpha_100.png) | 
+| icon_sirius_16.png | ![icon_sirius_16.png](images/icon_sirius_16.png) ![icon_sirius_32.png](images/icon_sirius_32.png) ![icon_sirius_100.png](images/icon_sirius_100.png) | 
 | logo_arcadia_200.png | ![logo_arcadia_200.png](images/logo_arcadia_200.png) | 
 | logo_capella_100.png | ![logo_capella_100.png](images/logo_capella_100.png) | 
 | logo_capella_100_black.png | ![logo_capella_100_black.png](images/logo_capella_100_black.png) | 
