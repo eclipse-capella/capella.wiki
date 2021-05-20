@@ -8,7 +8,6 @@
 | 64px | ![icon_capella_64.png](images/icon_capella_64.png)  ![icon_capella_64_black.png](images/icon_capella_64_black.png)  ![icon_capella_64_bw.png](images/icon_capella_64_bw.png)  ![icon_capella_64_white.png](images/icon_capella_64_white.png) | 
 | 100px | ![icon_capella_100.png](images/icon_capella_100.png) ![icon_capella_100_black.png](images/icon_capella_100_black.png)  ![icon_capella_100_bw.png](images/icon_capella_100_bw.png)  ![icon_capella_100_white.png](images/icon_capella_100_white.png) | 
 | logo_only_capella_big.png | ![logo_only_capella_big.png](images/logo_only_capella_big.png) | 
-| logo_arcadia_200.png | ![logo_arcadia_200.png](images/logo_arcadia_200.png) | 
 | logo_capella_100.png | ![logo_capella_100.png](images/logo_capella_100.png) | 
 | logo_capella_100_black.png | ![logo_capella_100_black.png](images/logo_capella_100_black.png) | 
 | logo_capella_100_bw.png | ![logo_capella_100_bw.png](images/logo_capella_100_bw.png) | 
@@ -37,3 +36,4 @@
 | logo_sirius_200.png | ![logo_sirius_200.png](images/logo_sirius_200.png) | 
 | logo_sirius_400.png | ![logo_sirius_400.png](images/logo_sirius_400.png) | 
 | logo_sirius_full.png | ![logo_sirius_full.png](images/logo_sirius_full.png) | 
+| logo_arcadia_200.png | ![logo_arcadia_200.png](images/logo_arcadia_200.png) | 
