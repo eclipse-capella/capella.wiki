@@ -3,35 +3,6 @@
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/32?closed=1)
 
 
-### Contextual menus ("Delete", "Copy As", Diagram access) available in Semantic Browser, even in Interpreter view for better data exploitation
-
-**New group "Copy As"** menu gathering customized copy facilities ("Copy Qualified Name", "Copy as Description Link" and "Copy as Text").
-
-**Add menu on Semantic Browser and Interpreter views**
-
-Some Capella contextual menus ("Delete", "Copy As", Diagram access, Show In) available in Semantic Browser, even in Interpreter view for better data exploration and navigation.
-
-**Semantic Browser**:
-
-* you can analyze, validate and delete some model elements, etc...
-* You can also create new diagrams or existing one too.
-
-![image](https://user-images.githubusercontent.com/34767327/116979351-2ab56d80-acc5-11eb-9de3-2d922638c662.png)
-![image](https://user-images.githubusercontent.com/34767327/116979378-386af300-acc5-11eb-8bd9-cb52a0553b07.png)
-
-**Interpreter View**
-
-* You can run a query, and then, clean or analyse/navigate into your model
-
-![image](https://user-images.githubusercontent.com/34767327/116980997-3e61d380-acc7-11eb-9379-0b095f37dea5.png)
-
-### Semantic Browser new data queries 
-
-![image](https://user-images.githubusercontent.com/34767327/116979494-5b95a280-acc5-11eb-8c35-442677315e8b.png)
-
-**Example**
-![image](https://user-images.githubusercontent.com/34767327/116979562-723bf980-acc5-11eb-9cf8-ab28de4da975.png)
-
 ### Physical Paths and Functional Chains colored pie icon and label customization 
 
 Physical links and functional exchanges are colored as black if there are multiple physical paths or functional chains passing through. To help users better distinguish which physical paths or functional chains are involving in a physical link or a functional exchange, a pie icon with colors of physical paths/functional chains is displayed by default on the beginning and on the end of the physical link/functional exchange as shown in the following image.
@@ -75,6 +46,36 @@ _Note: model migration of existing diagrams does not hide this internal links to
 ![image](https://user-images.githubusercontent.com/34767327/116979936-ea0a2400-acc5-11eb-837d-3a2c6b9b8fab.png)
 
 
+
+
+### Contextual menus ("Delete", "Copy As", Diagram access) available in Semantic Browser, even in Interpreter view for better data exploitation
+
+**New group "Copy As"** menu gathering customized copy facilities ("Copy Qualified Name", "Copy as Description Link" and "Copy as Text").
+
+**Add menu on Semantic Browser and Interpreter views**
+
+Some Capella contextual menus ("Delete", "Copy As", Diagram access, Show In) available in Semantic Browser, even in Interpreter view for better data exploration and navigation.
+
+**Semantic Browser**:
+
+* you can analyze, validate and delete some model elements, etc...
+* You can also create new diagrams or existing one too.
+
+![image](https://user-images.githubusercontent.com/34767327/116979351-2ab56d80-acc5-11eb-9de3-2d922638c662.png)
+![image](https://user-images.githubusercontent.com/34767327/116979378-386af300-acc5-11eb-8bd9-cb52a0553b07.png)
+
+**Interpreter View**
+
+* You can run a query, and then, clean or analyse/navigate into your model
+
+![image](https://user-images.githubusercontent.com/34767327/116980997-3e61d380-acc7-11eb-9379-0b095f37dea5.png)
+
+### Semantic Browser new data queries 
+
+![image](https://user-images.githubusercontent.com/34767327/116979494-5b95a280-acc5-11eb-8c35-442677315e8b.png)
+
+**Example**
+![image](https://user-images.githubusercontent.com/34767327/116979562-723bf980-acc5-11eb-9cf8-ab28de4da975.png)
 
 ### Validation Rules to detect mixed States/Modes in the same State Machine
 
