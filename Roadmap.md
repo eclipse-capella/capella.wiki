@@ -8,10 +8,10 @@ https://github.com/eclipse/capella/releases
 
 ## What's planned in upcoming versions
 
-### 5.2 ~Q3-2021+
+### 5.2 ~Q4-2021+
 
 [Release Notes](https://github.com/eclipse/capella/wiki/Release-Notes-5.2.0) 
 
-### 6.0 ~Q4-2021+
+### 6.0 ~Q1-2021+
 
 [Release Notes](https://github.com/eclipse/capella/wiki/Release-Notes-6.0.0) 
