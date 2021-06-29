@@ -12,6 +12,6 @@ https://github.com/eclipse/capella/releases
 
 [Release Notes](https://github.com/eclipse/capella/wiki/Release-Notes-5.2.0) 
 
-### 6.0 ~Q1-2021+
+### 6.0 ~Q1-2022+
 
 [Release Notes](https://github.com/eclipse/capella/wiki/Release-Notes-6.0.0) 
