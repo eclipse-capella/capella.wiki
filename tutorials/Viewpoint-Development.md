@@ -7,4 +7,4 @@ The [Technical Information section](https://github.com/eclipse/capella/wiki#deve
 The [Practice](https://wiki.eclipse.org/Capella/Viewpoints/Practice) part helps to understand how to develop Capella viewpoints with Capella Studio. 
 
 ### Basic Viewpoints
-Access to the page of the [Basic Viewpoints](https://wiki.eclipse.org/Capella/Viewpoints/BasicViewpoints). 
+Access to the page of the [Basic Viewpoints](https://github.com/eclipse/capella-basic-vp/wiki). 
