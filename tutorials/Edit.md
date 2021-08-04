@@ -103,6 +103,8 @@ Many helpers exist in Capella, they are mainly located inside following plugins 
 
 [org.polarsys.capella.core.model.helpers](https://github.com/eclipse/capella/blob/master/core/plugins/org.polarsys.capella.core.model.helpers)
 
+`CapellaElementExt.creationService(x)` Helps to create additional elements like if it was created from Add Element menu. (for instance, the Part aside the Component, or min/max cardinalities on a Property)
+
 For instance
 
 `FunctionExt, FunctionalExchangeExt, ComponentExt`
@@ -165,6 +167,7 @@ ExecutionManager manager = TransactionHelper.getExecutionManager(element).execut
     if (element instanceof PhysicalComponent) {
       PhysicalComponent pc = (PhysicalComponent)element;
       pc.setName("toto");
+      CapellaElementExt.creationService(pc); //to create the related part
     }
   }
 });
