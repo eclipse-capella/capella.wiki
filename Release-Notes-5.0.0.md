@@ -12,7 +12,7 @@
 * Replaced Patterns functionality in the methodology with REC/RPL.
 * Added Java 11 compatibility
 * Migrated to Eclipse Platform 2020-06
-* In addition to the changes that we contributed in Eclipse (theme contributions and other fixes), we benefit from many other changes contributed by the Eclipse community more details: ([4.16](www.eclipse.org/eclipse/news/4.16/), [4.15](www.eclipse.org/eclipse/news/4.15/), [4.14](www.eclipse.org/eclipse/news/4.14/), [4.13](www.eclipse.org/eclipse/news/4.13/))
+* In addition to the changes that we contributed in Eclipse (theme contributions and other fixes), we benefit from many other changes contributed by the Eclipse community more details: ([4.16](https://www.eclipse.org/eclipse/news/4.16/), [4.15](https://www.eclipse.org/eclipse/news/4.15/), [4.14](https://www.eclipse.org/eclipse/news/4.14/), [4.13](https://www.eclipse.org/eclipse/news/4.13/))
 
 ## Developper Changes
 * [Changelog](https://github.com/eclipse/capella/compare/v1.4.1...v5.0.0)
