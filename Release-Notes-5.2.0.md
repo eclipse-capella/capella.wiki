@@ -1,6 +1,12 @@
-## Z-Ordering of Edges
+## Release Plan
 
-It will be possible to reorder edges. 
+> All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/34?closed=1)
+
+# Diagram improvements
+
+## Z-Ordering of Nodes and Edges
+
+It is now possible to reorder Nodes and Edges.
 
 ![image](https://user-images.githubusercontent.com/34767327/131120321-93770143-1dc8-44d4-91e4-358e428a4de6.png)
 
