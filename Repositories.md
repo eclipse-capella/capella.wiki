@@ -28,8 +28,8 @@ The project maintains the following source code repositories:
 ### Inactive / Deprecated
 | Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
-|👻~~[XML Pivot](https://github.com/eclipse/capella-xmlpivot)~~| [📥](https://github.com/eclipse/capella-xmlpivot/releases)| [🔎](https://github.com/eclipse/capella-xmlpivot/issues)||
-|👻~~[Git Adapter](https://github.com/eclipse/capella-gitadapter)~~| | | |
+|👻 ~~[XML Pivot](https://github.com/eclipse/capella-xmlpivot)~~| [📥](https://github.com/eclipse/capella-xmlpivot/releases)| [🔎](https://github.com/eclipse/capella-xmlpivot/issues)||
+|👻 ~~[Git Adapter](https://github.com/eclipse/capella-gitadapter)~~| | | |
 
 ### Capella Developers repositories
 | Project | Download | Bug Tracker | Sonar |
