@@ -2,7 +2,9 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/34?closed=1)
 
-# Diagram improvements
+## [WIP] Improved documentation for Git usage
+
+The documentation to use Git with Capella has been enriched.
 
 ## [WIP] Z-Ordering of Nodes and Edges
 
