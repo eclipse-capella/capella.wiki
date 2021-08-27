@@ -2,6 +2,12 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/33?closed=1)
 
+### Images management
+
+The selection of images from the workspace to change the style of an element in a diagram and richtext descriptions has been improved. The UI can now provide a preview of the images on the workspace by displaying them in a gallery based on the selected project or directory.
+
+![image](https://user-images.githubusercontent.com/34767327/131121776-73715cb7-7ef5-445f-8a60-0ea81ad81442.png)
+
 ### Diffmerge fine filters for Diagram changes
 
 It is now possible to filter diagram changes using several new categories:
