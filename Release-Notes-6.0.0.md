@@ -22,7 +22,7 @@ It is now possible to filter diagram changes using several new categories:
 
 ### General
 
-We benefit from many other changes contributed by the Eclipse community more details: ([4.20](https://www.eclipse.org/eclipse/news/4.20/), [4.19](https://www.eclipse.org/eclipse/news/4.19/), [4.18](https://www.eclipse.org/eclipse/news/4.18/), [4.17](https://www.eclipse.org/eclipse/news/4.17/))
+We benefit from many other changes contributed by the Eclipse community more details: ([4.20](https://www.eclipse.org/eclipse/news/4.20/), [4.19](https://www.eclipse.org/eclipse/news/4.19/), [4.18](https://www.eclipse.org/eclipse/news/4.18/), [4.17](https://www.eclipse.org/eclipse/news/4.17/)), among:
 
 - Microsoft Edge integration
 - More consistent UI theme and better dark theme support.
