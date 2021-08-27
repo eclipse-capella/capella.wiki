@@ -8,7 +8,7 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/33?closed=1)
 
-### Images management
+### [WIP] Images management
 
 The selection of images from the workspace to change the style of an element in a diagram and richtext descriptions has been improved. The UI can now provide a preview of the images on the workspace by displaying them in a gallery based on the selected project or directory.
 
