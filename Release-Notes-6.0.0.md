@@ -19,3 +19,7 @@ The selection of images from the workspace to change the style of an element in 
 It is now possible to filter diagram changes using several new categories:
 
 ![image](https://user-images.githubusercontent.com/34767327/131121088-b76c5ba6-fbb9-4503-b1bf-b3d59708ef74.png)
+
+### General
+
+We benefit from many other changes contributed by the Eclipse community more details: ([4.20](www.eclipse.org/eclipse/news/4.20/), [4.19](www.eclipse.org/eclipse/news/4.19/), [4.18](www.eclipse.org/eclipse/news/4.18/), [4.17](www.eclipse.org/eclipse/news/4.17/))
