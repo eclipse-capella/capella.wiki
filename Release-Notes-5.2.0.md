@@ -4,7 +4,7 @@
 
 # Diagram improvements
 
-## Z-Ordering of Nodes and Edges
+## [WIP] Z-Ordering of Nodes and Edges
 
 It is now possible to reorder Nodes and Edges.
 
