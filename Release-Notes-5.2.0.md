@@ -22,3 +22,12 @@ It is now possible to reorder Nodes and Edges.
 ![image](https://user-images.githubusercontent.com/34767327/131120321-93770143-1dc8-44d4-91e4-358e428a4de6.png)
 
 ![image](https://user-images.githubusercontent.com/34767327/131120362-0513f27c-f27b-4417-9d38-f105befec02a.png)
+
+## Replace PNG images of Capella diagram elements with SVG images
+
+Starting with Capella 5.2.0, all PNG images of elements in diagrams have been replaced by SVG images, significantly improving zooming capabilities both in Capella and outside of it.
+Additionally, some elements used to have drop shadow effects such as capabilities, missions or states - those have now been removed allowing for better edge routing.
+Projects need to be migrated to Capella 5.2 to use SVG images.
+
+
+
