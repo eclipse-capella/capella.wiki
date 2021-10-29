@@ -12,4 +12,5 @@
 | :clipboard: [XHTML Documentation Generation](https://github.com/eclipse/capella/wiki/XHTML-Documentation-Generation) | Advanced lessons to customize the XHTML documentation generation (add-on) |
 | :heavy_check_mark: [Write JUnit](https://github.com/eclipse/capella/wiki/Write-Junit) | Lessons on how to write some Junit|
 | :sparkles: [Sirius tutorials](https://eclipse.org/sirius/getstarted.html) | Sirius tutorials|
+| 🗑 [Delete](https://github.com/eclipse/capella/wiki/Delete) | How to delete additional elements |
 
