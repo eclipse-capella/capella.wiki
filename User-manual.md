@@ -25,6 +25,7 @@ User manual is available by installing Capella:
           * [No backward compatibility](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#No_backward_compatibility)
         * [Raw API changes from 1.4.0 to 5.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Raw_API_changes_from_1.4.0_to_5.0.0)
         * [Raw API changes from 5.0.0 to 5.1.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Raw_API_changes_from_5.0.0_to_5.1.0)
+        * [Raw API changes from 5.1.0 to 5.2.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Raw_API_changes_from_5.1.0_to_5.2.0)
       * [Capella 1.3.x to 1.4.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki#Major_changes)
           * [Migration from Eclipse Oxygen to Eclipse 2019-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.3.x_to_1.4.x.mediawiki#Migration_from_Eclipse_Oxygen_to_Eclipse_2019-06)
