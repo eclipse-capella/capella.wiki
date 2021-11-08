@@ -16,9 +16,6 @@ Three means enables to start working with a viewpoint in a workspace:
 
 * Importing a viewpoint
 * Creating a new viewpoint
-* Reversing an ecore
-
-The third option is not presented here. 
 
 ### Option #1: Import of the Basic Mass viewpoint
 
