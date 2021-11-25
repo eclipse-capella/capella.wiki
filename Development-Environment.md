@@ -27,7 +27,7 @@ Then in `Program to Run`, choose `org.polarsys.capella.rcp.product`
 Another way to setup a capella development environment is by using the eclipse installer. See the [Oomph Setup](https://wiki.eclipse.org/Capella/Oomph_Setup) page for more info.
 * Wait and Accept when asked for restart
 
-## Whithin Capella
+## Within Capella
 
  You can still develop in Capella if you are in an hurry.
 
@@ -35,3 +35,19 @@ Another way to setup a capella development environment is by using the eclipse i
  It will enable Debug, development plugins, etc.
 
 > Note: you will not be able to create extensions to enrich concepts of Capella, or enrich existing diagrams.
+
+
+## Dependencies with other addons
+
+It is of course possible to create extensions that depends on other addons.
+
+On `Windows > Preferences > Plugin-Development > Target Platform`, you will define the targeted environment for the addon.
+You can add the installation folder of a Capella installation and locations towards some of the companion addons. Here the RequirementVP addon filepath installation (or update site url). You will be able to refer to it in your addon dependencies.
+
+![image](https://user-images.githubusercontent.com/34767327/143453697-8312b4bd-4cd2-4384-b421-0b82320833bb.png)
+
+Afterwards, choose the target application and apply.
+
+![image](https://user-images.githubusercontent.com/34767327/143453737-909258c4-e5bc-423f-a120-5d48e8b27161.png)
+
+In a MANIFEST.MF plugin of your addon, you will be able to refer to plugins from RequirementVP in the Dependencies tab.
