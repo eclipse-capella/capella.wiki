@@ -36,7 +36,6 @@ Another way to setup a capella development environment is by using the eclipse i
 
 > Note: you will not be able to create extensions to enrich concepts of Capella, or enrich existing diagrams.
 
-
 ## Dependencies with other addons
 
 It is of course possible to create extensions that depends on other addons.
