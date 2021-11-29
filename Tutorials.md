@@ -13,5 +13,6 @@
 | :clipboard: [XHTML Documentation Generation](https://github.com/eclipse/capella/wiki/XHTML-Documentation-Generation) | Advanced lessons to customize the [XHTML documentation generation](https://github.com/eclipse/capella-xhtml-docgen) |
 | 🗑 [Delete](https://github.com/eclipse/capella/wiki/Delete) | How to delete additional elements |
 | :heavy_check_mark: [Write JUnit](https://github.com/eclipse/capella/wiki/Write-Junit) | Lessons on how to write some Junit |
+| 📆 [Migration](https://github.com/eclipse/capella/wiki/Migration) | See how to contribute to the migration of model files. |
 | :hammer: [Groovy scripts](https://github.com/eclipse/capella-tools/wiki#start-with-scripts) | See samples for Groovy scripts. |
 
