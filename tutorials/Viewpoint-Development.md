@@ -55,6 +55,13 @@ To create a new aspect, in the mass.spec.vptext:
 
 ## Viewpoint Aspects
 
+The `spec.vptext` is the root file containing the VPDSL information. 
+
+### Configuration
+The `conf.vptext` will contain the configuration of the viewpoint.
+
+- Target is the targeted application. This can be `Capella`, `CDO for Capella` (targeting for instance Team for Capella), `XML` (generating additional files)
+
 ### Data
 
 The Data aspect is essential because information of some other aspects (e.g., UI, Diagram) is deducted from the data description. 
@@ -89,3 +96,10 @@ By CTRL-Mouse on an attribute (e.g. mass.data.Mass.value), it is possible to nav
 A diagram is made of three parts: 1) the diagram extension when a diagram extends an existing one, 2) the mapping of the data onto diagram elements, 3) the actions applicable on the diagram. 
 
 ![image](https://user-images.githubusercontent.com/34767327/139407034-88b1f410-1730-4799-92ff-7f82d5f6f59f.png)
+
+## Viewpoint Guidelines
+
+⚡ See [Viewpoint Guidelines](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki)
+
+⚡ For CDO for Capella, due to [#141](https://github.com/eclipse/capella-studio/issues/141), the generated code may not be directly compliant with the targeted application.
+** If you inherit from a Capella.ModelElement, please ensure that the viewpoint Factory is initializing the id within the contructor, like (FilteringFactoryImpl)[https://github.com/eclipse/capella-filtering/blob/master/plugins/org.polarsys.capella.filtering.model.cdo/src/org/polarsys/capella/filtering/impl/FilteringFactoryImpl.java#L144-L146]**
