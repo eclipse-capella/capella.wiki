@@ -1,18 +1,29 @@
+
+### Table of Contents
+- [Viewpoint Development](#viewpoint-development)
+  * [First Steps](#first-steps)
+  * [Option #1: Import of the Basic Mass viewpoint](#option--1--import-of-the-basic-mass-viewpoint)
+  * [Option #2: Creation of viewpoint](#option--2--creation-of-viewpoint)
+- [Viewpoint Aspects](#viewpoint-aspects)
+  * [Configuration](#configuration)
+  * [Data](#data)
+    + [Inheritance](#inheritance)
+    + [Extension](#extension)
+  * [User Interface (Property views)](#user-interface--property-views-)
+  * [Diagram](#diagram)
+- [Viewpoint Guidelines](#viewpoint-guidelines)
+
 ## Viewpoint Development
 
-The principles to develop viewpoints are explained in [Kitalpha](https://github.com/eclipse/kitalpha/wiki/Viewpoint-development).
+- The abstract principles to develop viewpoints are explained in [Kitalpha](https://github.com/eclipse/kitalpha/wiki/Viewpoint-development).
 
-The [Technical Information section](https://github.com/eclipse/capella/wiki#development) provides development environment setup of Capella viewpoints with Capella Studio.
+- The [Technical Information section](https://github.com/eclipse/capella/wiki#development) will help you to setup a development environment
 
-### Basic Viewpoints
-Access to the page of the [Basic Viewpoints](https://github.com/eclipse/capella-basic-vp/wiki). 
-
-## Practice
-This section helps to understand how to develop Capella viewpoints with Capella Studio.
+- Access to the page of the [Basic Viewpoints](https://github.com/eclipse/capella-basic-vp/wiki) for existing viewpoint samples.
 
 ### First Steps
 
-Three means enables to start working with a viewpoint in a workspace:
+There is 2 means to start working with a viewpoint in a workspace:
 
 * Importing a viewpoint
 * Creating a new viewpoint
@@ -82,8 +93,7 @@ An extension creates extension elements in an extended element. For Basic Mass, 
 
 ![image](https://user-images.githubusercontent.com/34767327/139406827-3ace6dec-decf-4f9d-b77c-d603330ea3ed.png)
 
-
-### User Interface
+### User Interface (Property views)
 
 The UI contents is empty at the beginning. Populate it by CTRL-Space and selection of the "UI - Generate User Interface for all classes" option in the menu. The generated contents is deduced from the data description. The generation is not incremental. This means that when the Data aspect part evolves, a new generation is produced apart and ignores the previous one.
 
@@ -97,7 +107,9 @@ A diagram is made of three parts: 1) the diagram extension when a diagram extend
 
 ![image](https://user-images.githubusercontent.com/34767327/139407034-88b1f410-1730-4799-92ff-7f82d5f6f59f.png)
 
-## Viewpoint Guidelines
+🚩 Even if it is possible to generate a skeleton for diagram tools using VPDSL , the `odesign` file will be the place to edit and maintain diagram representations. See [Sirius Tutorials](https://github.com/eclipse/capella/wiki/Tutorials)
+
+## Viewpoint Technical Guidelines
 
 ⚡ See [Viewpoint Guidelines](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki)
 
