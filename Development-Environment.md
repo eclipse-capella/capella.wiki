@@ -14,7 +14,7 @@ Set Capella as a Target Platform:
 
 `Windows > Preferences > Plugin Development > Target Platform` and set the capella folder of a Capella installation:
 
-On the right pane, Click on `Add > Nothing / Next > Add / Directory` > choose capella/eclipse folder and click `Finish `. Choose the newly created target then click on `Apply and Close` to close Preferences
+* On the right pane, Click on `Add > Nothing / Next > Add / Directory` > choose capella/eclipse folder and click `Finish `. Choose the newly created target then click on `Apply and Close` to close Preferences
 
 You can now run Capella in Debug:
 `Run > Run Configurations` > Double Click on Eclipse Application to create a new Running Platform
