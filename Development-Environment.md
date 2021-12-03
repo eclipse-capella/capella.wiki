@@ -20,7 +20,7 @@ You can now run Capella in Debug:
 `Run > Run Configurations` > Double Click on Eclipse Application to create a new Running Platform
 Then in `Program to Run`, choose `org.polarsys.capella.rcp.product`
 
-> Note: except if you use an Eclipse Modeling Platform, you will not be able enrich existing diagrams of Capella. You will not be able to create extensions to enrich concepts of Capella. Use Capella Studio in that case.
+> Note: except if you use an Eclipse Modeling Platform, you will not be able enrich existing diagrams of Capella. You will not be able to create extensions to enrich concepts of Capella. You can download Capella Studio and edit diagrams or viewpoints for that steps and returns to Eclipse for general Java purposes.
 
 ## Oomph Setup
 
