@@ -33,7 +33,7 @@ The user can change the z-order on edges with the following actions:
 
 ## Replace PNG images in Capella diagram by SVG ones for better zooming quality
 
-From Capella 5.2.0, Diagram images have all been replaced by SVG to significantly improve zooming capabilities both in Capella and Capella Web Viewer.
+From Capella 5.2.0, Diagram images have all been replaced by SVG to significantly improve zooming capabilities.
 
 The elements impacted by this change are:
 
