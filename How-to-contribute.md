@@ -1,5 +1,3 @@
-## Development Tutorials
-https://github.com/eclipse/capella/wiki/Tutorials
 
 ## Issues tracker
 Capella uses Github to track ongoing development and issues. 
@@ -28,6 +26,10 @@ For more details, you can read the [eclipse contribution guide](https://wiki.ecl
 
 ## Contact
 Use [Mattermost Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev) to contact developpers
+
+## Developement Environment (IDE)
+
+https://github.com/eclipse/capella/wiki/Development-Environment 
 
 ## How to configure the repository
 First of all you must fork and clone the capella repository. Once the clone is over, you should have something similar to this:
@@ -118,3 +120,6 @@ Cherry picks should **always** be done in a ascending branch order. For example 
 
 ## How to build locally
 Please refer to [Jenkins job](https://ci.eclipse.org/capella)
+
+## Development Tutorials
+https://github.com/eclipse/capella/wiki/Tutorials
