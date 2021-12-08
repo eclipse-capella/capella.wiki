@@ -4,8 +4,6 @@ Capella offers a migration mechanism. This migration is available through a cont
 
 Specific migration contributions can be contributed through an extension point.
 
-Twi extension points allow plug-ins to contribute to the migration framework.
-
 The extension points provide two possibilities `migrationContributions` and `migrationContributors`:
 
 * the plug-in org.polarsys.capella.core.data.migration
@@ -63,4 +61,4 @@ The addon filtering had contributed to migration
 
 * Its registration within [plugin.xml](https://github.com/eclipse/capella-filtering/blob/v1.5.0/plugins/org.polarsys.capella.filtering.migration/plugin.xml#L19-L21)
 
-* In [MANIFEST/MANIFEST.MF](https://github.com/eclipse/capella-filtering/blob/v1.5.0/plugins/org.polarsys.capella.filtering.migration/META-INF/MANIFEST.MF#L11) file we need to depends on `org.polarsys.capella.core.validation`
+* In [MANIFEST/MANIFEST.MF](https://github.com/eclipse/capella-filtering/blob/v1.5.0/plugins/org.polarsys.capella.filtering.migration/META-INF/MANIFEST.MF#L11) file we need to depends on `org.polarsys.capella.core.data.migration`
