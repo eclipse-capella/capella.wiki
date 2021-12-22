@@ -45,3 +45,14 @@ Before testing the contribution, the documentation first needs to be transformed
 To do so, right-click on the `build.xml` file and select `Run as > External Tools Configuration...` Ensure that in JRE tab, the option `Run in the same JRE as the workspace` is selected. Then press `Run button`. The generation starts and in logged in the console window.
 
 When the generation ends with success, you can test it by launching Capella target platform then launching the Help menu.
+
+## Viewpoints
+
+### Version Migration
+
+- Modify the metamodel(s)
+- Regenerate code for EGF Patterns.
+  - If metamodel modification only contains URI version modification: update .fcore files URIs references
+  - If metamodel modification is more complex:
+    - Find all .fcore files referencing elements of the metamodel and update the .fcore content
+    - In all .fcore files containing patterns, find all patterns extending super patterns. If these super patterns containing references to elements of the metamodel, update according to super patterns modifications. 
