@@ -48,12 +48,14 @@ When the generation ends with success, you can test it by launching Capella targ
 
 ## Viewpoints
 
-### Version Migration
+### Metamodel Migration
 
 - Modify the metamodel(s)
-- Regenerate code for EGF Patterns.
-  - If metamodel modification only contains URI version modification: update .fcore models URIs references
+- Regenerate code for EGF Patterns
+  - If metamodel modification only contains URI version modification: update `.fcore` models URIs references
   - If metamodel modification is more complex:
-    - Find all .fcore models referencing elements of the metamodel and update the .fcore content
-    - In all .fcore models containing patterns, find all patterns extending super patterns. If these super patterns contain references to elements of the metamodel, update according to super patterns modifications. Some tooling exists to help: right click on the "PatternViewpoint" element of an .fcore model an hit "Compare Patterns methods with super patterns".
-- Force regeneration of EGF patterns: right-click on the "PatternViewpoint" element of each modified .fcore model and hit "Generate Patterns".
+    - Find all `.fcore` models referencing elements of the metamodel and update the `.fcore` models content
+    - In all `.fcore` models containing patterns, find all patterns extending super patterns. This can be done using the "Interpreter" view and the following query (the `.fcore` file must be open and set as context for the query)
+      `aql:self.eAllContents()->filter(pattern::Pattern)->select(it | it.superPattern <> null)->collect(sp | sp.eContainer().eContainer().name + '.' + sp.eContainer().name + '.' + sp.name)`
+    - If these super patterns contain references to elements of the metamodel, update according to super patterns modifications. Some tooling exists to help: right click on the **PatternViewpoint** element of an `.fcore` model an hit **Compare Patterns methods with super patterns**.
+  - Force regeneration of EGF patterns: right-click on the **PatternViewpoint** element of each modified `.fcore` model and hit **Generate Patterns**.
