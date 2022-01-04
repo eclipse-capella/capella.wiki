@@ -27,7 +27,7 @@ For more details, you can read the [eclipse contribution guide](https://wiki.ecl
 ## Contact
 Use [Mattermost Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev) to contact developpers
 
-## Developement Environment (IDE)
+## Development Environment (IDE)
 
 https://github.com/eclipse/capella/wiki/Development-Environment 
 
