@@ -14,6 +14,7 @@ User manual is available by installing Capella:
   * Release Notes
     * [What's new](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/Whatsnew.mediawiki)
     * API changes
+      * [Capella 5.x to 6.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki)
       * [Capella 1.4.x to 5.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Major_changes)
           * [Migration to Eclipse 2020-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Migration_to_Eclipse_2020-06)
@@ -57,6 +58,7 @@ User manual is available by installing Capella:
       * [Capella 1.1.x to 1.2.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.1.x-1.2.0_to_1.2.x.mediawiki)
       * [Capella 1.0.x to 1.1.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.0.x_to_1.1.x.mediawiki)
     * Metamodel changes
+      * [Capella 5.x to 6.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_5.x_to_6.x.mediawiki)
       * [Capella 1.4.x to 5.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.x.mediawiki)
       * [Capella 1.3.x to 1.4.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.3.x_to_1.4.x.mediawiki)
       * [Capella 1.2.x to 1.3.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.2.x_to_1.3.x.mediawiki)
@@ -69,7 +71,7 @@ User manual is available by installing Capella:
     * User Interface
       * [Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
         * [Prerequisites](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki)
-          * [Java Development Kit](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Java_Development_Kit)
+          * [Java Runtime Environment](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Java_Runtime_Environment)
         * [Installation from previous version](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Installation_from_previous_version)
         * [Windows and Linux](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Windows_and_Linux)
         * [Mac](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Mac)
@@ -234,9 +236,12 @@ User manual is available by installing Capella:
           * [Insert/ Remove Allocated Functions](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/Allocating%20Functions%20on%20Components.mediawiki#Insert.2FRemove_Allocated_Functions)
             * [Represent Allocated Functions on parent Components](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/Allocating%20Functions%20on%20Components.mediawiki#Represent_Allocated_Functions_on_parent_Components)
             * [Represent parent Functions allocation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/Allocating%20Functions%20on%20Components.mediawiki#Represent_parent_Functions_allocation)
-        * [Computed Links between Parent Components](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki)
-          * [Computed Component Exchanges](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Component_Exchanges)
-          * [Computed Physical Links](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Physical_Links)
+        * [Computed Links](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki)
+          * [Computed Links between Parent Components](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Links_Components)
+            * [Computed Component Exchanges](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Component_Exchanges)
+            * [Computed Physical Links](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Physical_Links)
+          * [Computed Links between Parent Modes And States](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Links_between_Parent_Modes_And_States)
+            * [Computed Transitions](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/05.%20Diagram%20Management/5.7.%20Computed%20simplified%20links.mediawiki#Computed_Transitions)
       * Modelling Wizards and Accelerators
         * [Modeling Accelerators](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/07.%20Modelling%20Wizards%20and%20Accelerators/7.1.%20Modeling%20accelerators.mediawiki)
           * [Component and Functional Exchanges](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/07.%20Modelling%20Wizards%20and%20Accelerators/7.1.%20Modeling%20accelerators.mediawiki#Component_and_Functional_Exchanges)
