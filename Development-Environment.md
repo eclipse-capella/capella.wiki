@@ -50,3 +50,30 @@ Afterwards, choose the target application and apply.
 ![image](https://user-images.githubusercontent.com/34767327/143453737-909258c4-e5bc-423f-a120-5d48e8b27161.png)
 
 In a MANIFEST.MF plugin of your addon, you will be able to refer to plugins from RequirementVP in the Dependencies tab.
+
+## Remote debug a Capella instance
+
+It is possible to do a remote debug on an installed Capella, meaning that you can debug directly the Capella product with opposition to launching a runtime in debug mode from the development environment.
+
+In order to do so, in the Capella install directory, modify the `capella.ini` to add the following lines after the `-vmargs` line:
+```
+-Xdebug
+-Xnoagent
+-Xrunjdwp:transport=dt_socket,address=<<PORT NUMBER>>,server=y,suspend=y
+```
+`<<PORT NUMBER>>` shall be set to any port number (usually 8001) not already used on your system.
+
+Launch Capella and note that it does nothing as it is waiting for a remote debug session to be launched (`suspend=y`).
+
+Launch an Eclipse instance with the Capella source code available.
+
+Start a remote debug session.
+In the `Run` menu, `Debug Configurations...`, create a new `Remote Java Application`
+
+![image](https://user-images.githubusercontent.com/1576016/157016567-a76fa387-42c9-4cb4-9d57-6538c616d1ff.png)
+
+Set the debug configuration parameters. `Port` value shall match the `<<PORT NUMBER>>` value.
+
+![image](https://user-images.githubusercontent.com/1576016/157015726-6139f091-10db-4ef6-bd7b-9c3a25d95a25.png)
+
+Start the debug session with the `Debug`button. Your previously launched Capella shall now start.
