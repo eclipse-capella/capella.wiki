@@ -14,6 +14,10 @@ The selection of images from the workspace to change the style of an element in 
 
 ![image](https://user-images.githubusercontent.com/34767327/131121776-73715cb7-7ef5-445f-8a60-0ea81ad81442.png)
 
+Additional details on how images are handled can be found on the [dedicated documentation page](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/02.%20Workbench%20Basics/2.3.%20Managing%20images.mediawiki).
+
+[Special care](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/First%20steps%20with%20Capella/3.5.%20How%20to%20migrate%20Capella%20projects.mediawiki#special-attention-to-image-used-in-the-project) regarding project migration image management is also provided. Absolute related images are now copied inside the project during migration to ensure images can be properly reached.
+
 ### Diffmerge fine filters for Diagram changes
 
 It is now possible to filter diagram changes using several new categories:
