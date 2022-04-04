@@ -30,3 +30,31 @@ We benefit from many other changes contributed by the Eclipse community more det
 
 - Microsoft Edge integration
 - More consistent UI theme
+
+### Semantic Browser
+
+#### Sorting order tool on the Semantic Browser
+
+Default sorting order of elements in the Semantic Browser have been replaced by the order of creation of the elements instead of the lexicographic order that was previously applied.
+
+![image](https://user-images.githubusercontent.com/1576016/161508257-4ef2cab2-1c39-4f97-be1f-b3afb2961d35.png)
+
+The legacy Capella 5.x sorting order of elements can be applied back by selecting the new dedicated button ![image](https://user-images.githubusercontent.com/1576016/161507499-440e2d64-54a9-40c9-9828-f21770f02ff0.png) in the Semantic Browser view.
+
+![image](https://user-images.githubusercontent.com/1576016/161508324-6d0d61ec-1f0b-4430-8cd8-c501a4b18cc1.png)
+
+### Scenario diagrams updates
+
+Modifications done on the Semantic Browser content ordering leads to a more convenient reading of the Messages contents of a Scenario.
+
+Scenario diagrams Messages displayed in the Project Explorer and the Semantic Browser view have also been updated to reflect the true kind of the messages through their icons.
+
+![image](https://user-images.githubusercontent.com/1576016/161516675-0d49f4cb-91a3-4540-ae52-9db74983bc3b.png)
+
+State fragments display in the Project explorer have been updated to reflect their related elements (functions or states) icon and name.
+
+![image](https://user-images.githubusercontent.com/1576016/161515908-490ecbf4-5c6c-49e3-a761-aae1132a7b67.png)
+
+Cancel and Arm Timer messages icons have been updated to distinguish them. The diagram tools icons reflect this change.
+
+![image](https://user-images.githubusercontent.com/1576016/161518999-2b7bf045-b579-4c0c-add7-1f37f70cf571.png)
