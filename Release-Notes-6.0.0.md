@@ -49,7 +49,7 @@ Modifications done on the Semantic Browser content ordering leads to a more conv
 
 Scenario diagrams Messages displayed in the Project Explorer and the Semantic Browser view have also been updated to reflect the true kind of the messages through their icons.
 
-![image](https://user-images.githubusercontent.com/1576016/161516675-0d49f4cb-91a3-4540-ae52-9db74983bc3b.png)
+![image](https://user-images.githubusercontent.com/1576016/161521580-5e6436a0-55e4-44e5-b6c4-7233ad6d837d.png)
 
 State fragments display in the Project explorer have been updated to reflect their related elements (functions or states) icon and name.
 
