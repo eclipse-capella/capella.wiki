@@ -101,6 +101,19 @@ By CTRL-Mouse on an attribute (e.g. mass.data.Mass.value), it is possible to nav
 
 ![image](https://user-images.githubusercontent.com/34767327/139406960-04c46cca-4043-47ac-88eb-317e250d3828.png)
 
+#### Sirius Property Views
+
+Starting from Capella-Studio 6.0.0, it is now possible to contribute Property Views in your viewpoint using [Sirius Property Views](https://www.eclipse.org/sirius/doc/specifier/properties/Properties_View_Description.html).
+
+As Capella does not contains the necessary features to interpret these Property Views, it is required to include dependencies to the following features in your viewpoint build (in `<my_viewpoint_name>.representation.feature/feature.xml` or `<my_viewpoint_name>.feature/feature.xml`):
+
+```
+<includes id="org.eclipse.sirius.runtime.ide.eef" version="0.0.0"/>
+<includes id="org.eclipse.sirius.properties.feature" version="0.0.0"/>
+<includes id="org.eclipse.eef.ext.widgets.reference.feature" version="0.0.0"/>
+<includes id="org.eclipse.eef.sdk.feature" version="0.0.0"/>
+```
+
 ### Diagram
 
 A diagram is made of three parts: 1) the diagram extension when a diagram extends an existing one, 2) the mapping of the data onto diagram elements, 3) the actions applicable on the diagram. 
