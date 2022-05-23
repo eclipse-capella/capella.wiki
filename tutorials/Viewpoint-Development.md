@@ -103,9 +103,13 @@ By CTRL-Mouse on an attribute (e.g. mass.data.Mass.value), it is possible to nav
 
 #### Sirius Property Views
 
-Starting from Capella-Studio 6.0.0, it is now possible to contribute Property Views in your viewpoint using [Sirius Property Views](https://www.eclipse.org/sirius/doc/specifier/properties/Properties_View_Description.html).
+⚠️ Using [Sirius Property Views](https://www.eclipse.org/sirius/doc/specifier/properties/Properties_View_Description.html) in a Capella Viewpoint requires some adaptations of the tooling. It is possible but may cause some problems with existing extensions and tools integrations in Capella. For this reason we do not provide it in the Capella Studio release and the specific dependencies needs to be added. ⚠️ 
 
-As Capella does not contains the necessary features to interpret these Property Views, it is required to include dependencies to the following features in your viewpoint build (in `<my_viewpoint_name>.representation.feature/feature.xml` or `<my_viewpoint_name>.feature/feature.xml`):
+In order to develop your viewpoint with this capability, it is first necessary to update your Capella Studio to include the dedicated features and their dependencies. The Sirius update site located under: https://download.eclipse.org/sirius/updates/ contains the required features. Please use the correct repository depending on your version of capella (to get this information head to `https://download.eclipse.org/capella/core/updates/releases/[YOUR_CAPELLA_VERSION_HERE]/targets/capella.target-definition.targetplatform` and check the line with Sirius). Then install the "Sirius Specification Environment" feature. After installing this, the dedicated Sirius Property views will be available.
+
+You will then need to bundle you viewpoint and install it on Capella. 
+
+In order to get it working on Capella it will be necessary to update your Capella installation and install [EEF](https://download.eclipse.org/modeling/emft/eef/updates/releases/) and then `Sirius Specification Environment` from the Sirius update site. As an alternative, one may add the following features as dependencies in your viewpoint build (in `<my_viewpoint_name>.representation.feature/feature.xml` or `<my_viewpoint_name>.feature/feature.xml`) and publish again the viewpoint (these files are not re-generated when publishing the viewpoint):
 
 ```
 <includes id="org.eclipse.sirius.runtime.ide.eef" version="0.0.0"/>
