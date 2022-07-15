@@ -2,8 +2,8 @@
 ### Table of Contents
 - [Viewpoint Development](#viewpoint-development)
   * [First Steps](#first-steps)
-  * [Option #1: Import of the Basic Mass viewpoint](#option--1--import-of-the-basic-mass-viewpoint)
-  * [Option #2: Creation of viewpoint](#option--2--creation-of-viewpoint)
+  * [Option #2: Creation of viewpoint](#option--1--creation-of-viewpoint)
+  * [Option #1: Import of the Basic Mass viewpoint](#option--2--import-of-the-basic-mass-viewpoint)
 - [Viewpoint Aspects](#viewpoint-aspects)
   * [Configuration](#configuration)
   * [Data](#data)
