@@ -25,29 +25,10 @@
 
 There is 2 means to start working with a viewpoint in a workspace:
 
-* Importing a viewpoint
 * Creating a new viewpoint
+* Importing a sample viewpoint for inspiration
 
-### Option #1: Import of the Basic Mass viewpoint
-
-This first option is to import the viewpoint as depicted below from the Plug-ins view, with the "Import As"/"Source Project" command. 
-
-![image](https://user-images.githubusercontent.com/34767327/139406188-36ab66e6-1c27-4c63-90ac-46f69c59d2af.png)
-
-After the import of the viewpoint plugins, open the model folder in the vpdsl plugin. 
-
-![image](https://user-images.githubusercontent.com/34767327/139406237-b7ccb2b2-9079-4603-a947-b42af191e99c.png)
-
-Open a vptext file by double-click. If an error occurs, this means that the vptext is not recognized automatically. In this case, on the vptext file, right-click and Open With Data / User Interface / Diagram / Configuration for the data / ui / diagram / conf vptext files
-
-#### Viewpoint description: Model and text equivalence
-
-The viewpoint description with Kitalpha is stored in a model (.vpdesc file) and edited with a set of editors dedicated by aspect. 
-
-![image](https://user-images.githubusercontent.com/34767327/139406299-ad7662c5-b024-47d0-ab21-67e335e5d99a.png)
-
-
-### Option #2: Creation of viewpoint
+### Option #1: Creation of viewpoint
 
 Instead of importing the viewpoint, it is possible to create it from scratch:
 
@@ -132,3 +113,23 @@ A diagram is made of three parts: 1) the diagram extension when a diagram extend
 
 ⚡ For CDO for Capella, due to [#141](https://github.com/eclipse/capella-studio/issues/141), the generated code may not be directly compliant with the targeted application.
 * If you inherit from a `ModelElement`, please ensure that the viewpoint Factory is initializing the id within the contructor, like [FilteringFactoryImpl](https://github.com/eclipse/capella-filtering/blob/master/plugins/org.polarsys.capella.filtering.model.cdo/src/org/polarsys/capella/filtering/impl/FilteringFactoryImpl.java#L144-L146)**
+
+
+### Option #2: Import of the Basic Mass viewpoint
+
+This first option is to import the viewpoint as depicted below from the Plug-ins view, with the "Import As"/"Source Project" command. 
+
+![image](https://user-images.githubusercontent.com/34767327/139406188-36ab66e6-1c27-4c63-90ac-46f69c59d2af.png)
+
+After the import of the viewpoint plugins, open the model folder in the vpdsl plugin. 
+
+![image](https://user-images.githubusercontent.com/34767327/139406237-b7ccb2b2-9079-4603-a947-b42af191e99c.png)
+
+Open a vptext file by double-click. If an error occurs, this means that the vptext is not recognized automatically. In this case, on the vptext file, right-click and Open With Data / User Interface / Diagram / Configuration for the data / ui / diagram / conf vptext files
+
+#### Viewpoint description: Model and text equivalence
+
+The viewpoint description with Kitalpha is stored in a model (.vpdesc file) and edited with a set of editors dedicated by aspect. 
+
+![image](https://user-images.githubusercontent.com/34767327/139406299-ad7662c5-b024-47d0-ab21-67e335e5d99a.png)
+
