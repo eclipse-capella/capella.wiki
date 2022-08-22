@@ -18,7 +18,7 @@ User manual is available by installing Capella:
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Major_changes)
           * [Migration to Eclipse 2021-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Migration_to_Eclipse_2021-06)
           * [Version major increased](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Version_major_increased)
-          * [A JRE is now embedded](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#A_JRE_is_now_embedded)
+          * [JDK upgraded](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#JDK_upgraded)
           * [Capella compatibility with Java 11](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Capella_compatibility_with_Java_11)
           * [Image management](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Image_management)
           * [Rotative SVG images in diagrams](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Rotative_SVG_images_in_diagrams)
