@@ -589,13 +589,8 @@ User manual is available by installing Capella:
     * [Introduction](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Introduction.mediawiki)
     * [Development environment](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Development%20Environment.mediawiki)
     * [Capella Studio](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Capella%20Studio.mediawiki)
+      * [Viewpoint Development](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Capella%20Studio.mediawiki#Viewpoint_Development)
     * [Tutorials](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Tutorials.mediawiki)
-    * [Viewpoint Guidelines](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki)
-      * [Use representation descriptor instead of representation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki#Use_representation_descriptor_instead_of_representation)
-      * [Diagram extensions](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki#Diagram_extensions)
-      * [Migrating your Viewpoints](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki#Migrating_your_Viewpoints)
-      * [Avoid EObject.eResource calls](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki#Avoid_EObject.eResource_calls)
-      * [Contribute an ID handler](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.developer.doc/html/Viewpoint%20Guidelines.mediawiki#Contribute_an_ID_handler)
     * Reference
   * Diagrams
     * [Common Diagram Tools](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.diagrams.doc/html/Diagrams/diagrams.mediawiki)
