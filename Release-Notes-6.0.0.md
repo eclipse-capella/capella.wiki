@@ -1,7 +1,5 @@
 ## Release Plan
 
-> **This release is not yet available. You can download a release candidate in the [Releases section](https://github.com/eclipse/capella/releases)**
-
 > In comparison with the previous year main release, this version will also embed all the new shiny features and fixes from patch releases:
 > - [Release-Notes of 5.1.0](https://github.com/eclipse/capella/wiki/Release-Notes-5.1.0)
 > - [Release-Notes of 5.2.0](https://github.com/eclipse/capella/wiki/Release-Notes-5.2.0)
