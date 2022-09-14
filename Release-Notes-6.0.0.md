@@ -1,4 +1,3 @@
-## Release Plan
 
 > In comparison with the previous year main release, this version will also embed all the new shiny features and fixes from patch releases:
 > - [Release-Notes of 5.1.0](https://github.com/eclipse/capella/wiki/Release-Notes-5.1.0)
