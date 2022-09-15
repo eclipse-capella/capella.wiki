@@ -2,8 +2,6 @@ The project maintains the following source code repositories:
 
 ### Capella & Active Extensions
 
-
-
 | Project | Download | Bug Tracker | Sonar |
 |---|---|---|---|
 |[Capella](https://github.com/eclipse/capella)| [📥](https://github.com/eclipse/capella/releases)| [🔎](https://github.com/eclipse/capella/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella)
@@ -12,6 +10,14 @@ The project maintains the following source code repositories:
 |[Requirements](https://github.com/eclipse/capella-requirements-vp)| [📥](https://github.com/eclipse/capella-capella-requirements-vp/releases)| [🔎](https://github.com/eclipse/capella-capella-requirements-vp/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-requirements-vp)
 |[XHTML-Docgen](https://github.com/eclipse/capella-xhtml-docgen)| [📥](https://github.com/eclipse/capella-xhtml-docgen/releases)| [🔎](https://github.com/eclipse/capella-xhtml-docgen/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-xhtml-docgen)
 |[Studio](https://github.com/eclipse/capella-studio)| [📥](https://github.com/eclipse/capella-studio/releases)| [🔎](https://github.com/eclipse/capella-studio/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-studio)
+
+### Capella Sub Projects
+| Project | Download | Bug Tracker | Sonar |
+|---|---|---|---|
+|[Kitalpha](https://github.com/eclipse/kitalpha)| [📥](https://github.com/eclipse/kitalpha/releases)| [🔎](https://github.com/eclipse/kitalpha/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_kitalpha)
+|[Amalgam](https://github.com/eclipse/amalgam)| [📥](https://github.com/eclipse/amalgam/releases)| [🔎](https://github.com/eclipse/amalgam/issues)|
+|[Diffmerge](https://github.com/eclipse/org.eclipse.emf.diffmerge.core)| [📥](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/releases)| [🔎](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/issues)|
+|[Diffmerge-Coevolution](https://github.com/eclipse/org.eclipse.emf.diffmerge.coevolution)| [📥](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/releases)| [🔎](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/issues)|
 
 
 
