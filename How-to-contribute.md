@@ -73,14 +73,14 @@ See [Development Guidelines](https://github.com/eclipse/capella/wiki/Review-rule
 You have to import `capella.epf` preferences to use proper text formatting.
 (`File > Import > General > Preferences` and choose the `capella.epf` at the root of Capella Git repository with all options checked)
 
-## License headers
+### License headers
 Make sure that newly added source files have a proper license header. (on all `.java`, `.xml`, `.properties` files )
 You can refer to any existing file to see Copyright header format.
 
-## Documentation
+### Documentation
 Please make sure that documentation is updated accordingly to new added features and changed interfaces.
 
-## Automated tests
+### Automated tests
 Before submitting a patch, make sure that new added features and fixed issues are covered by automated tests.
 Tests are defined in tests/ git repository.
 
