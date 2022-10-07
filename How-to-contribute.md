@@ -86,17 +86,6 @@ Tests are defined in tests/ git repository.
 
 ## Pull requests
 
-### Branch name format
-To ease analysis of the pull request, the following format may be used for your branch name: 
-`bugId-branch-small-description-of-your-bug`
-
-<img src="https://user-images.githubusercontent.com/59692543/75352984-ea7d8280-58aa-11ea-9f24-a190babc31d1.png" width=500/>
-
-Example: 
-* 2235-master-remove-delete-button-precondition
-* 8969-1.4.x-fix-system-function-copy-paste
-* releng-1.3.x-update-target-platform
-
 ### Commit title and Pull Request title format
 The following format must be used: 
 `#issueid Small description of your bug`
