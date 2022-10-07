@@ -67,11 +67,11 @@ Developer must not comment code but delete it.
 ⭕
 ```
 //EObject element = (EObject) someWeirdCodeThatIDontUnderstand;
-EObject element= (EObject) newCode;
+EObject element = (EObject) newCode;
 ```
 
 💚 
-`EObject element= (EObject) newCode;`
+`EObject element = (EObject) newCode;`
 
 ## Dead code
 Developer shall delete dead code if encountered.
