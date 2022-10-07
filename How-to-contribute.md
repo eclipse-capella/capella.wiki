@@ -66,7 +66,9 @@ In order to synchronize your fork just rebase your **fork** branches on the late
 
 - If it compile, then you can start to write code and run [Capella as Debug](https://github.com/eclipse/capella/wiki/Development-Environment#in-a-standard-eclipse-plugin-development-platform).
 
-## Code Formatting
+## Code
+
+See [Development Guidelines](https://github.com/eclipse/capella/wiki/Review-rules)
 
 You have to import `capella.epf` preferences to use proper text formatting.
 (`File > Import > General > Preferences` and choose the `capella.epf` at the root of Capella Git repository with all options checked)
