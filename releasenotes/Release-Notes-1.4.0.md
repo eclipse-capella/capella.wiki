@@ -1,5 +1,7 @@
 ## Improvements on Components
 
+📼 See [What's new video](https://www.youtube.com/watch?v=AhRpOjfyPbk)
+
 ### Conceptual changes to support the definition of Actor
 * There's no more a separate meta-class to represent the concept 
 of Actor. Actor can be now distinguished from normal Components by the 
