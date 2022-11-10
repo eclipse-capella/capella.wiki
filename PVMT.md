@@ -2,7 +2,8 @@
 
 This add-on allows end-users to easily define their own specific properties on Arcadia concepts, value these properties for each elements, and automatically change the graphical aspect of model elements in diagrams.
 
-This add-on is developed by a Thales business unit (DMS-FR) and is distributed under the Eclipse Public License. It is not hosted by the Eclipse Foundation and it is not developped under the Eclipse Development Process.
+> **This add-on is developed by a Thales business unit (DMS-FR) and is distributed under the Eclipse Public License. 
+It is not hosted by the Eclipse Foundation and it is not developped under the Eclipse Development Process.**
 
 ## Materials description
 
