@@ -5,7 +5,7 @@
 * [Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#table-of-contents)
 * [Download and Release notes](https://github.com/eclipse/capella/releases)
 * [User manual](https://github.com/eclipse/capella/wiki/User-manual#online-version)
-* [Roadmap](https://github.com/eclipse/capella/wiki/Roadmap)
+* [Roadmap](https://github.com/eclipse/capella/projects?query=is%3Aopen)
 
 ### :factory: Capella Development
 [![ ](https://img.shields.io/github/issues-pr-raw/eclipse/capella?color=726BA6&labelColor=262057&label=capella)](https://github.com/eclipse/capella/pulls)
