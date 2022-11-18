@@ -18,39 +18,37 @@ Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysical
 
 > Don't forget to add some dependencies to your plugin, at least `org.polarsys.capella.core.model.helpers` `org.polarsys.capella.core.model.handler` will do the job.
 
-## Metamodels
-
-| Name  | Package prefix | Java ePackage | Java eFactory |
-|---|---|---|---|
-Capella Modeller  | capellamodeller  | CapellamodellerPackage  | CapellamodellerFactory |
-Capella Core  | capellacore  | CapellacorePackage  | CapellacoreFactory |
-Capella Common  | capellacommon  | CapellacommonPackage  | CapellacommonFactory |
-Composite Structure  | cs  | CsPackage  | CsFactory |
-Operational Analysis  | oa  | OaPackage  | OaFactory |
-System Analysis  | ctx  | CtxPackage  | CtxFactory |
-Logical Architecture  | la  | LaPackage  | LaFactory |
-Physical Architecture  | pa  | PaPackage  | PaFactory |
-Deployment  | deployment  | DeploymentPackage  | DeploymentFactory  |
-EPBS  | epbs  | EpbsPackage  | EpbsFactory  |
-Functional Analysis  | fa  | FaPackage  | FaFactory  |
-Shared Model  | sharedmodel  | SharedmodelPackage  | SharedmodelFactory  |
-Requirement  | requirement  | RequirementPackage  | RequirementFactory  |
-Interaction  | interaction  | InteractionPackage  | InteractionFactory  |
-Information  | information  | InformationPackage  | InformationFactory  |
-Communication  | communication  | CommunicationPackage  | CommunicationFactory  |
-Data Type  | datatype  | DatatypePackage  | DatatypeFactory  |
-Data Value  | datavalue  | DatavaluePackage  | DatavalueFactory  |
-Modelling Core  | modellingcore  | ModellingcorePackage  | ModellingcoreFactory  |
-Behavior  | behavior  | BehaviorPackage  | BehaviorFactory  |
-Activity  | activity  | ActivityPackage  | ActivityFactory  |
-Replicable Elements  | Re  | RePackage  | ReFactory  |
-Libraries  | libraries  | LibrariesPackage  | LibrariesFactory  |
-
-## Getting the Metamodel
+## Browse Metamodels
 
 Metamodel are defined in ecore files located under plugins ending by *.gen
 
-## Browse
+| Name  | Package prefix | Java ePackage | Java eFactory |
+|---|---|---|---|
+[Capella Modeller](https://github.com/eclipse/capella/wiki/Metamodel-capellamodeller)  | capellamodeller  | CapellamodellerPackage | CapellamodellerFactory |
+[Capella Core](https://github.com/eclipse/capella/wiki/Metamodel-capellacore)  | capellacore  | CapellacorePackage  | CapellacoreFactory |
+[Capella Common](https://github.com/eclipse/capella/wiki/Metamodel-capellacommon)  | capellacommon  | CapellacommonPackage  | CapellacommonFactory |
+[Composite Structure](https://github.com/eclipse/capella/wiki/Metamodel-cs)  | cs  | CsPackage  | CsFactory |
+[Operational Analysis](https://github.com/eclipse/capella/wiki/Metamodel-oa)  | oa  | OaPackage  | OaFactory |
+[System Analysis](https://github.com/eclipse/capella/wiki/Metamodel-ctx)  | ctx  | CtxPackage  | CtxFactory |
+[Logical Architecture](https://github.com/eclipse/capella/wiki/Metamodel-la)  | la  | LaPackage  | LaFactory |
+[Physical Architecture](https://github.com/eclipse/capella/wiki/Metamodel-pa)  | pa  | PaPackage  | PaFactory |
+[Deployment](https://github.com/eclipse/capella/wiki/Metamodel-deployment)  | deployment  | DeploymentPackage  | DeploymentFactory  |
+[EPBS](https://github.com/eclipse/capella/wiki/Metamodel-epbs)  | epbs  | EpbsPackage  | EpbsFactory  |
+[Functional Analysis](https://github.com/eclipse/capella/wiki/Metamodel-fa)  | fa  | FaPackage  | FaFactory  |
+[Shared Model](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel)  | sharedmodel  | SharedmodelPackage  | SharedmodelFactory  |
+[Requirement](https://github.com/eclipse/capella/wiki/Metamodel-requirement)  | requirement  | RequirementPackage  | RequirementFactory  |
+[Interaction](https://github.com/eclipse/capella/wiki/Metamodel-interaction)  | interaction  | InteractionPackage  | InteractionFactory  |
+[Information](https://github.com/eclipse/capella/wiki/Metamodel-information)  | information  | InformationPackage  | InformationFactory  |
+[Communication](https://github.com/eclipse/capella/wiki/Metamodel-communication)  | communication  | CommunicationPackage  | CommunicationFactory  |
+[Data Type](https://github.com/eclipse/capella/wiki/Metamodel-datatype)  | datatype  | DatatypePackage  | DatatypeFactory  |
+[Data Value](https://github.com/eclipse/capella/wiki/Metamodel-datavalue)  | datavalue  | DatavaluePackage  | DatavalueFactory  |
+[Modelling Core](https://github.com/eclipse/capella/wiki/Metamodel-modellingcore)  | modellingcore  | ModellingcorePackage  | ModellingcoreFactory  |
+[Behavior](https://github.com/eclipse/capella/wiki/Metamodel-behavior)  | behavior  | BehaviorPackage  | BehaviorFactory  |
+[Activity](https://github.com/eclipse/capella/wiki/Metamodel-activity)  | activity  | ActivityPackage  | ActivityFactory  |
+[Replicable Elements](https://github.com/eclipse/capella/wiki/Metamodel-re)  | Re  | RePackage  | ReFactory  |
+[Libraries](https://github.com/eclipse/capella/wiki/Metamodel-libraries)  | libraries  | LibrariesPackage  | LibrariesFactory  |
+
+## Model Analysis
 
 [Model Analysis documentation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#advanced-queries)
 
