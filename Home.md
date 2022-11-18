@@ -3,6 +3,7 @@
 ### :cherry_blossom: Information
 * [Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/01.%20Overview/1.1.%20Introduction%20to%20Capella.mediawiki)
 * [Installation Guide](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#table-of-contents)
+* [Download and Release notes](https://github.com/eclipse/capella/releases)
 * [User manual](https://github.com/eclipse/capella/wiki/User-manual#online-version)
 * [Roadmap](https://github.com/eclipse/capella/wiki/Roadmap)
 
