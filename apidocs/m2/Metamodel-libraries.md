@@ -6,6 +6,8 @@
 
 Common Types: 
 
+
+
 **Specific fields**
 
 |Reference|Type|Range|Value|
@@ -25,6 +27,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -50,6 +54,8 @@ Common Types:
 
 Common Types: 
 
+
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -72,11 +78,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) *LibraryAbstractElement*
 
 
 Common Types: 
+
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/ModelInformation.gif) [ModelInformation](https://github.com/eclipse/capella/wiki/Metamodel-libraries#-modelinformation),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/LibraryReference.gif) [LibraryReference](https://github.com/eclipse/capella/wiki/Metamodel-libraries#-libraryreference),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/ModelVersion.gif) [ModelVersion](https://github.com/eclipse/capella/wiki/Metamodel-libraries#-modelversion)
 
 **Specific fields**
 |Attribute|Type|Range|

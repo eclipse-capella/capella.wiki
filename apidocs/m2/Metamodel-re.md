@@ -6,6 +6,8 @@
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReNamedElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-renamedelement),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReDescriptionElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-redescriptionelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElementPkg.gif) [CatalogElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelementpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/RecCatalog.gif) [RecCatalog](https://github.com/eclipse/capella/wiki/Metamodel-re#-reccatalog),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GroupingElementPkg.gif) [GroupingElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-groupingelementpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElementLink.gif) [CatalogElementLink](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelementlink),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElement.gif) [CatalogElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CompliancyDefinitionPkg.gif) [CompliancyDefinitionPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-compliancydefinitionpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CompliancyDefinition.gif) [CompliancyDefinition](https://github.com/eclipse/capella/wiki/Metamodel-re#-compliancydefinition)
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -18,6 +20,8 @@ Common Types:
 
 
 Common Types: 
+
+Known Sub Types: ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReDescriptionElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-redescriptionelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElementPkg.gif) [CatalogElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelementpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/RecCatalog.gif) [RecCatalog](https://github.com/eclipse/capella/wiki/Metamodel-re#-reccatalog),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GroupingElementPkg.gif) [GroupingElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-groupingelementpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElement.gif) [CatalogElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CompliancyDefinitionPkg.gif) [CompliancyDefinitionPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-compliancydefinitionpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CompliancyDefinition.gif) [CompliancyDefinition](https://github.com/eclipse/capella/wiki/Metamodel-re#-compliancydefinition)
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -37,6 +41,8 @@ Common Types:
 
 
 Common Types: 
+
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElement.gif) [CatalogElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CompliancyDefinition.gif) [CompliancyDefinition](https://github.com/eclipse/capella/wiki/Metamodel-re#-compliancydefinition)
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -58,6 +64,8 @@ Common Types:
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElementPkg.gif) [CatalogElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelementpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/RecCatalog.gif) [RecCatalog](https://github.com/eclipse/capella/wiki/Metamodel-re#-reccatalog),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GroupingElementPkg.gif) [GroupingElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-groupingelementpkg),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElement.gif) [CatalogElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelement)
+
 **Specific fields**
 
 |Reference|Type|Range|Value|
@@ -70,6 +78,8 @@ Common Types:
 
 
 Common Types: 
+
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/RecCatalog.gif) [RecCatalog](https://github.com/eclipse/capella/wiki/Metamodel-re#-reccatalog),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GroupingElementPkg.gif) [GroupingElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-groupingelementpkg)
 
 **Specific fields**
 
@@ -94,6 +104,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 
@@ -121,6 +133,8 @@ Common Types:
 Common Types: 
 
 
+
+
 **Inherited fields** *(from ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CatalogElementPkg.gif) [CatalogElementPkg](https://github.com/eclipse/capella/wiki/Metamodel-re#-catalogelementpkg),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReNamedElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-renamedelement),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReAbstractElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-reabstractelement),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReElementContainer](https://github.com/eclipse/capella/wiki/Metamodel-re#-reelementcontainer))*
 |Attribute|Type|Range|
 |--|--|--|
@@ -138,6 +152,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -164,6 +180,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -207,11 +225,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/CompliancyDefinitionPkg.gif) CompliancyDefinitionPkg
 
 
 Common Types: 
+
+
 
 **Specific fields**
 
@@ -232,6 +254,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 
 **Inherited fields** *(from ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReDescriptionElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-redescriptionelement),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReNamedElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-renamedelement),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReAbstractElement](https://github.com/eclipse/capella/wiki/Metamodel-re#-reabstractelement))*

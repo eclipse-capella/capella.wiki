@@ -6,6 +6,8 @@
 
 Common Types: 
 
+
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -49,6 +51,8 @@ Common Types:
 
 Common Types: 
 
+
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -74,6 +78,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -122,6 +128,8 @@ Common Types:
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EClass.gif) [EClass](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eclass),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EDataType.gif) [EDataType](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-edatatype),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EEnum.gif) [EEnum](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eenum)
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -153,6 +161,8 @@ Common Types:
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EEnum.gif) [EEnum](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eenum)
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -181,6 +191,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 
@@ -212,6 +224,8 @@ Common Types:
 
 Common Types: 
 
+
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -241,6 +255,8 @@ Common Types:
 
 Common Types: 
 
+
+
 **Specific fields**
 
 |Reference|Type|Range|Value|
@@ -260,6 +276,8 @@ Common Types:
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EAttribute.gif) [EAttribute](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eattribute),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EAnnotation.gif) [EAnnotation](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eannotation),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EClass.gif) [EClass](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eclass),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [EClassifier](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eclassifier),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EDataType.gif) [EDataType](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-edatatype),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EEnum.gif) [EEnum](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eenum),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EEnumLiteral.gif) [EEnumLiteral](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eenumliteral),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EFactory.gif) [EFactory](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-efactory),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ENamedElement](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-enamedelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EOperation.gif) [EOperation](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eoperation),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EPackage.gif) [EPackage](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-epackage),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EParameter.gif) [EParameter](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eparameter),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EReference.gif) [EReference](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-ereference),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [EStructuralFeature](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-estructuralfeature),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ETypedElement](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-etypedelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/ETypeParameter.gif) [ETypeParameter](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-etypeparameter)
+
 **Specific fields**
 
 |Reference|Type|Range|Value|
@@ -272,6 +290,8 @@ Common Types:
 
 
 Common Types: 
+
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EAttribute.gif) [EAttribute](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eattribute),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EClass.gif) [EClass](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eclass),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [EClassifier](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eclassifier),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EDataType.gif) [EDataType](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-edatatype),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EEnum.gif) [EEnum](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eenum),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EEnumLiteral.gif) [EEnumLiteral](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eenumliteral),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EOperation.gif) [EOperation](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eoperation),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EPackage.gif) [EPackage](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-epackage),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EParameter.gif) [EParameter](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eparameter),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EReference.gif) [EReference](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-ereference),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [EStructuralFeature](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-estructuralfeature),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ETypedElement](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-etypedelement),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/ETypeParameter.gif) [ETypeParameter](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-etypeparameter)
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -293,11 +313,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EOperation.gif) EOperation
 
 
 Common Types: 
+
+
 
 **Specific fields**
 
@@ -334,6 +358,8 @@ Common Types:
 
 Common Types: 
 
+
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -365,6 +391,8 @@ Common Types:
 
 Common Types: 
 
+
+
 **Specific fields**
 
 |Reference|Type|Range|Value|
@@ -395,6 +423,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -443,6 +473,8 @@ Common Types:
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EAttribute.gif) [EAttribute](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eattribute),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EReference.gif) [EReference](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-ereference)
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -484,6 +516,8 @@ Common Types:
 
 Common Types: 
 
+Known Sub Types: ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EAttribute.gif) [EAttribute](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eattribute),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EOperation.gif) [EOperation](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eoperation),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EParameter.gif) [EParameter](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-eparameter),![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EReference.gif) [EReference](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-ereference),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [EStructuralFeature](https://github.com/eclipse/capella/wiki/Metamodel-ecore#-estructuralfeature)
+
 **Specific fields**
 |Attribute|Type|Range|
 |--|--|--|
@@ -518,11 +552,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EBigInteger
 
 
 Common Types: 
+
+
 
 
 ---
@@ -532,11 +570,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EBooleanObject
 
 
 Common Types: 
+
+
 
 
 ---
@@ -546,11 +588,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EByteArray
 
 
 Common Types: 
+
+
 
 
 ---
@@ -560,11 +606,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EChar
 
 
 Common Types: 
+
+
 
 
 ---
@@ -574,11 +624,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EDate
 
 
 Common Types: 
+
+
 
 
 ---
@@ -588,11 +642,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EDouble
 
 
 Common Types: 
+
+
 
 
 ---
@@ -602,11 +660,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EEList
 
 
 Common Types: 
+
+
 
 
 ---
@@ -616,11 +678,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EFeatureMap
 
 
 Common Types: 
+
+
 
 
 ---
@@ -630,11 +696,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EFloat
 
 
 Common Types: 
+
+
 
 
 ---
@@ -644,11 +714,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EInt
 
 
 Common Types: 
+
+
 
 
 ---
@@ -658,11 +732,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EJavaClass
 
 
 Common Types: 
+
+
 
 
 ---
@@ -672,11 +750,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) ELong
 
 
 Common Types: 
+
+
 
 
 ---
@@ -686,11 +768,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EMap
 
 
 Common Types: 
+
+
 
 
 ---
@@ -700,11 +786,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EResourceSet
 
 
 Common Types: 
+
+
 
 
 ---
@@ -714,11 +804,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EDataType.gif) EShortObject
 
 
 Common Types: 
+
+
 
 
 ---
@@ -728,11 +822,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EStringToStringMapEntry.gif) EStringToStringMapEntry
 
 
 Common Types: 
+
+
 
 **Specific fields**
 |Attribute|Type|Range|
@@ -749,11 +847,15 @@ Common Types:
 Common Types: 
 
 
+
+
 ---
 ## ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/EGenericType.gif) EGenericType
 
 
 Common Types: 
+
+
 
 **Specific fields**
 
@@ -772,6 +874,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 **Specific fields**
 
@@ -795,6 +899,8 @@ Common Types:
 
 
 Common Types: 
+
+
 
 
 ---
