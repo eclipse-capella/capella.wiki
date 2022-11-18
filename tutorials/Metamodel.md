@@ -20,7 +20,11 @@ Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysical
 
 ## Browse Metamodels
 
-Metamodel are defined in ecore files located under plugins ending by *.gen
+See [Glossary section on the User Manual](https://github.com/eclipse/capella/wiki/User-manual#online-version)
+
+
+![ ](https://img.shields.io/badge/-NEW-green) Click onto the link belows to access to online documentation about detailled API concepts.
+
 
 | Name  | Package prefix | Java ePackage | Java eFactory |
 |---|---|---|---|
@@ -48,6 +52,7 @@ Metamodel are defined in ecore files located under plugins ending by *.gen
 [Replicable Elements](https://github.com/eclipse/capella/wiki/Metamodel-re)  | Re  | RePackage  | ReFactory  |
 [Libraries](https://github.com/eclipse/capella/wiki/Metamodel-libraries)  | libraries  | LibrariesPackage  | LibrariesFactory  |
 
+Metamodel are defined in ecore files located under plugins ending by *.gen
 ## Model Analysis
 
 [Model Analysis documentation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#advanced-queries)
