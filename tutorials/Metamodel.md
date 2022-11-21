@@ -22,7 +22,7 @@ Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysical
 
 See [Glossary section on the User Manual](https://github.com/eclipse/capella/wiki/User-manual#online-version)
 
-![ ](https://img.shields.io/badge/-NEW-green) Click onto the link belows to access to online documentation about detailled API concepts.
+Click onto the link belows to access to online documentation about detailled API concepts.
 
 > (exemple: 
 ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/LogicalFunction.gif) [LogicalFunction](https://github.com/eclipse/capella/wiki/Metamodel-la#-logicalfunction) - 
