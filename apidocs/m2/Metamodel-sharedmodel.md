@@ -11,17 +11,17 @@ Common Types: ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf
 
 **Specific fields**
 
-|Reference|Type|Range|Value|
+|Reference|Type|Range|Description|
 |--|--|--|--|
-|ownedDataPkg|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/DataPkg.gif) [DataPkg](https://github.com/eclipse/capella/wiki/Metamodel-information#-datapkg)|0..1||
-|ownedGenericPkg|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GenericPkg.gif) [GenericPkg](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel#-genericpkg)|0..1||
+|ownedDataPkg|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/DataPkg.gif) [DataPkg](https://github.com/eclipse/capella/wiki/Metamodel-information#-datapkg)|0..1|[![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.equinox.p2.ui.discovery/icons/obj16/message_info.png)](#owneddatapkg "the data packages contained in this shared package") |
+|ownedGenericPkg|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GenericPkg.gif) [GenericPkg](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel#-genericpkg)|0..1|[![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.equinox.p2.ui.discovery/icons/obj16/message_info.png)](#ownedgenericpkg "the generic packages contained in this shared package") |
 
 
 **Inherited fields** *(from ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ReuseableStructure](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-reuseablestructure),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [Structure](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-structure),![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [ModelRoot](https://github.com/eclipse/capella/wiki/Metamodel-capellamodeller#-modelroot))*
 
-|Reference|Type|Range|Value|
+|Reference|Type|Range|Description|
 |--|--|--|--|
-|ownedPropertyValuePkgs|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/PropertyValuePkg.gif) [PropertyValuePkg](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-propertyvaluepkg)|0..*||
+|ownedPropertyValuePkgs|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/PropertyValuePkg.gif) [PropertyValuePkg](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-propertyvaluepkg)|0..*|[![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.equinox.p2.ui.discovery/icons/obj16/message_info.png)](#ownedpropertyvaluepkgs "Link to packages that contain light extensions property values") |
 
 ---
 ## ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GenericPkg.gif) GenericPkg
@@ -34,17 +34,17 @@ Common Types: ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf
 
 **Specific fields**
 
-|Reference|Type|Range|Value|
+|Reference|Type|Range|Description|
 |--|--|--|--|
-|capellaElements|![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [CapellaElement](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-capellaelement)|0..*||
-|subGenericPkgs|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GenericPkg.gif) [GenericPkg](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel#-genericpkg)|0..*||
+|capellaElements|![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [CapellaElement](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-capellaelement)|0..*|[![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.equinox.p2.ui.discovery/icons/obj16/message_info.png)](#capellaelements "the Capella model elements stored directly under this package") |
+|subGenericPkgs|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/GenericPkg.gif) [GenericPkg](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel#-genericpkg)|0..*|[![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.equinox.p2.ui.discovery/icons/obj16/message_info.png)](#subgenericpkgs "sub-packages contained in this package") |
 
 
 **Inherited fields** *(from ![](https://raw.githubusercontent.com/kchobantonov/org.eclipse.emf/master/plugins/org.eclipse.emf.ecore.edit/icons/full/obj16/EClass.gif) [Structure](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-structure))*
 
-|Reference|Type|Range|Value|
+|Reference|Type|Range|Description|
 |--|--|--|--|
-|ownedPropertyValuePkgs|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/PropertyValuePkg.gif) [PropertyValuePkg](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-propertyvaluepkg)|0..*||
+|ownedPropertyValuePkgs|![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/PropertyValuePkg.gif) [PropertyValuePkg](https://github.com/eclipse/capella/wiki/Metamodel-capellacore#-propertyvaluepkg)|0..*|[![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.equinox.p2.ui.discovery/icons/obj16/message_info.png)](#ownedpropertyvaluepkgs "Link to packages that contain light extensions property values") |
 
 ---
 
