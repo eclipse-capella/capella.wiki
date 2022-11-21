@@ -22,35 +22,38 @@ Using **Pa**Factory, you will have access to `PaFactory.eINSTANCE.createPhysical
 
 See [Glossary section on the User Manual](https://github.com/eclipse/capella/wiki/User-manual#online-version)
 
-
 ![ ](https://img.shields.io/badge/-NEW-green) Click onto the link belows to access to online documentation about detailled API concepts.
 
+> (exemple: 
+![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/LogicalFunction.gif) [LogicalFunction](https://github.com/eclipse/capella/wiki/Metamodel-la#-logicalfunction) - 
+![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/PhysicalComponent.gif) [PhysicalComponent](https://github.com/eclipse/capella/wiki/Metamodel-pa#-physicalcomponent) - 
+![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/Class.gif) [Class](https://github.com/eclipse/capella/wiki/Metamodel-information#-class) - ![](https://raw.githubusercontent.com/eclipse/capella/master/core/plugins/org.polarsys.capella.core.data.res.edit/icons/full/obj16/StateMachine.gif) [StateMachine](https://github.com/eclipse/capella/wiki/Metamodel-capellacommon#-statemachine))
 
 | Name  | Package prefix | Java ePackage | Java eFactory |
 |---|---|---|---|
-[Capella Modeller](https://github.com/eclipse/capella/wiki/Metamodel-capellamodeller)  | capellamodeller  | CapellamodellerPackage | CapellamodellerFactory |
-[Capella Core](https://github.com/eclipse/capella/wiki/Metamodel-capellacore)  | capellacore  | CapellacorePackage  | CapellacoreFactory |
-[Capella Common](https://github.com/eclipse/capella/wiki/Metamodel-capellacommon)  | capellacommon  | CapellacommonPackage  | CapellacommonFactory |
-[Composite Structure](https://github.com/eclipse/capella/wiki/Metamodel-cs)  | cs  | CsPackage  | CsFactory |
-[Operational Analysis](https://github.com/eclipse/capella/wiki/Metamodel-oa)  | oa  | OaPackage  | OaFactory |
-[System Analysis](https://github.com/eclipse/capella/wiki/Metamodel-ctx)  | ctx  | CtxPackage  | CtxFactory |
-[Logical Architecture](https://github.com/eclipse/capella/wiki/Metamodel-la)  | la  | LaPackage  | LaFactory |
-[Physical Architecture](https://github.com/eclipse/capella/wiki/Metamodel-pa)  | pa  | PaPackage  | PaFactory |
-[Deployment](https://github.com/eclipse/capella/wiki/Metamodel-deployment)  | deployment  | DeploymentPackage  | DeploymentFactory  |
-[EPBS](https://github.com/eclipse/capella/wiki/Metamodel-epbs)  | epbs  | EpbsPackage  | EpbsFactory  |
-[Functional Analysis](https://github.com/eclipse/capella/wiki/Metamodel-fa)  | fa  | FaPackage  | FaFactory  |
-[Shared Model](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel)  | sharedmodel  | SharedmodelPackage  | SharedmodelFactory  |
-[Requirement](https://github.com/eclipse/capella/wiki/Metamodel-requirement)  | requirement  | RequirementPackage  | RequirementFactory  |
-[Interaction](https://github.com/eclipse/capella/wiki/Metamodel-interaction)  | interaction  | InteractionPackage  | InteractionFactory  |
-[Information](https://github.com/eclipse/capella/wiki/Metamodel-information)  | information  | InformationPackage  | InformationFactory  |
-[Communication](https://github.com/eclipse/capella/wiki/Metamodel-communication)  | communication  | CommunicationPackage  | CommunicationFactory  |
-[Data Type](https://github.com/eclipse/capella/wiki/Metamodel-datatype)  | datatype  | DatatypePackage  | DatatypeFactory  |
-[Data Value](https://github.com/eclipse/capella/wiki/Metamodel-datavalue)  | datavalue  | DatavaluePackage  | DatavalueFactory  |
-[Modelling Core](https://github.com/eclipse/capella/wiki/Metamodel-modellingcore)  | modellingcore  | ModellingcorePackage  | ModellingcoreFactory  |
-[Behavior](https://github.com/eclipse/capella/wiki/Metamodel-behavior)  | behavior  | BehaviorPackage  | BehaviorFactory  |
-[Activity](https://github.com/eclipse/capella/wiki/Metamodel-activity)  | activity  | ActivityPackage  | ActivityFactory  |
-[Replicable Elements](https://github.com/eclipse/capella/wiki/Metamodel-re)  | Re  | RePackage  | ReFactory  |
-[Libraries](https://github.com/eclipse/capella/wiki/Metamodel-libraries)  | libraries  | LibrariesPackage  | LibrariesFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Capella Modeller](https://github.com/eclipse/capella/wiki/Metamodel-capellamodeller)  | capellamodeller  | CapellamodellerPackage | CapellamodellerFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Capella Core](https://github.com/eclipse/capella/wiki/Metamodel-capellacore)  | capellacore  | CapellacorePackage  | CapellacoreFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Capella Common](https://github.com/eclipse/capella/wiki/Metamodel-capellacommon)  | capellacommon  | CapellacommonPackage  | CapellacommonFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Composite Structure](https://github.com/eclipse/capella/wiki/Metamodel-cs)  | cs  | CsPackage  | CsFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Operational Analysis](https://github.com/eclipse/capella/wiki/Metamodel-oa)  | oa  | OaPackage  | OaFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [System Analysis](https://github.com/eclipse/capella/wiki/Metamodel-ctx)  | ctx  | CtxPackage  | CtxFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Logical Architecture](https://github.com/eclipse/capella/wiki/Metamodel-la)  | la  | LaPackage  | LaFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Physical Architecture](https://github.com/eclipse/capella/wiki/Metamodel-pa)  | pa  | PaPackage  | PaFactory |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Deployment](https://github.com/eclipse/capella/wiki/Metamodel-deployment)  | deployment  | DeploymentPackage  | DeploymentFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [EPBS](https://github.com/eclipse/capella/wiki/Metamodel-epbs)  | epbs  | EpbsPackage  | EpbsFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Functional Analysis](https://github.com/eclipse/capella/wiki/Metamodel-fa)  | fa  | FaPackage  | FaFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Shared Model](https://github.com/eclipse/capella/wiki/Metamodel-sharedmodel)  | sharedmodel  | SharedmodelPackage  | SharedmodelFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Requirement](https://github.com/eclipse/capella/wiki/Metamodel-requirement)  | requirement  | RequirementPackage  | RequirementFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Interaction](https://github.com/eclipse/capella/wiki/Metamodel-interaction)  | interaction  | InteractionPackage  | InteractionFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Information](https://github.com/eclipse/capella/wiki/Metamodel-information)  | information  | InformationPackage  | InformationFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Communication](https://github.com/eclipse/capella/wiki/Metamodel-communication)  | communication  | CommunicationPackage  | CommunicationFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Data Type](https://github.com/eclipse/capella/wiki/Metamodel-datatype)  | datatype  | DatatypePackage  | DatatypeFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Data Value](https://github.com/eclipse/capella/wiki/Metamodel-datavalue)  | datavalue  | DatavaluePackage  | DatavalueFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Modelling Core](https://github.com/eclipse/capella/wiki/Metamodel-modellingcore)  | modellingcore  | ModellingcorePackage  | ModellingcoreFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Behavior](https://github.com/eclipse/capella/wiki/Metamodel-behavior)  | behavior  | BehaviorPackage  | BehaviorFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Activity](https://github.com/eclipse/capella/wiki/Metamodel-activity)  | activity  | ActivityPackage  | ActivityFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Replicable Elements](https://github.com/eclipse/capella/wiki/Metamodel-re)  | Re  | RePackage  | ReFactory  |
+![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Libraries](https://github.com/eclipse/capella/wiki/Metamodel-libraries)  | libraries  | LibrariesPackage  | LibrariesFactory  |
 
 Metamodel are defined in ecore files located under plugins ending by *.gen
 ## Model Analysis
