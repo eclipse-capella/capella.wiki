@@ -16,13 +16,19 @@ Multiple Component Exchanges/ Physical Links for the same pins/ports are support
 
 New filters are provided in both Project Explorer tree and commit history view to reduce the size and complexity of displayed elements:
 
-Physical Path
-Functional Chain
-Operational Process
-Communication Links (HIDDEN BY DEFAULT, like interface use etc ...)
-Functional Exchange Categories
-Component Exchange Categories
-Physical Link Categories
+* Physical Path
+* Functional Chain
+* Operational Process
+* Communication Links (HIDDEN BY DEFAULT, like interface use etc ...)
+* Functional Exchange Categories
+* Component Exchange Categories
+* Physical Link Categories
+
+### Tree Filters are now consistent across the views 
+
+The semantic filters available on Trees (Transition wizard, Project Explorer, Commit History, REC/RPL), are now commonalized and available everywhere. (including the other diffmerge uses like model comparisons, Transition, REC/RPL, Requirement viewpoint, Project Explorer and Commit History)
+
+Actors, Capabilities, Components, Data, Deployment Links, Exchange Items, Allocations (Function, Functional Exchanges, Component Exchanges), Functions, Generalizations, Interfaces, Property Values, Modes / States, Viewpoint elements.
 
 ### New diagram filters to display FE with Exchange Item label in xAB diagram as in xDFB Diagram
 ![image](https://user-images.githubusercontent.com/34767327/205005806-3d2d135b-78dc-403f-a680-d0aa663a6a35.png)
