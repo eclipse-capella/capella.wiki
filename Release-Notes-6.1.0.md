@@ -27,12 +27,11 @@ Physical Link Categories
 ### New diagram filters to display FE with Exchange Item label in xAB diagram as in xDFB Diagram
 ![image](https://user-images.githubusercontent.com/34767327/205005806-3d2d135b-78dc-403f-a680-d0aa663a6a35.png)
 
-Functional Exchange looping on the same function
+### Functional Exchange looping on the same function
 
 A new validation rule DCOM_23 has been added to identify Functional Exchanges that are created on the same Function and loops on it, and some quickfixes to fix the model.
 
 ![image](https://user-images.githubusercontent.com/34767327/205005859-b154324d-199a-4067-a42f-fcaaf6f65ed0.png)
-
 
 ### Semantic Browser improvement to show external references (Scenario or Functional Chain) for quick analysis & access
 
