@@ -11,6 +11,8 @@ From Capella 6.1, Physical Links can be created between two ports on the same No
 
 Multiple Component Exchanges/ Physical Links for the same pins/ports are supported now.
 
+![image](https://user-images.githubusercontent.com/34767327/205049489-5598c10a-6c52-4ce1-8d75-9becad28a49f.png)
+
 
 ### New filters in Capella Project Explorer
 
