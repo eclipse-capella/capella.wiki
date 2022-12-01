@@ -30,6 +30,10 @@ The semantic filters available on Trees (Transition wizard, Project Explorer, Co
 
 Actors, Capabilities, Components, Data, Deployment Links, Exchange Items, Allocations (Function, Functional Exchanges, Component Exchanges), Functions, Generalizations, Interfaces, Property Values, Modes / States, Viewpoint elements.
 
+![image](https://user-images.githubusercontent.com/34767327/205047737-2226fe17-44a6-4af6-8212-168a9b669441.png)
+![image](https://user-images.githubusercontent.com/34767327/205047795-634ac739-ad90-461f-9c8d-a45a231be8aa.png)
+
+
 ### New diagram filters to display FE with Exchange Item label in xAB diagram as in xDFB Diagram
 ![image](https://user-images.githubusercontent.com/34767327/205005806-3d2d135b-78dc-403f-a680-d0aa663a6a35.png)
 
@@ -38,6 +42,16 @@ Actors, Capabilities, Components, Data, Deployment Links, Exchange Items, Alloca
 A new validation rule DCOM_23 has been added to identify Functional Exchanges that are created on the same Function and loops on it, and some quickfixes to fix the model.
 
 ![image](https://user-images.githubusercontent.com/34767327/205005859-b154324d-199a-4067-a42f-fcaaf6f65ed0.png)
+
+### Scenario initialization: EIs of Functional Chain/Operational Process Involvement links are propagated to convoyed EIs of generated Sequence Messages
+
+Transition of Functional Chain/Operation Process to Functional/Operational Activity Scenario Initialization initialize exchange items convoyed EIs by generated Sequence Messages
+
+from those referenced in original Functional Chain/Operational Process Involvement links.
+
+![image](https://user-images.githubusercontent.com/34767327/205048231-d1ab5469-a7fd-4d8d-a507-71e50eda8f09.png)
+
+A new validation rule DCOM_24 (warning) detects upper Sequence Messages with no convoyed EI compared to invoked FE/CE/Interaction/CM with some EIs, and a quickfix to edit it or synchronise it with all EIs.
 
 ### Semantic Browser improvement to show external references (Scenario or Functional Chain) for quick analysis & access
 
