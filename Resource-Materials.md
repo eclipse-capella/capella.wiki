@@ -1,3 +1,13 @@
+## Colors
+
+| Color | Hexadecimal | Image |
+|--- | --- | --- |
+| Capella Main | `#726BA6` | ![Capella ](https://img.shields.io/badge/-%23726BA6-726BA6?style=flat-square) |
+| Capella Dark | `#262057` | ![capella_library](https://img.shields.io/badge/-%23262057-262057?style=flat-square) |
+| Capella Light | `#A39FBE` | ![Capella Light](https://img.shields.io/badge/-%23A39FBE-A39FBE?style=flat-square) |
+
+## Icons
+
 | Filename | Image |
 |--- | --- |
 | Files | ![capella_project](https://raw.githubusercontent.com/eclipse/capella/dc40e3775c64e70c289ef6ea1f31e841de12ef11/core/plugins/org.polarsys.capella.core.platform.sirius.ui.project/icons/capella_project.png) ![capella_library](https://raw.githubusercontent.com/eclipse/capella/dc40e3775c64e70c289ef6ea1f31e841de12ef11/core/plugins/org.polarsys.capella.core.libraries.ui/icons/full/etool16/capella_library.png) ![CapellamodellerModelFile](https://raw.githubusercontent.com/eclipse/capella/409a90c4a2ed6c9c355badee0d068c32ec47f195/core/plugins/org.polarsys.capella.core.data.res.editor/icons/full/obj16/CapellamodellerModelFile.gif) ![MetadataModelFile](https://raw.githubusercontent.com/eclipse/kitalpha/master/architecture%20description/metadata/plugins/org.polarsys.kitalpha.ad.metadata.model.editor/icons/full/obj16/MetadataModelFile.gif) ![SessionResourceFile](https://raw.githubusercontent.com/pcdavid/org.eclipse.sirius/master/plugins/org.eclipse.sirius.ui/icons/obj16/SessionResourceFile.gif) ![Sirius](https://raw.githubusercontent.com/pcdavid/org.eclipse.sirius/master/plugins/org.eclipse.sirius.ui/icons/obj16/ViewpointSpecificationFile.gif) ![Sirius](https://raw.githubusercontent.com/pcdavid/org.eclipse.sirius/master/plugins/org.eclipse.sirius.ui/icons/obj16/ViewpointSpecificationProject.gif)|
