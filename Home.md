@@ -30,7 +30,7 @@
 * [Developers Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev)
 * [Sonar](https://sonarcloud.io/dashboard?id=eclipse_capella)
 * [Eclipse project page](https://projects.eclipse.org/projects/polarsys.capella)
-* [Communication Materials (colors, icons)](https://github.com/eclipse/capella/wiki/Resource-Materials)
+* [Communication Materials (colors, icons, logos)](https://github.com/eclipse/capella/wiki/Resource-Materials)
 
 ### :seedling: Extends Capella
 * [Development Environment](https://github.com/eclipse/capella/wiki/Development-Environment)
