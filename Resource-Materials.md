@@ -5,6 +5,9 @@
 | Capella Main | `#726BA6` | ![Capella ](https://img.shields.io/badge/-%23726BA6-726BA6?style=flat-square) |
 | Capella Dark | `#262057` | ![capella_library](https://img.shields.io/badge/-%23262057-262057?style=flat-square) |
 | Capella Light | `#A39FBE` | ![Capella Light](https://img.shields.io/badge/-%23A39FBE-A39FBE?style=flat-square) |
+| Saturated Main | `#7369BC` | ![Capella ](https://img.shields.io/badge/-%237369BC-7369BC?style=flat-square) |
+| Saturated Dark | `#382F7F` | ![capella_library](https://img.shields.io/badge/-%23382F7F-382F7F?style=flat-square) |
+| Saturated Light | `#ADA5E4` | ![Capella Light](https://img.shields.io/badge/-%23ADA5E4-ADA5E4?style=flat-square) |
 
 ## Icons
 
