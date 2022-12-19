@@ -8,6 +8,13 @@
 | Saturated Main | `#7369BC` | ![Capella ](https://img.shields.io/badge/-%237369BC-7369BC?style=flat-square) |
 | Saturated Dark | `#382F7F` | ![capella_library](https://img.shields.io/badge/-%23382F7F-382F7F?style=flat-square) |
 | Saturated Light | `#ADA5E4` | ![Capella Light](https://img.shields.io/badge/-%23ADA5E4-ADA5E4?style=flat-square) |
+| Activity | `#F7DA74` `#FFFFC5`| ![](https://img.shields.io/badge/-%23F7DA74-F7DA74?style=flat-square) ![](https://img.shields.io/badge/-%23FFFFC5-FFFFC5?style=flat-square) |
+| Function | `#C5FFA6` | ![](https://img.shields.io/badge/-%23C5FFA6-C5FFA6?style=flat-square) |
+| Role | `#CBAEC8` | ![](https://img.shields.io/badge/-%23CBAEC8-CBAEC8?style=flat-square)  |
+| Component | `#96B1DA` `#C3E6FF`| ![](https://img.shields.io/badge/-%2396B1DA-96B1DA?style=flat-square) ![](https://img.shields.io/badge/-%23C3E6FF-C3E6FF?style=flat-square) |
+| Actor | `#C6E6FF` `#DAFDFF`| ![](https://img.shields.io/badge/-%23C6E6FF-C6E6FF?style=flat-square) ![](https://img.shields.io/badge/-%23DAFDFF-DAFDFF?style=flat-square) |
+| Node | `#FFFCB7` `#FFFFDC`| ![](https://img.shields.io/badge/-%23FFFCB7-FFFCB7?style=flat-square) ![](https://img.shields.io/badge/-%23FFFFDC-FFFFDC?style=flat-square) |
+| ConfigurationItem | `#F2EEE1` | ![](https://img.shields.io/badge/-%23F2EEE1-F2EEE1?style=flat-square) | ![](https://img.shields.io/badge/-%23000000-000000?style=flat-square) | ![](https://img.shields.io/badge/-%23000000-000000?style=flat-square) |
 
 ## Icons
 
