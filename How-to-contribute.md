@@ -16,13 +16,11 @@ To sign the Eclipse ECA you need to:
 If you don’t, you need to [register](https://accounts.eclipse.org/user/register).
   * [Login to sign ECA](https://accounts.eclipse.org/user/login?destination=user/eca), select the “Contributor License Agreement” tab.
 * Add your github username in your Eclipse Foundation account settings. Log in it to Eclipse and go to account settings.
-* "Sign-off" your commits. Mail used in your commit shall be the same than your Eclipse Account and your GitHub account
 
-Every commit you make in your patch or pull request MUST be "signed off".
 For more details, you can read the [eclipse contribution guide](https://wiki.eclipse.org/Development_Resources/Contributing_via_Git).
 
 **In Github Settings:**
-* Email : Uncheck `Keep my email addresses private` as Github will replace sometimes your Author email with an "users.noreply.github.com" one, which are not compliant with Signed-off.
+* Email : Uncheck `Keep my email addresses private` as Github will replace sometimes your Author email with an "users.noreply.github.com" one, which are not compliant.
 
 ## Contact
 Use [Mattermost Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev) to contact developpers
