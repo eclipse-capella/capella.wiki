@@ -76,6 +76,24 @@ if "Navigate to related diagrams on double click" preference in Capella/Diagram 
 
 From Capella 6.1, a new right click contextual menu "Show in Properties dialog" is available to open related Properties as a dialog on all cases.
 
+### Outline view available in default Capella perspective
+
+From Capella 6.1, default Capella perspective includes Outline view to ease and faster navigation in big diagrams. 
+
+![image](https://user-images.githubusercontent.com/34767327/213450846-ce955899-7443-4d23-90bd-d0b0572de496.png)
+
+This Outline is also compatible on Linux and Mac OS (regression fixed), and with better performance.
+
+Notes:
+
+* an Eclipse parameter is also available in case of performance issues on big models in order to remove by default this Outline view in all Capella clients.
+* Legacy Fast Linker view is removed from Capella Perspective by default, but still available in Eclipse views enabling its capability in through Preferences (Window/Preferences-General/Capabilities-Capella Tools/Fast Linker).
+
+The context menu in the outline tab was improved to be consistent with the ones available in all other Capella views (eg Project Explorer, Diagram Editor, ...):
+
+Now the user can use functionalities like Show in Semantic Browser, Copy or Delete by right-clicking on the element directly in the outline tab.
+
+![image](https://user-images.githubusercontent.com/34767327/213451006-76f9b76f-8672-418f-b383-2293f9750746.png)
 
 ### Display the last modification date of a diagram in a Title Block
 
@@ -90,10 +108,5 @@ The date format can be customized from the "Preference menu > Capella > Diagram"
 ![image](https://user-images.githubusercontent.com/34767327/205006348-056df9ab-391d-42ec-8443-deb2aa124864.png)
 
 ![image](https://user-images.githubusercontent.com/34767327/205006172-418eb65d-4f6d-4b1e-a625-bfc68127eb7d.png)
-
-
-
-From Capella 6.1, a new right click contextual menu "Show in Properties dialog" is available to open related Properties as a dialog on all cases.
-
 
 
