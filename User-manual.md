@@ -25,6 +25,7 @@ User manual is available by installing Capella:
           * [Semantic Browser](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Semantic_Browser)
           * [No backward compatibility](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#No_backward_compatibility)
         * [Raw API changes from 5.2.0 to 6.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Raw_API_changes_from_5.2.0_to_6.0.0)
+        * [Raw API changes from 6.0.0 to 6.1.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Raw_API_changes_from_6.0.0_to_6.1.0)
       * [Capella 1.4.x to 5.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Major_changes)
           * [Migration to Eclipse 2020-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.4.x_to_5.x.mediawiki#Migration_to_Eclipse_2020-06)
