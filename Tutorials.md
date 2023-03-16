@@ -1,4 +1,4 @@
-| Tutorial |      Description     |
+| Tutorials |      Description     |
 |----------|-------------|
 | 🎪 [Development Tutorials](https://github.com/eclipse/capella-studio/wiki/tutorials) | See development tutorials. |
 
@@ -11,4 +11,5 @@
 | 💎 [Ruby scripts](https://github.com/eclipse/capella/wiki/Ruby-scripts) | See samples for Ruby scripts. [1]|
 
 [1] Capella integrated scripts, add scripts on Capella UI and requires a Capella installed.
+
 [2] Pure commandline scripts, Doesn't requires Capella
