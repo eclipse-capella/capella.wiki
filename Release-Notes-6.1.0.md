@@ -3,8 +3,6 @@
 🪐 This release is not yet available. You can download a release candidate in the [Releases section](https://github.com/eclipse/capella/releases)
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/35?closed=1)
 
-# What's new
-
 ## Creation of Physical Links and Component Exchanges on same component
 
 From Capella 6.1, Physical Links can be created between two ports on the same Node and also between a port and the container component through related palette tool, same for Components exchanges.
