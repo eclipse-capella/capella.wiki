@@ -10,6 +10,5 @@
 | 🎵 [Groovy/Java scripts](https://github.com/eclipse/capella-tools/wiki#groovy-for-capella) | See samples for Groovy/Java scripts. [2]|
 | 💎 [Ruby scripts](https://github.com/eclipse/capella/wiki/Ruby-scripts) | See samples for Ruby scripts. [1]|
 
-[1] Capella integrated scripts, add scripts on Capella UI and requires a Capella installed.
-
-[2] Pure commandline scripts, Doesn't requires Capella
+[1] Pure commandline scripts, Doesn't requires Capella
+[2] Capella integrated scripts, add scripts on Capella UI and requires a Capella installed.
