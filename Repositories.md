@@ -30,7 +30,7 @@ The project maintains the following source code repositories:
 |[Deferred Merge](https://github.com/eclipse/capella-deferred-merge)| [📥](https://github.com/eclipse/capella-deferred-merge/releases)| [🔎](https://github.com/eclipse/capella-deferred-merge/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-deferred-merge)
 |[VPMS](https://github.com/eclipse/capella-vpms)| [📥](https://github.com/eclipse/capella-vpms/releases)| [🔎](https://github.com/eclipse/capella-vpms/issues)| |
 |[Basic VP](https://github.com/eclipse/capella-basic-vp)| [📥](https://github.com/eclipse/capella-basic-vp/releases)| [🔎](https://github.com/eclipse/capella-basic-vp/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/dashboard?id=eclipse_capella-basic-vp)| 
-|[Groovy](https://github.com/eclipse/capella-tools)| [📥](https://github.com/eclipse/capella-tools/releases)| [🔎](https://github.com/eclipse/capella-tools/issues)| |
+|[Groovy/Java Scripts](https://github.com/eclipse/capella-tools)| [📥](https://github.com/eclipse/capella-tools/releases)| [🔎](https://github.com/eclipse/capella-tools/issues)| |
 
 ### Inactive / Deprecated
 | Project | Download | Bug Tracker | Sonar |
