@@ -1,4 +1,4 @@
-[![ ](https://img.shields.io/badge/🌞%20release-5.2-green)](https://github.com/eclipse/capella/releases/tag/v5.2.0) [![ ](https://img.shields.io/badge/🌞%20release-6.0-green)](https://github.com/eclipse/capella/releases/tag/v6.0.0) [![ ](https://img.shields.io/badge/🌱%20stable-6.1-yellow)](https://github.com/eclipse/capella/releases) [![ ](https://img.shields.io/badge/🌱%20nightly-6.1-orange)](https://download.eclipse.org/capella/core/products/nightly/master/)
+[![ ](https://img.shields.io/badge/🌞%20release-5.2-green)](https://github.com/eclipse/capella/releases/tag/v5.2.0) [![ ](https://img.shields.io/badge/🌞%20release-6.1-green)](https://github.com/eclipse/capella/releases/tag/v6.1.0) [![ ](https://img.shields.io/badge/🌱%20stable-7.0-yellow)](https://github.com/eclipse/capella/releases) [![ ](https://img.shields.io/badge/🌱%20nightly-7.0-orange)](https://download.eclipse.org/capella/core/products/nightly/master/)
 
 ### :cherry_blossom: Information
 * [Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/01.%20Overview/1.1.%20Introduction%20to%20Capella.mediawiki)
