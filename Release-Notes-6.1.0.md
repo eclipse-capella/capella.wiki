@@ -2,6 +2,72 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/35?closed=1)
 
+## Display the last modification date of a diagram in a Title Block
+
+Adding a Title Block in a Capella diagram will provide information related to the name of the diagram, last modification date, summary and description.
+
+The last modification date is available as an AQL query that you can reuse or custom through preferences.
+
+![image](https://user-images.githubusercontent.com/34767327/205006307-62c26584-1799-4c62-92e6-215b8480c22d.png)
+
+The date format can be customized from the "Preference menu > Capella > Diagram".
+
+![image](https://user-images.githubusercontent.com/34767327/205006348-056df9ab-391d-42ec-8443-deb2aa124864.png)
+
+![image](https://user-images.githubusercontent.com/34767327/205006172-418eb65d-4f6d-4b1e-a625-bfc68127eb7d.png)
+
+
+## Improvement of Diagram Layout Copy-Paste 
+
+Extended capability of copying and pasting format to cover individual selection. 
+Previously, the copying and pasting of format was performed on a global level without the option to choose specific elements.
+
+This has changed and the capability has been extended to allow users to style only the selected model elements, by using the 'Edit' item from the contextual menu or using upper Diagram toolbar.
+
+Applying the paste format on that selection will not impact the others, providing the ability to the user to edit elements individually and master impacts, rather than being limited to a global edit and manual arrangements.
+
+![image](https://user-images.githubusercontent.com/34767327/225617064-17037299-b87d-48a3-afd7-34bdbfd49b4f.png)
+
+## The paste format function has been updated to allow relative positioning of elements
+
+The functionality of pasting the format offered the ability to edit the elements based on the copied style, but in an absolute mode, meaning that the new coordinates of the target would be the same as the coordinates from the source.
+
+Now it is possible for the user to choose between two types of pasting, Similar locations in absolute coordinates and Optimized locations by group. This choice is made from the following window:
+
+![image](https://user-images.githubusercontent.com/34767327/225617136-c8fb46cf-b666-4f3b-b5e5-55317cb5b7c6.png)
+
+
+To exemplify the layout pasting we will consider a simple example. The first image below represents the source layout, meaning the one that from which we will copy the layout and the second image represents the target layout, the one where we will paste the copied layout.
+
+![image](https://user-images.githubusercontent.com/34767327/225617217-f66296ac-31d2-4fa9-a8e6-de6cace25afd.png)
+
+We copied 'Remote Control SW' Component and the functions inside it.
+
+The option Similar locations in absolute coordinates corresponds to the previous implementation. The elements are positioned at the same coordinates as in the source layout, as seen below and a scroll bar appears on the parent element 'Passenger Remote Control'.
+
+![image](https://user-images.githubusercontent.com/34767327/225617313-d3dac33a-f642-4f51-b1b9-f375578be5cc.png)
+
+The second option, Optimized locations by group, applies the layout relative to the current positions of the selected elements in the target layout, as seen below.
+
+![image](https://user-images.githubusercontent.com/34767327/225617404-c50448aa-8335-414a-a57c-8093103015aa.png)
+
+Relative positioning of elements facilitates also the REC/RPL mechanism to instantiate a selection multiple times, but keeping the relative position of the RPL.
+
+We will illustrate a simple case, with only one REPLICA: 
+
+Before pasting the format, the diagram in which is inserted a replica is looking like below: 
+
+![image](https://user-images.githubusercontent.com/34767327/225617456-3610b28e-febd-4006-af5e-9d7ab08bcc77.png)
+
+
+After pasting using 'Similar locations in absolute coordinates', the previous created layout in the diagram is broken. The rearranging becomes even harder when there are multiple instances.
+
+![image](https://user-images.githubusercontent.com/34767327/225617501-0bc84467-d821-471c-856d-259138206ed0.png)
+
+Pasting using 'optimized locations by group' mode resolve this issue, because the relative positions are kept.
+
+![image](https://user-images.githubusercontent.com/34767327/225617540-f11271aa-45a0-49f8-8767-81f39d0c0ec9.png)
+
 ## Creation of Physical Links and Component Exchanges on same component
 
 From Capella 6.1, Physical Links can be created between two ports on the same Node and also between a port and the container component through related palette tool, same for Components exchanges.
@@ -143,72 +209,6 @@ It displays errors specific to each compromised hyperlink separately and the qui
 
 
 Note: form 6.1, **I_47 ** have been also improved with a new quickfix "Remove missing image from rich text description" to be manage missing image, like hyperlinks.
-
-## Display the last modification date of a diagram in a Title Block
-
-Adding a Title Block in a Capella diagram will provide information related to the name of the diagram, last modification date, summary and description.
-
-The last modification date is available as an AQL query that you can reuse or custom through preferences.
-
-![image](https://user-images.githubusercontent.com/34767327/205006307-62c26584-1799-4c62-92e6-215b8480c22d.png)
-
-The date format can be customized from the "Preference menu > Capella > Diagram".
-
-![image](https://user-images.githubusercontent.com/34767327/205006348-056df9ab-391d-42ec-8443-deb2aa124864.png)
-
-![image](https://user-images.githubusercontent.com/34767327/205006172-418eb65d-4f6d-4b1e-a625-bfc68127eb7d.png)
-
-
-## Improvement of Diagram Layout Copy-Paste 
-
-Extended capability of copying and pasting format to cover individual selection. 
-Previously, the copying and pasting of format was performed on a global level without the option to choose specific elements.
-
-This has changed and the capability has been extended to allow users to style only the selected model elements, by using the 'Edit' item from the contextual menu or using upper Diagram toolbar.
-
-Applying the paste format on that selection will not impact the others, providing the ability to the user to edit elements individually and master impacts, rather than being limited to a global edit and manual arrangements.
-
-![image](https://user-images.githubusercontent.com/34767327/225617064-17037299-b87d-48a3-afd7-34bdbfd49b4f.png)
-
-## The paste format function has been updated to allow relative positioning of elements
-
-The functionality of pasting the format offered the ability to edit the elements based on the copied style, but in an absolute mode, meaning that the new coordinates of the target would be the same as the coordinates from the source.
-
-Now it is possible for the user to choose between two types of pasting, Similar locations in absolute coordinates and Optimized locations by group. This choice is made from the following window:
-
-![image](https://user-images.githubusercontent.com/34767327/225617136-c8fb46cf-b666-4f3b-b5e5-55317cb5b7c6.png)
-
-
-To exemplify the layout pasting we will consider a simple example. The first image below represents the source layout, meaning the one that from which we will copy the layout and the second image represents the target layout, the one where we will paste the copied layout.
-
-![image](https://user-images.githubusercontent.com/34767327/225617217-f66296ac-31d2-4fa9-a8e6-de6cace25afd.png)
-
-We copied 'Remote Control SW' Component and the functions inside it.
-
-The option Similar locations in absolute coordinates corresponds to the previous implementation. The elements are positioned at the same coordinates as in the source layout, as seen below and a scroll bar appears on the parent element 'Passenger Remote Control'.
-
-![image](https://user-images.githubusercontent.com/34767327/225617313-d3dac33a-f642-4f51-b1b9-f375578be5cc.png)
-
-The second option, Optimized locations by group, applies the layout relative to the current positions of the selected elements in the target layout, as seen below.
-
-![image](https://user-images.githubusercontent.com/34767327/225617404-c50448aa-8335-414a-a57c-8093103015aa.png)
-
-Relative positioning of elements facilitates also the REC/RPL mechanism to instantiate a selection multiple times, but keeping the relative position of the RPL.
-
-We will illustrate a simple case, with only one REPLICA: 
-
-Before pasting the format, the diagram in which is inserted a replica is looking like below: 
-
-![image](https://user-images.githubusercontent.com/34767327/225617456-3610b28e-febd-4006-af5e-9d7ab08bcc77.png)
-
-
-After pasting using 'Similar locations in absolute coordinates', the previous created layout in the diagram is broken. The rearranging becomes even harder when there are multiple instances.
-
-![image](https://user-images.githubusercontent.com/34767327/225617501-0bc84467-d821-471c-856d-259138206ed0.png)
-
-Pasting using 'optimized locations by group' mode resolve this issue, because the relative positions are kept.
-
-![image](https://user-images.githubusercontent.com/34767327/225617540-f11271aa-45a0-49f8-8767-81f39d0c0ec9.png)
 
 ## Select all elements involved in a specific REC or RPL
 
