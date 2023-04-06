@@ -2,6 +2,30 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/35?closed=1)
 
+### Table of content
+
+* [Display the last modification date of a diagram in a Title Block](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#display-the-last-modification-date-of-a-diagram-in-a-title-block)
+* [Improvement of Diagram Layout Copy-Paste](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#improvement-of-diagram-layout-copy-paste)
+* [The paste format function has been updated to allow relative positioning of elements](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#the-paste-format-function-has-been-updated-to-allow-relative-positioning-of-elements)
+* [Creation of Physical Links and Component Exchanges on same component](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#creation-of-physical-links-and-component-exchanges-on-same-component)
+* [New filters in Capella Project Explorer](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#new-filters-in-capella-project-explorer)
+* [Tree Filters are now consistent across the views](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#tree-filters-are-now-consistent-across-the-views)
+* [New diagram filters to display FE with Exchange Item label in xAB diagram as in xDFB Diagram](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#new-diagram-filters-to-display-fe-with-exchange-item-label-in-xab-diagram-as-in-xdfb-diagram)
+* [Functional Exchange looping on the same function](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#functional-exchange-looping-on-the-same-function)
+* [Scenario initialization: EIs of Functional Chain/Operational Process Involvement links are propagated to convoyed EIs of generated Sequence Messages](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#scenario-initialization-eis-of-functional-chainoperational-process-involvement-links-are-propagated-to-convoyed-eis-of-generated-sequence-messages)
+* [Semantic Browser improvement to show external references (Scenario or Functional Chain) for quick analysis & access](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#semantic-browser-improvement-to-show-external-references-scenario-or-functional-chain-for-quick-analysis--access)
+* [Quick access to open/create Diagram by double clicking on Scenarios & its Interaction Use or Functional Chain & its Functional Chain Reference or Operational Process or Physical Path](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#quick-access-to-opencreate-diagram-by-double-clicking-on-scenarios--its-interaction-use-or-functional-chain--its-functional-chain-reference-or-operational-process-or-physical-path)
+* [Outline view available in default Capella perspective](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#outline-view-available-in-default-capella-perspective)
+* [Expert tab and Semantic tab in Properties Views have been hidden by default](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#expert-tab-and-semantic-tab-in-properties-views-have-been-hidden-by-default)
+* [Capella Copy As](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#capella-copy-as)
+* [Improvement of validation rules for hyperlinks referenced in richtext descriptions](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#improvement-of-validation-rules-for-hyperlinks-referenced-in-richtext-descriptions)
+* [Select all elements involved in a specific REC or RPL](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#select-all-elements-involved-in-a-specific-rec-or-rpl)
+* [Copy-pasting the layout of Functional Chains between diagrams (that are displaying a chain) is now allowed.](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#copy-pasting-the-layout-of-functional-chains-between-diagrams-that-are-displaying-a-chain-is-now-allowed)
+* [Copy-paste toolbar buttons improvements](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#copy-paste-toolbar-buttons-improvements)
+* ['Distribute' and 'Align' actions applicable for edge labels](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#distribute-and-align-actions-applicable-for-edge-labels)
+* [Provide a way to dynamically store Eclipse project references in order to display Capella project dependencies](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#provide-a-way-to-dynamically-store-eclipse-project-references-in-order-to-display-capella-project-dependencies)
+
+
 ## Display the last modification date of a diagram in a Title Block
 
 Adding a Title Block in a Capella diagram will provide information related to the name of the diagram, last modification date, summary and description.
@@ -279,6 +303,7 @@ These project dependencies can be viewed in "Properties > Sirius Session Details
 Potential changes/dependency désynchronisations can be reloaded by pressing the "Update images project dependencies" button, as seen below, and updated using Capella image validation rules if it is required (see rules Model Validation/Constraints/Capella/Integrity/I_46 and I_47).
 
 ![image](https://user-images.githubusercontent.com/34767327/225618096-070d5462-f343-4e37-b259-bfcdc2674ccc.png)
+
 
 
 
