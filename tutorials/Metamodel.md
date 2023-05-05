@@ -55,6 +55,8 @@ Click onto the link belows to access to online documentation about detailled API
 ![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Replicable Elements](https://github.com/eclipse/capella/wiki/Metamodel-re)  | Re  | RePackage  | ReFactory  |
 ![](https://raw.githubusercontent.com/eclipse-platform/eclipse.platform.images/master/org.eclipse.images/eclipse-png/org.eclipse.pde.runtime/icons/obj16/package_obj.png) [Libraries](https://github.com/eclipse/capella/wiki/Metamodel-libraries)  | libraries  | LibrariesPackage  | LibrariesFactory  |
 
+Additional information can be found here : [dsd-dbs.github.io/how-to-explore-capella-mm](https://dsd-dbs.github.io/py-capellambse/development/how-to-explore-capella-mm.html)
+
 Metamodel are defined in ecore files located under plugins ending by *.gen
 ## Model Analysis
 
