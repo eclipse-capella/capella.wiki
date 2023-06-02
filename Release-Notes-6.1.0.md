@@ -307,9 +307,10 @@ Potential changes/dependency désynchronisations can be reloaded by pressing the
 
 ## Notes API Changes for 6.1
 
-On 6.1, an API breakage occured on several methods:
-- SystemEngineeringExt.getSystemEngineering(CapellaElement) changed to SystemEngineeringExt.getSystemEngineering(ExtensibleElement)
-- IRootQueries.getProject(ModelElement)
-- IRootQueries.getSystemEngineering(ModelElement)
+On 6.1, an API breakage occured on several methods: [#2607](https://github.com/eclipse/capella/issues/2607)
+- `SystemEngineeringExt.getSystemEngineering(CapellaElement)` changed to SystemEngineeringExt.getSystemEngineering(ExtensibleElement)
+- `IRootQueries.getProject(ModelElement) to (ExtensibleElement)`
+- `IRootQueries.getSystemEngineering(ModelElement) to (ExtensibleElement)`
 
 If your extension was using these helpers, a rebuild of your addon will be necessary to make it work on 6.1. (There is no compilation issues as ExtensibleElement is more generic than Capella/ModelElement, but a rebuild with 6.1 as target is still required)
+Note that `IRootQueries.getProject` can be replaced by `ProjectExt.getProject(EObject)`
