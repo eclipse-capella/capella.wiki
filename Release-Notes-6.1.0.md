@@ -24,7 +24,7 @@
 * [Copy-paste toolbar buttons improvements](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#copy-paste-toolbar-buttons-improvements)
 * ['Distribute' and 'Align' actions applicable for edge labels](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#distribute-and-align-actions-applicable-for-edge-labels)
 * [Provide a way to dynamically store Eclipse project references in order to display Capella project dependencies](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#provide-a-way-to-dynamically-store-eclipse-project-references-in-order-to-display-capella-project-dependencies)
-* [Notes API compatibility issue](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0/_edit#notes-api-changes-for-61)
+* [Notes API compatibility issue](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0#notes-api-changes-for-61)
 
 
 ## Display the last modification date of a diagram in a Title Block
