@@ -19,8 +19,7 @@ The project maintains the following source code repositories:
 |[Amalgam](https://github.com/eclipse/amalgam)| [📥](https://github.com/eclipse/amalgam/releases)| [🔎](https://github.com/eclipse/amalgam/issues)|| [🎫](https://ci.eclipse.org/amalgam) |
 |[Diffmerge](https://github.com/eclipse/org.eclipse.emf.diffmerge.core)| [📥](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/releases)| [🔎](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/issues)|| [🎫](https://ci.eclipse.org/diffmerge) |
 |[Diffmerge-Coevolution](https://github.com/eclipse/org.eclipse.emf.diffmerge.coevolution)| [📥](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/releases)| [🔎](https://github.com/eclipse/org.eclipse.emf.diffmerge.core/issues)| |[🎫](https://ci.eclipse.org/diffmerge) |
-
-
+|[Kitalpha addons](https://github.com/eclipse/kitalpha-addons)| [📥](https://github.com/eclipse/kitalpha-addons/releases)| [🔎](https://github.com/eclipse/kitalpha-addons/issues)| [<img width="16" alt="Sonarcloud" src="https://sonarcloud.io/favicon.ico"/>](https://sonarcloud.io/project/roles?id=eclipse_kitalpha-addons)| [🎫](https://ci.eclipse.org/kitalpha) |
 
 
 ### Prototype / Showcase / Sample
