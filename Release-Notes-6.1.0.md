@@ -185,7 +185,7 @@ Now the user can use functionalities like Show in Semantic Browser, Copy or Dele
 ![image](https://user-images.githubusercontent.com/34767327/213451006-76f9b76f-8672-418f-b383-2293f9750746.png)
 
 ## Expert tab and Semantic tab in Properties Views have been hidden by default
-The Expert tab and Semantic tab in Properties Views have been hidden by default in order to avoid technical mordication which may downgrade the quality of your design.
+The Expert tab and Semantic tab in Properties Views have been hidden by default in order to avoid technical modification which may downgrade the quality of your design.
 
 You can made them visible by checking related capability in through Preferences (Window/Preferences-General/Capabilities/Capella Advanced Modeling/Expert/Semantic Properties
 
