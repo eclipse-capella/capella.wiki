@@ -84,6 +84,8 @@ Tests are defined in tests/ git repository.
 
 ## Pull requests
 
+On your `.gitconfig`, add `commit.cleanup`: `verbatim`
+ 
 ### Commit title and Pull Request title format
 The following format must be used: 
 `#issueid Small description of your bug`
@@ -93,6 +95,9 @@ Here are some valid description examples:
 * #15 **Remove** delete button precondition
 * #16 **Fix** create component tool
 * #13 **Update** target platform
+
+
+
 
 ### Request a review
 Use 'draft' button if the pull request is not yet ready.
