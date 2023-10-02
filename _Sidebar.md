@@ -1,6 +1,6 @@
 ![Capella](https://raw.githubusercontent.com/wiki/eclipse/capella/images/logo_capella_200.png)
 * [Official Website](https://eclipse.org/capella)
-* [Download](https://eclipse.org/capella/releases)
+* [Download](https://github.com/eclipse/capella/releases)
 * [Release-Notes 7.0.0](https://github.com/eclipse/capella/wiki/Release-Notes-7.0.0) (upcoming version)
 * [Release-Notes-6.1.0](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0) (current version)
 * [Release-Notes-6.0.0](https://github.com/eclipse/capella/wiki/Release-Notes-6.0.0)
