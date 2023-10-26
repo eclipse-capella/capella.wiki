@@ -84,7 +84,7 @@ Tests are defined in tests/ git repository.
 
 ## Pull requests
 
-On your `.gitconfig`, add `commit.cleanup`: `verbatim`
+On your `.gitconfig`, add `commit.cleanup`: `verbatim`, `core.cleanup`: `verbatim`, `core.longpaths`: `true`
  
 ### Commit title and Pull Request title format
 The following format must be used: 
