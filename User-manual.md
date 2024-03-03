@@ -181,7 +181,6 @@ User manual is available by installing Capella:
           * [Commands of the Contextual Menu](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.04.%20Project%20Explorer.mediawiki#Commands_of_the_Contextual_Menu)
           * [Synchronization with other Views](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.04.%20Project%20Explorer.mediawiki#Synchronization_with_other_Views)
           * [Search Field](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.04.%20Project%20Explorer.mediawiki#Search_Field)
-        * [Properties View](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.14.%20Properties.mediawiki)
         * [Capella Diagram Editor](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.05.%20Diagram%20Editor.mediawiki)
           * [Introduction](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.05.%20Diagram%20Editor.mediawiki#Introduction)
           * [Diagram Palettes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/04.%20User%20Interface/4.05.%20Diagram%20Editor.mediawiki#Diagram_Palettes)
