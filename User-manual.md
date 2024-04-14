@@ -14,6 +14,14 @@ User manual is available by installing Capella:
   * Release Notes
     * [What's new](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/Whatsnew.mediawiki)
     * API changes
+      * [Capella 6.x to 7.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki)
+        * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Major_changes)
+          * [Migration to Eclipse 2023-03](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Migration_to_Eclipse_2023-03)
+          * [Version major increased](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Version_major_increased)
+          * [Diagram capabilities](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Diagram_capabilities)
+          * [Semantic Browser](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Semantic_Browser)
+          * [Migration](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Migration)
+        * [Raw API changes from 6.1.0 to 7.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Raw_API_changes_from_6.1.0_to_7.0.0)
       * [Capella 5.x to 6.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Major_changes)
           * [Migration to Eclipse 2021-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Migration_to_Eclipse_2021-06)
@@ -69,6 +77,7 @@ User manual is available by installing Capella:
       * [Capella 1.1.x to 1.2.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.1.x-1.2.0_to_1.2.x.mediawiki)
       * [Capella 1.0.x to 1.1.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_1.0.x_to_1.1.x.mediawiki)
     * Metamodel changes
+      * [Capella 6.x to 7.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_6.x_to_7.x.mediawiki)
       * [Capella 5.x to 6.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_5.x_to_6.x.mediawiki)
       * [Capella 1.4.x to 5.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.4.x_to_5.x.mediawiki)
       * [Capella 1.3.x to 1.4.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/M2_1.3.x_to_1.4.x.mediawiki)
