@@ -180,6 +180,12 @@ New quick fix "Remove missing image" to detect and remove deleted images referen
 
 You can activate this rule in Eclipse Preferences -> Model Validation → Constraints → Capella → Integrity.
 
+### Highlight a selected Functional Chain or Physical Path elements in diagrams
+
+From Capella 7.0 it is now possible to select all elements involved in a Functional Chain, Operational Process or a Physical Path using the dedicated Capella Select menu on a Functional Chain, Operational Process or a Path displayed in a dataflow or an architecture diagram.
+
+![image](https://github.com/eclipse-capella/capella/assets/34767327/1e9fb868-6323-4fb6-9b91-cde78748c976)
+
 
 ## General
 
