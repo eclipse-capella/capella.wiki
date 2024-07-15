@@ -2,7 +2,7 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/36)
 
-### Semantic Browser improvements to show non oriented Physical Link ends
+### Semantic Browser improvements to show non-oriented Physical Link ends
 New Semantic Browser capabilities were added as shown below to show in "Referenced Elements" Physical Port as ends of Physical Link (non-oriented) and the owner of these Physical ports.
 
 ![image](https://github.com/eclipse-capella/capella/assets/34767327/5b4c1ca9-929b-4c31-bcbd-89137135f094)
