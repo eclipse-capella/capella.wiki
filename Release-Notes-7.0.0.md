@@ -2,9 +2,9 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/36)
 
-### "Basic Requirement" new addon to move Capella legacy requirements
+### New addon "Basic Requirement" to move Capella legacy requirements
 
-To avoid confusion mixing up Capella requirements provided by addon [capella-requirements-vp](https://github.com/eclipse-capella/capella-requirements-vp) and Capella legacy requirements, those have been extracted from Capella core to a new addon [Basic Requirement](https://github.com/eclipse-capella/capella-basic-vp/wiki/Basic-Requirement-viewpoint)
+To avoid confusion mixing up Capella requirements provided by addon [capella-requirements-vp](https://github.com/eclipse-capella/capella-requirements-vp) and Capella legacy requirements, legacy requirements have been extracted from Capella to a new addon [Basic Requirement](https://github.com/eclipse-capella/capella-basic-vp/wiki/Basic-Requirement-viewpoint)
 
 See [Migration of models containing legacy Capella requirements](https://github.com/eclipse-capella/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/First%20steps%20with%20Capella/3.5.%20How%20to%20migrate%20Capella%20projects.mediawiki#migration-of-models-containing-legacy-capella-requirements)
 
