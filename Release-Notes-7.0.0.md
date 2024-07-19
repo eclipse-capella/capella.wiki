@@ -4,11 +4,7 @@
 
 ### "Basic Requirement" new addon to move Capella legacy requirements from Capella 7
 
-Capella legacy requirements have be extracted from Capella core to a new addon [Basic Requirement](https://github.com/eclipse-capella/capella-basic-vp/wiki/Basic-Requirement-viewpoint)".
-
-If you have any models coming form older Capella releases that includes such legacy Capella requirements, you have to: 
-- to install this new addon Basic Requirement first and, then, run a standard project migration (See Capella embedded documentation related to project migration section)
-- and then detach these legacy requirements if they are no used, using model detachment (See Capella embedded documentation related to model detachment), or continue to deploy this new addon to exploit legacy requirement
+To avoid confusion mixing up Capella requirements provided by addon [capella-requirements-vp](https://github.com/eclipse-capella/capella-requirements-vp) and Capella legacy requirements, those have been extracted from Capella core to a new addon [Basic Requirement](https://github.com/eclipse-capella/capella-basic-vp/wiki/Basic-Requirement-viewpoint)
 
 ### Semantic Browser improvements to show non-oriented Physical Link ends
 New Semantic Browser capabilities have been added to display Physical Ports as the ends of non-oriented Physical Links in the "Referenced Elements" panel, along with the owners of these Physical Ports. See below.
