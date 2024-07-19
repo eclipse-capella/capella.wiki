@@ -2,7 +2,7 @@
 
 > All fixed issues can be retrieved here : [Fixed issues](https://github.com/eclipse/capella/milestone/36)
 
-### "Basic Requirement" new addon to move Capella legacy requirements from Capella 7
+### "Basic Requirement" new addon to move Capella legacy requirements
 
 To avoid confusion mixing up Capella requirements provided by addon [capella-requirements-vp](https://github.com/eclipse-capella/capella-requirements-vp) and Capella legacy requirements, those have been extracted from Capella core to a new addon [Basic Requirement](https://github.com/eclipse-capella/capella-basic-vp/wiki/Basic-Requirement-viewpoint)
 
