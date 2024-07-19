@@ -6,6 +6,8 @@
 
 To avoid confusion mixing up Capella requirements provided by addon [capella-requirements-vp](https://github.com/eclipse-capella/capella-requirements-vp) and Capella legacy requirements, those have been extracted from Capella core to a new addon [Basic Requirement](https://github.com/eclipse-capella/capella-basic-vp/wiki/Basic-Requirement-viewpoint)
 
+See [Migration of models containing legacy Capella requirements](https://github.com/eclipse-capella/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/First%20steps%20with%20Capella/3.5.%20How%20to%20migrate%20Capella%20projects.mediawiki#migration-of-models-containing-legacy-capella-requirements)
+
 ### Semantic Browser improvements to show non-oriented Physical Link ends
 New Semantic Browser capabilities have been added to display Physical Ports as the ends of non-oriented Physical Links in the "Referenced Elements" panel, along with the owners of these Physical Ports. See below.
 
