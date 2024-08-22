@@ -49,6 +49,8 @@ For example, after copying the format from a Physical Component node named "ASU 
 
 ![image](https://github.com/eclipse-capella/capella/assets/34767327/a650f82e-2c9b-487c-99ec-38b4ac6bc5f2)
 
+[Video of this new feature](https://youtu.be/HAvL9ptk55A)
+
 ### A new option has been added that allows you to quickly paste images from the clipboard onto nodes in diagrams
 
 A new button has been added to the diagram toolbar (in the “Paste Format” drop-down menu) to paste images from the clipboard (supported formats).
@@ -63,6 +65,8 @@ You can see below the result after pasting the image onto the Physical Function 
 
 ![image](https://github.com/eclipse-capella/capella/assets/34767327/08856026-81b4-4846-84b0-96b0d20606bd)
 
+[Video of this new feature](https://youtu.be/HAvL9ptk55A)
+
 ### New customizable color menu for easy selection and reuse of recently used colors
 
 Easier way to access, customize and share colors to all users working on a same Capella model for Font, Fill and Line Colors with a more user-friendly display for:
@@ -73,6 +77,8 @@ Easier way to access, customize and share colors to all users working on a same 
 * Basic 
 
 ![image](https://github.com/eclipse-capella/capella/assets/34767327/fe51e7e2-dfec-41b2-8495-3e592a878bde)
+
+[Video of this new feature](https://youtu.be/8iz3dF_DOpA)
 
 ### Diagram Toolbar buttons are accessible in all cases
 
@@ -170,6 +176,8 @@ It offers a more visible and easy-to-work-with display of elements. Newly added 
 
 ![image](https://github.com/eclipse-capella/capella/assets/34767327/7940638d-0c71-4686-bdc2-2ec5be31787b)
 
+[Video of this new feature](https://youtu.be/5P6Kzo3xzqY)
+
 ### New "Quick Fix" to detect and remove missing image from diagram
 
 The new quick fix "Remove missing image" has been added to detect and remove deleted images referenced in diagram nodes.
@@ -183,6 +191,7 @@ From Capella 7.0 it is now possible to select all elements involved in a Functio
 
 ![image](https://github.com/eclipse-capella/capella/assets/34767327/1e9fb868-6323-4fb6-9b91-cde78748c976)
 
+[Video of this new feature](https://youtu.be/AkPYDHmvxrM)
 
 ## General
 
