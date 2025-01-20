@@ -22,9 +22,6 @@ For more details, you can read the [eclipse contribution guide](https://wiki.ecl
 **In Github Settings:**
 * Email : Uncheck `Keep my email addresses private` as Github will replace sometimes your Author email with an "users.noreply.github.com" one, which are not compliant.
 
-## Contact
-Use [Mattermost Live Chat](https://mattermost.eclipse.org/eclipse/channels/capella-dev) to contact developpers
-
 ## Development Environment (IDE)
 
 https://github.com/eclipse/capella/wiki/Development-Environment 
