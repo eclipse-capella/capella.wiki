@@ -4,4 +4,3 @@
 * [Release-Notes 7.0.1](https://github.com/eclipse/capella/wiki/Release-Notes-7.0.1) (current version)
 * [Release-Notes-7.0.0](https://github.com/eclipse/capella/wiki/Release-Notes-7.0.0)
 * [Release-Notes-6.1.0](https://github.com/eclipse/capella/wiki/Release-Notes-6.1.0)
-* [Release-Notes-6.0.0](https://github.com/eclipse/capella/wiki/Release-Notes-6.0.0)
