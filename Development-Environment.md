@@ -2,7 +2,7 @@ You can code in any Eclipse Platform. If you have a Capella installed, you can e
 
 ## In a standard Eclipse Plugin Development platform
 
-You can download an [Eclipse Platform](https://www.eclipse.org/downloads/packages/), for instance an  *Eclipse Modeling Tools* if you intend to edit diagrams, or an *Eclipse IDE for Commiters* for a more general platform.
+You can download an [Eclipse Platform](https://www.eclipse.org/downloads/packages/), for instance an *Eclipse IDE for Commiters*
 
 You will also need Java installed on your platform. For Capella 6.1/7.0 we use [open-jdk 17](https://adoptium.net/fr/temurin/releases?version=17)
 
