@@ -1,14 +1,10 @@
 You can code in any Eclipse Platform. If you have a Capella installed, you can even code in Capella, even it's not the recommended IDE.
 
-## Capella Studio
-
-If you are unfamiliar with Eclipse development, best way is to use [Capella Studio](https://www.eclipse.org/capella/download.html#capellaStudio). It will ensure you to have all necessary extensions to develop.
-
 ## In a standard Eclipse Plugin Development platform
 
 You can download an [Eclipse Platform](https://www.eclipse.org/downloads/packages/), for instance an  *Eclipse Modeling Tools* if you intend to edit diagrams, or an *Eclipse IDE for Commiters* for a more general platform.
 
-You will also need Java installed on your platform. For Capella 5.0 we use [open-jdk 14.0.2](https://jdk.java.net/14/) with Bundle Required Execution Environment 1.8, for previous versions of Capella we use Java 1.8 but any Java upper it shall work.
+You will also need Java installed on your platform. For Capella 6.1/7.0 we use [open-jdk 17](https://adoptium.net/fr/temurin/releases?version=17)
 
 Set Capella as a Target Platform:
 
@@ -21,6 +17,10 @@ You can now run Capella in Debug:
 Then in `Program to Run`, choose `org.polarsys.capella.rcp.product`
 
 > Note: except if you use an Eclipse Modeling Platform, you will not be able enrich existing diagrams of Capella. You will not be able to create extensions to enrich concepts of Capella. You can download Capella Studio and edit diagrams or viewpoints for that steps and returns to Eclipse for general Java purposes.
+
+## Capella Studio
+
+If you are unfamiliar with Eclipse development, best way is to use [Capella Studio](https://www.eclipse.org/capella/download.html#capellaStudio). It will ensure you to have all necessary extensions to develop.
 
 ## Oomph Setup
 
