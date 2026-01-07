@@ -133,3 +133,8 @@ and put it in \capella\resources\doc of the website repository
 
   - https://www.linkedin.com/posts/ganshaymsinh-devda-867a364_download-activity-6879448826323771392-kP4V
 
+## Bump to new release
+
+At some point, bump code to new release.
+
+https://github.com/eclipse-capella/capella/wiki/Development-How-To/_edit#bump-to-new-release
