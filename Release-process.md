@@ -110,7 +110,7 @@ and put it in \capella\resources\doc of the website repository
 
 - Update eclipse.org/capella and eclipse.org/kitalpha websites
 
-  - Clone repository du [site web Capella](https://www.polarsys.org/capella/) (https://github.com/eclipse-capella/capella-website)
+  - Clone repository du [site web Capella](https://mbse-capella.org/) (https://github.com/eclipse-capella/capella-website)
   - Modify page [Download](https://www.polarsys.org/capella/download.html) (fichier json a mettre a jour, les liens de téléchargement et les miroirs eclipse)
   - After merge, it takes around 10min to make it visible on website (several mirrors have to be updated)
 
