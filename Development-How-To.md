@@ -7,6 +7,30 @@
 * **M2**: Capella metamodel (ecore files) ;
 * **Releng** : Code generation plugins (Generate Capella EMF code from ecore metamodels), target platform definition and product definition.
 
+### Bump to new release
+
+Update splashscreen version. Version is using Arial-Bold, 14pt.
+
+- Go to the splash folder, https://github.com/eclipse-capella/capella/tree/master/core/plugins/org.polarsys.capella.core.platform.sirius.ui.perspective
+
+- `"C:\xxxx\ImageMagick-xxx\magick.exe" splash.bmp -fill "#FFF" -undercolor white -fill "#262057" -kerning 0.4 -font "Arial-Bold" -pointsize 14 -annotate +335+271 "Version 7.0.1" BMP3:splash.bmp`
+
+#### Minor bump
+
+- Replace all occurences with notepad++ of `6.0.0` to `6.1.0` (except those starting with slash `/6.0.0`)
+
+  - ex: ([^/])6\.0\.0 => ${1}6\.1\.0
+
+- Make sure migration is working by updating ViewpointMigrationContribution class if needed
+
+- Rollback some unexpected changes, mostly in documentation
+
+#### Major bump
+
+- Replace all occurences with notepad++ of `6.0.0` to `6.1.0` (including ones starting with slash `/6.0.0`)
+
+- Do like minor bump
+
 ### Generate Metamodel
 
 This step can only be done in a Capella Studio environment
