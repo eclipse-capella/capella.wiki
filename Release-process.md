@@ -21,6 +21,9 @@ Inspire from previous release for all fields (see the previous major or minor pa
 ## ![ ](https://img.shields.io/badge/committer--only-yellow) Create upcoming milestones on Github repositories
 Go to Github milestones page and create releases, https://github.com/eclipse-capella/capella/milestones
 
+## ![ ](https://img.shields.io/badge/committer--only-yellow) Github: Update fixed issues with the target version
+Go to https://github.com/eclipse-capella/capella/commits/master/ and close all fixed issues since last release and attach them to the corresponding fixed version. (This is faster and safer to do it once per release than asking to all contributors to do it)
+
 ## ![ ](https://img.shields.io/badge/committer--only-yellow) ![ ](https://img.shields.io/badge/major--minor--only-red)  Release review
 
 Once per year, preferably on major releases (this step is subject to change each year, follow process https://www.eclipse.org/projects/handbook if updated)
@@ -45,6 +48,26 @@ ex: https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/32#note_10415
 - When review is approved, official communication can be proceed.
 
 
+## ![ ](https://img.shields.io/badge/any--team--member-green) Make sure the releases are ready
+
+  - Update target platforms to refer to official releases of dependencies (for Capella, make sure to publish kitalpha first) 
+
+    - https://github.com/eclipse-capella/capella/tree/master/releng/plugins/org.polarsys.capella.targets/full
+
+    - https://github.com/eclipse-kitalpha/kitalpha/tree/master/releng/plugins/org.polarsys.kitalpha.releng.targets
+
+    - https://github.com/eclipse-diffmerge/org.eclipse.emf.diffmerge.core/tree/master/releng/org.eclipse.emf.diffmerge.target
+
+    - https://github.com/eclipse-amalgam/amalgam/tree/master/releng/org.eclipse.amalgam.releng/target_platforms
+
+  - Migrate and refresh representations of IFE sample project
+
+  - Update Releases and API notes embedded section
+    
+    - https://github.com/eclipse-capella/capella/tree/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note
+
+
+
 ## ![ ](https://img.shields.io/badge/any--team--member-green) Publish release download.eclipse
 
 - Create a release in Github
@@ -52,7 +75,10 @@ ex: https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/32#note_10415
 
 - Create the Release Note on the Capella wiki 
 
+
 - Promote the build to copy binaries to [download.eclipse.org/](http://download.eclipse.org/capella/)
+
+*Only the master branch are signed digitally, so don't promote pull requests artifacts*
 
   - https://ci.eclipse.org/kitalpha/job/kitapha_release/
 
