@@ -22,6 +22,7 @@
 
 * [Repositories](https://github.com/eclipse-capella/capella/wiki/Repositories)
 * [How to contribute](https://github.com/eclipse-capella/capella/wiki/How-to-contribute)
+* [Release process](https://github.com/eclipse-capella/capella/wiki/Release-process)
 * [Dependency versions](https://github.com/eclipse-capella/capella/wiki/Dependency%20versions)
 * [FAQ](https://github.com/eclipse-capella/capella/wiki/Development-How-To)
 * [Download space](https://download.eclipse.org/capella)
