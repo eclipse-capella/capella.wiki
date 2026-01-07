@@ -68,13 +68,12 @@ ex: https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/32#note_10415
 
 
 
-## ![ ](https://img.shields.io/badge/any--team--member-green) Publish release download.eclipse
+## ![ ](https://img.shields.io/badge/committer--only-yellow) Publish release download.eclipse
 
 - Create a release in Github
 (on the release page (Code > Release), click on Draft a new release. Choose a commit (or a previously created tag), and fill description inspiring from previous releases
 
 - Create the Release Note on the Capella wiki 
-
 
 - Promote the build to copy binaries to [download.eclipse.org/](http://download.eclipse.org/capella/)
 
