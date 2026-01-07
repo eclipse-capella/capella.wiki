@@ -37,7 +37,7 @@ This will create a page [https://projects.eclipse.org/projects/polarsys.polarsys
 ex: [[polarsys-pmc] Capella 5.2.0 Release Review materials approval](https://www.eclipse.org/lists/polarsys-pmc/msg00437.html)
 Register to mailing list to be able to send a mail. 
 
-- Wait PMC Polarsys anwser to make them reply +1 (ask to Philippe or Benoit for Kitalpha / Boubekeur or Benoit for Capella) 
+- Wait PMC Polarsys anwser to make them reply +1
 
 - Wait mails becomes visible on:
 https://www.eclipse.org/lists/polarsys-pmc/threads.html
