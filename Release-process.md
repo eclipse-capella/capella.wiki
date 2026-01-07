@@ -133,7 +133,7 @@ and put it in \capella\resources\doc of the website repository
 
   - https://www.linkedin.com/posts/ganshaymsinh-devda-867a364_download-activity-6879448826323771392-kP4V
 
-## Bump to new release
+## ![ ](https://img.shields.io/badge/any--team--member-green) Bump to new release
 
 At some point, bump code to new release.
 
