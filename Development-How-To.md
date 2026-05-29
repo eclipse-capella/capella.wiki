@@ -15,6 +15,8 @@ Update splashscreen version. Version is using Arial-Bold, 14pt.
 
 - `"C:\xxxx\ImageMagick-xxx\magick.exe" splash.bmp -fill "#FFF" -undercolor white -fill "#262057" -kerning 0.4 -font "Arial-Bold" -pointsize 14 -annotate +335+271 "Version 7.0.1" BMP3:splash.bmp`
 
+`magick splash.bmp -fill "#FFF" -undercolor white -fill "#262057" -kerning 0.4 -font "/System/Library/Fonts/Supplemental/Arial Bold.ttf" -pointsize 14 -annotate +335+271 "Version 7.1.0" BMP3:splash.bmp`
+
 #### Minor bump
 
 - Replace all occurences with notepad++ of `6.0.0` to `6.1.0` (except those starting with slash `/6.0.0`)
