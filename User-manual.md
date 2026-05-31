@@ -23,6 +23,7 @@ User manual is available by installing Capella:
           * [Migration](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Migration)
         * [Raw API changes from 6.1.0 to 7.0.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Raw_API_changes_from_6.1.0_to_7.0.0)
         * [Raw API changes from 7.0.0 to 7.0.1](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Raw_API_changes_from_7.0.0_to_7.0.1)
+        * [Raw API changes from 7.0.1 to 7.1.0](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_6.x_to_7.x.mediawiki#Raw_API_changes_from_7.0.1_to_7.1.0)
       * [Capella 5.x to 6.x](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki)
         * [Major changes](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Major_changes)
           * [Migration to Eclipse 2021-06](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.doc/html/Release%20note/API_5.x_to_6.x.mediawiki#Migration_to_Eclipse_2021-06)
