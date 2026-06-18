@@ -7,6 +7,11 @@
 * **M2**: Capella metamodel (ecore files) ;
 * **Releng** : Code generation plugins (Generate Capella EMF code from ecore metamodels), target platform definition and product definition.
 
+### Generate API Changes
+
+- Configure and launch https://ci.eclipse.org/capella/job/capella-api-changes/
+- Add the mediawiki content to the corresponding mediawiki and generate doc with build.xml (see https://github.com/eclipse-capella/capella/pull/2993/changes)
+
 ### Bump to new release
 
 Update splashscreen version. Version is using Arial-Bold, 14pt.
