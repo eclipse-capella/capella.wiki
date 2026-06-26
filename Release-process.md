@@ -68,6 +68,7 @@ ex: https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/32#note_10415
 
     - https://github.com/eclipse-capella/capella/wiki/Development-How-To#generate-api-changes
 
+  - Update [Dependency versions](https://github.com/eclipse-capella/capella/wiki/Dependency-versions) 
 
 
 ## ![ ](https://img.shields.io/badge/committer--only-yellow) Publish release download.eclipse
