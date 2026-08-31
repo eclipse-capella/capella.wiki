@@ -5,12 +5,12 @@ This is a minor release
 * See also [Release-Notes-7.0.0](https://github.com/eclipse/capella/wiki/Release-Notes-7.0.0) and [Release-Notes-7.0.1](https://github.com/eclipse/capella/wiki/Release-Notes-7.0.1)
 
 ## What's new
-* Foundations for user interface's internationalization
+* Foundations for user interface internationalization
 * ELK integration for better automatic layouts
-* Automating project migration
+* Automated project migration
 * Updated dependencies
 * Nine CVEs addressed
-* Embeds now Java 21
-* Brand new splashscreen
+* Now based on Java 21
+* Brand new splash screen
 
 [Learn more about the main changes](https://blog.obeosoft.com/capella-7-1-0-a-new-era-begins)
