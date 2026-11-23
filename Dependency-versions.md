@@ -11,7 +11,7 @@ To look for additional features, add the corresponding URL on `Window > Preferen
 |---|---|---|
 |Platform|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|<img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/windows.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/linux.svg" width="16px" /> <img src="https://raw.githubusercontent.com/fontello/awesome-uni.font/master/src/svg/apple.svg" width="16px" />|
 |Architecture|64b|64b|  7.4.14
-|Java|21.0.13+9 (7.1.1) - 21.0.11+10-LTS (7.1) - JDK-17.0.11+9 (7.0)|JDK-17.0.4+8 (6.0) - JDK-17.0.6+10 (6.1))|
+|Java|21.0.3.1+9 (7.1.1) - 21.0.11+10-LTS (7.1) - JDK-17.0.11+9 (7.0)|JDK-17.0.4+8 (6.0) - JDK-17.0.6+10 (6.1))|
 |Java BREE| Compatibility 17|Compatibility 11|
 |Eclipse|[2023-03](https://download.eclipse.org/releases/2023-03) [❔](https://projects.eclipse.org/releases/2023-03)|[2021-06](https://download.eclipse.org/releases/2021-06) [❔](https://projects.eclipse.org/releases/2021-06)|
 |[Amalgam](https://github.com/eclipse/amalgam)|[1.14.0 (7.x)](https://download.eclipse.org/modeling/amalgam/updates/releases/1.14.0/capella)|[1.13.0 (6.x)](https://download.eclipse.org/modeling/amalgam/updates/releases/1.13.0/capella)|
