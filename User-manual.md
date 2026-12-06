@@ -330,12 +330,12 @@ User manual is available by installing Capella:
         * Model Queries
           * [Interpreter View](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/Interpreter%20View.mediawiki)
           * [AQL Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.1%20AQL%20Queries.mediawiki)
-            * [Basic Model Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#Basic_Model_Queries)
-            * [Diagram Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#Diagram_Queries)
-            * [Searching Strings](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#Searching_Strings)
-            * [Model Navigation Examples](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#Model_Navigation_Examples)
-            * [Metrics](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#Metrics)
-            * [Advanced Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Acceleo%202%20Queries.mediawiki#Advanced_Queries)
+            * [Basic Model Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Basic%20Model%20Queries.mediawiki#Basic_Model_Queries)
+            * [Diagram Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Basic%20Model%20Queries.mediawiki#Diagram_Queries)
+            * [Searching Strings](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Basic%20Model%20Queries.mediawiki#Searching_Strings)
+            * [Model Navigation Examples](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Basic%20Model%20Queries.mediawiki#Model_Navigation_Examples)
+            * [Metrics](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Basic%20Model%20Queries.mediawiki#Metrics)
+            * [Advanced Queries](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/12.%20Model%20Analysis/12.5.2%20Basic%20Model%20Queries.mediawiki#Advanced_Queries)
       * Search and Replace
         * [Basic Search & Replace](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/20.%20Search%20and%20Replace/20.1.%20Basic%20Search%20and%20Replace.mediawiki)
           * [Overview](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/20.%20Search%20and%20Replace/20.1.%20Basic%20Search%20and%20Replace.mediawiki#Overview)
